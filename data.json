@@ -1,5 +1,5 @@
 {
- "verified_count": 1080,
+ "verified_count": 1075,
  "census_baseline": 1075,
  "census_date": "2026-12-13",
  "last_swept": "2026-12-14T01:41:13.577282+00:00",
@@ -11,7 +11,7 @@
    "first_seen": "2026-12-14T01:41:13.577282+00:00"
   },
   {
-   "title": "ROOTKIT://\u6b7b (ROOTKIT PROTOCOL DEATH)",
+   "title": "ROOTKIT://死 (ROOTKIT PROTOCOL DEATH)",
    "platform": "Steam",
    "url": null,
    "first_seen": "2026-12-14T01:41:13.577282+00:00"
@@ -43,7 +43,7 @@
    "first_seen": "2026-12-14T01:41:13.577282+00:00"
   },
   {
-   "title": "ROOTKIT://\u6b7b (ROOTKIT PROTOCOL DEATH)",
+   "title": "ROOTKIT://死 (ROOTKIT PROTOCOL DEATH)",
    "platform": "Steam",
    "url": null,
    "first_seen": "2026-12-14T01:41:13.577282+00:00"
@@ -72,5 +72,6 @@
   "Steam",
   "itch.io",
   "App Store"
- ]
+ ],
+ "candidate_sightings": 5
 }
