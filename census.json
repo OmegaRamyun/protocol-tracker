@@ -1,0 +1,6456 @@
+{
+ "generated": "2026-12-13",
+ "count": 1075,
+ "games": [
+  {
+   "title": "Alpha Protocol",
+   "year": 2010,
+   "platforms": "GOG; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Assault",
+   "year": 2013,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol E - Public Prototype #3",
+   "year": 2013,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Byte.Protocol",
+   "year": 2014,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": 2014,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "3:LLIS - Protocol : Protect Plant Life",
+   "year": 2015,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fallen: A2P Protocol",
+   "year": 2015,
+   "platforms": "PlayStation; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Lockdown Protocol",
+   "year": 2015,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol (Prototype Games, 2015)",
+   "year": 2015,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 47",
+   "year": 2015,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Turncoat Protocol",
+   "year": 2015,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "EGO Protocol",
+   "year": 2016,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Dystopia",
+   "year": 2016,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cognizant Protocol",
+   "year": 2017,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Intrusion Protocol",
+   "year": 2017,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 7",
+   "year": 2017,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Matryoshka",
+   "year": 2017,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol:hyperspace Diver",
+   "year": 2017,
+   "platforms": "Apple App Store; Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cyber Protocol",
+   "year": 2018,
+   "platforms": "Apple App Store; Game Jolt; Nintendo eShop; Steam; Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "DOOMSDAY Protocol",
+   "year": 2018,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": 2018,
+   "platforms": "Steam; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: 47",
+   "year": 2018,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Ametista",
+   "year": 2018,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Behemoth Protocol",
+   "year": 2019,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BROKE PROTOCOL: Online City RPG",
+   "year": 2019,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol (DEPRECATED)",
+   "year": 2019,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 060",
+   "year": 2019,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 060 [v0.15.3]",
+   "year": 2019,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: R.W.S.",
+   "year": 2019,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cepheus Protocol",
+   "year": 2020,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ego Protocol: Remastered",
+   "year": 2020,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Emergency Protocol",
+   "year": 2020,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fear Protocol: Codename Omega",
+   "year": 2020,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fear Protocol: Codename Omega Starring Agent Jack Banger",
+   "year": 2020,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "nightmAR Protocol",
+   "year": 2020,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Quantum Protocol",
+   "year": 2020,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "CCI: Protocol",
+   "year": 2021,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Faraday Protocol",
+   "year": 2021,
+   "platforms": "Epic Games Store; GOG; Nintendo eShop; PlayStation; Steam; Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fear Protocol: Shadow Paradigm",
+   "year": 2021,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Midnight Protocol",
+   "year": 2021,
+   "platforms": "GOG; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": 2021,
+   "platforms": "PlayStation; Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL 11 (ex SUPER Cute Alien)",
+   "year": 2021,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol B.E.P",
+   "year": 2021,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Conjoined",
+   "year": 2021,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Skeld Protocol",
+   "year": 2021,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Protocol",
+   "year": 2021,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Astra Protocol 2",
+   "year": 2022,
+   "platforms": "Steam; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Bears protocol: Grand reopening",
+   "year": 2022,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cepheus Protocol Anthology Season 1",
+   "year": 2022,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "FPS Combat Protocol",
+   "year": 2022,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "HYDRO SPLASH SECURITY PROTOCOL",
+   "year": 2022,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mythic Protocol",
+   "year": 2022,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Nuts Protocol",
+   "year": 2022,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Predator Protocol",
+   "year": 2022,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 10",
+   "year": 2022,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Xeno",
+   "year": 2022,
+   "platforms": "Steam; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rescue Protocol",
+   "year": 2022,
+   "platforms": "Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Callisto Protocol",
+   "year": 2022,
+   "platforms": "Epic Games Store; PlayStation; Steam; Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Empanada Protocol",
+   "year": 2022,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "THE_PERPETUUM_PROTOCOL",
+   "year": 2022,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Virus Protocol",
+   "year": 2022,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "A.F.K. Protocol",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Blackout Protocol",
+   "year": 2023,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Broken Protocol [Open Source]",
+   "year": 2023,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Defense Protocol",
+   "year": 2023,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Defense Protocol: 479",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Lobby Protocol",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Omega Protocol",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Paper Protocol",
+   "year": 2023,
+   "platforms": "Steam; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pigeon Protocol",
+   "year": 2023,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol - CyberRun",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 16",
+   "year": 2023,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Aftertime",
+   "year": 2023,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol null",
+   "year": 2023,
+   "platforms": "Game Jolt; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol PAR-C3L VR",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Swap",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL SYSTEM",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Children of War",
+   "year": 2023,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Panic",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: TIA Teaches Typing",
+   "year": 2023,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Psychic Protocol",
+   "year": 2023,
+   "platforms": "Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PUNCHBOAT PROTOCOL",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rabat Protocol:Metal Rhapsody",
+   "year": 2023,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "STARVEIL PROTOCOL A.A.A. - GameJam Ver.",
+   "year": 2023,
+   "platforms": "Steam; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Storage & Corporation: Ripper Protocol",
+   "year": 2023,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Sunrise Protocol",
+   "year": 2023,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Belford Protocol",
+   "year": 2023,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Theseus Protocol",
+   "year": 2023,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "UNDERTALE: ANNIHILATION PROTOCOL (Official)",
+   "year": 2023,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Awaken Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BROKE PROTOCOL",
+   "year": 2024,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Containment Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Contingency Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Crisis Protocol",
+   "year": 2024,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "D.E.A.D. Protocol",
+   "year": 2024,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Deliverance Protocol (Jam Version)",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Eruption Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "EXIT Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "FEAR FABLES: UMBRA PROTOCOL",
+   "year": 2024,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "fugue_protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Goopinson's Testing Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "INFRARED PROTOCOL",
+   "year": 2024,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "LOCKDOWN Protocol",
+   "year": 2024,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Metal Maverick: Escape Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NEXUS PROTOCOL",
+   "year": 2024,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Outage Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Phantom Protocol",
+   "year": 2024,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pitfall Protocol",
+   "year": 2024,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol \"Legado\"",
+   "year": 2024,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL 11 \u2013 Episode 1",
+   "year": 2024,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 173",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 7",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 725",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Delta",
+   "year": 2024,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Eight",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Error",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Five",
+   "year": 2024,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol FoxStrong Mexatron-VR (Time War)",
+   "year": 2024,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Has Been Activated",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol L0-V3D Backrooms",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Surface",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: R.I.F.T",
+   "year": 2024,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: SPIN",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Shadow of the Matrix: Protocol",
+   "year": 2024,
+   "platforms": "Epic Games Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Strike Protocol",
+   "year": 2024,
+   "platforms": "Epic Games Store; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Anti-Poker Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Fazbear Protocol",
+   "year": 2024,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Jericho Protocol",
+   "year": 2024,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Watch Dog Protocol",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ZERO PROTOCOL",
+   "year": 2024,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ZERO PROTOCOL",
+   "year": 2024,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "//Gateway Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Aegis Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Antivirus PROTOCOL",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ARIA-404: Labyrinth Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ascension Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ashanti Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Atlas Protocol - Escape Room",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Backrooms Escape Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Billy Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Blue Protocol: Star Resonance",
+   "year": 2025,
+   "platforms": "Apple App Store; Epic Games Store; Google Play; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Choogin: Shattered Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Collapse Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Countryballs: Power Protocol",
+   "year": 2025,
+   "platforms": "Apple App Store; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "DECON Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Deep Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dread Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Echo Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ECHO PROTOCOL",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Echo Protocol: Escape Room",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "EGO :: Exit Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Elevator Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Equilibrium Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Escape Protocol: Hospital",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "False Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fish Stick Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fnaf remnant protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "FNF' Protocol Genesis",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Friday Night Funkin': Echofall Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Frontline Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hacking Clicker Protocol - V1.3",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "HAL Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Helix Protocol",
+   "year": 2025,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hided Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hyper Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "I Wake up After 5000 Years and my First Protocol is to Build the Ultimate Harem of Monster Girls!?",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "K.U.A. Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "L.O.O.P. Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Lasting Protocol - GMTK25",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Leech Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Loop Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "LOOP PROTOCOL",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Loop Protocol (Drie42, xSyce)",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Loop Protocol (Hank Portney et al.)",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Memory Leak : Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Midnight Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Midnight Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Moonfall \u2013 Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Moros Protocol",
+   "year": 2025,
+   "platforms": "GOG; Nintendo eShop; PlayStation; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neon Drift : Escape Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neon Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neon Protocol: Breach",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Obscura Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Observer Protocol \u2013 The Station",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Panic Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Paradox Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Parallax Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pilgrim: Descent Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pinball Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pinsky Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pool Protocol: Loop",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Popup Protocol",
+   "year": 2025,
+   "platforms": "Apple App Store; Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 0 // Reboot Denied",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 13",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 301 _",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 307",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 4: Code Breaker PvP",
+   "year": 2025,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL 5-13",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "protocol : eclipse",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Aegirum",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Break",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Echo",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL ECHO\u2011N",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Meltdown",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Nadir",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Override",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Red",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Smile",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Time",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol UPRISING",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol X",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol \u2013 Bullet Hell",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: BOOM",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Doppelg\u00e4nger",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Echo",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Umbra",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Undead",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol:Shutdown",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Proxima Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "RED PROTOCOL.",
+   "year": 2025,
+   "platforms": "Game Jolt; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rehabilitation Protocol (alpha build)",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Retroid: Cartridge Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "return./protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rhino: LAST PROTOCOL",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rogue Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rogue Robot: Escape Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Salvage Protocol",
+   "year": 2025,
+   "platforms": "Apple App Store; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SCP: Destruction Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Seekprotocol",
+   "year": 2025,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SHADOW PROTOCOL",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SPIN Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "storage protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SysEval: Iteration Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "TACTICAL WARFARE PROTOCOL",
+   "year": 2025,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Terram Reduc Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Amygdala Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Anomaly Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Artifact Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Backrooms : Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Black Market Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Dark Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Descent Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The G.N.A.W. Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Outbreak Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Simulator - Warzone Protocol",
+   "year": 2025,
+   "platforms": "Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Thermal Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Thunder Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "TTM Protocol",
+   "year": 2025,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "TURING.EXE: Fragment Protocol",
+   "year": 2025,
+   "platforms": "Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ULTRASHOT: Kill Protocol",
+   "year": 2025,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Underground Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Undo Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Protocol",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "White Room Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Within Protocol",
+   "year": 2025,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Xeno Defense Protocol",
+   "year": 2025,
+   "platforms": "Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Yami Protocol",
+   "year": 2025,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "YELLOW PROTOCOL",
+   "year": 2025,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "\"Kill signal: Ground Protocol\"",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "001:TIMING PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "A Espi\u00e3: Protocolo Nexo",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Abyss: Final Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt; Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "AEGIS Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Aegis Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "AEGIS PROTOCOL: BREACH",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Aetherline Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "AI Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Airlock Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Alien Horde: Vesper Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Alloy Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Amnesia Protocol 0.2.2",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Anathema Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Anomaly Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "APG Ricochet Protocol",
+   "year": 2026,
+   "platforms": "Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ASH PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Assimilation Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Astro Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Augment Protocol",
+   "year": 2026,
+   "platforms": "Nintendo eShop; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "AURORA PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Automa Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Axiom Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BANNER PROTOCOL",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Banshee Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Beat Sentient Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Biohazard Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Biohazard Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BLACKOUT PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Blackout Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Blackstrike Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Blindspot Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Bluff Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Bomb Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Breach protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Breach Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BREACH PROTOCOL",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Break Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Breeder Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Broke Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Bunker Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Bunker Protocol 2077",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BUNKER PROTOCOL: ANOMALY",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BUNKER PROTOCOL: Black Site",
+   "year": 2026,
+   "platforms": "Apple App Store; Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BUNKER PROTOCOL: Reactor Core",
+   "year": 2026,
+   "platforms": "Apple App Store; Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cardero Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "CHECKMATE PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Checkmate Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Checkmate Protocol 2076",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cigarette Protocol 2 Turbo",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cleaning Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cleanup Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Clicker Hacking: Protocol Edition",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "CLIPSE // PROTOCOLO VERA",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Commando Protocol: Run & Gun",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Contagion Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Containment Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Containment Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Containment Protocol:RED - VR Game",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Countdown Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Counter Protocol: Origins",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Crash Protocol: The Wrong Directive",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Custodial Lesson Protocol: Vault-001",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "CYBER BREACH: The Scam Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Cyber Neon: Core Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "DataStar Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dead City: Red Protocol",
+   "year": 2026,
+   "platforms": "Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dead protocol:outbreak",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Deadhand Protocol: Card RPG",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Deadlock Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Debris Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Deep Core Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Defense Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Deliverance Protocol: Ironrot",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Delivery Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Demon Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Detective Protocol: Crime Sim",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Diptera Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt; Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Disaster Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Disturbed Protocol Zero",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dominion Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "DOT PROTOCOL",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Droid Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dronefall: Aether Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "DUAL PROTOCOL: The Case of Eva & Miles",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dynasty Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ECHO OS: Neyfel Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Echo Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Echo Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Echo Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Eclipse Protocol 2130",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "EgressProtocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Elevator Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ember Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Emergence Protocol (PC)",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Encore Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Enterna Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Escape Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Eskadrila X - Rift Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fazbear's Pizza: Security Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Final Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "FIND THE AI: GHOST PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Firewall Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Five night's at Freddy's Rustclaw : The Agony protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Flood Control Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Flora Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "FNAF: Disassemble Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "FNF - Smile Protocol - MLP CHART",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Fogline protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "FORENSIC - M.E. Protocol",
+   "year": 2026,
+   "platforms": "Nintendo eShop; PlayStation; Steam; Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fracture Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Freddie's: Blackout Protocol WIP",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Freddie's:BlackOut Protocol (CANCELLED FOR THE MEAN TIME)",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "FreeFall Protocol Master",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Frontier Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "G.D.F. PHALANX: Missile Defense Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "GHOST PROTOCOL",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Glitch Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Glitch Protocol Browser Edition",
+   "year": 2026,
+   "platforms": "Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Global Protocol: New World Order",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Gravity protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Gray Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Grid Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Grimwatch: Mutation Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Guard Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hack Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hack Tycoon: Dark Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hamstr Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Harvest Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "HeistProtocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hentai Protocol: Lesson One",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hentai Protocol: Lesson Three",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hentai Protocol: Lesson Two",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hex Trace Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "HOFFMAN PROTOCOL",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Host Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Howl and Disorder: Torture Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hyper Text Transfer Protocol",
+   "year": 2026,
+   "platforms": "Newgrounds; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Idle Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Immunity Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Improbability Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Inferno Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Invasion Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Jump Protocol",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Kepler Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "King's Aegis Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "LaneLock Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Laryen: AI Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store; Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Last Bastion Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Last Breath PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Last Hand Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Liminal Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Loop Defense: Acquisition Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Lucid Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Lunar Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mask Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Match Protocol: System Breach",
+   "year": 2026,
+   "platforms": "Apple App Store; Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Math Defense Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mayday Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "MERDAN: Night Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mesozoic Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Missile Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mustache Protocol",
+   "year": 2026,
+   "platforms": "Googlebook (web)",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mycelium Protocol: Prologue",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "NECHTO: Infection Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Nemesis Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NEON CYBER SURVIVOR: ZERO PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neon Directive - Arcade Protocol",
+   "year": 2026,
+   "platforms": "Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NEON LIFE // PROTOCOL",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neon Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neon Protocol: Nightdome",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neon Survivor - Stealth Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neophyte Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Night Sakura Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Night Sakura Protocol 2",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Night shift: Fazbear's Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Nightwatch Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Niji Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "nocturnal protocol remix",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "nocturnal-protocol but PsychEngine and not good",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "North Bay Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Nova Protocol",
+   "year": 2026,
+   "platforms": "Google Play; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NULL PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NULL PROTOCOL is a third-person action shooter set in a rain-soaked police precinct.",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NULL SECTOR: LAST PROTOCOL",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Nullbreak Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NullGrid: Proxy Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Nullpoint Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Oasis Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Observation Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Omega Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Omega Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Oort Protocol: Perihelion",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Orbit Grid: Protocol Zero",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Orbital Defense Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Orca Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Orp\u0127eo: Protocolo\u00a0\u03a8 (Eur\u00eddice)",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "OVERCLOCK: Neon Survival Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Overclocked Arena: Instability Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "OverDrive Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "OVERDRIVE: Reaction Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Overflow Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Overload Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Paradise Enrichment Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Paragon Protocol: V X V",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Parallel Photon Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Paranoia Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Parasite Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Parcel Protocol: Dispatch",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Party Protocol: Party's On",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pest Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Phantom Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Phantom Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Phantom Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pigeon Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pipeline Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pitfall Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pixel Nightshift: The Vesta Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pixel Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Plasma Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Polygon Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Poppy Platime - Lost Protocol [FANGAME]",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Postmark Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Prime Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Princess Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Prism Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Proctor Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Project Hydrogen: Ghost Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol 049",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 12",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 24",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 24",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol 256",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL 7",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 86: Chernobyl",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 9",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol : Kill Switch",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol : Rain",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol : ZERO",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Adventure",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Bloom",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Cell",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL D.Y.O.L.F",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol data",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Engaged",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL F.F.A.I",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Gardner",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Grid",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol Human",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "protocol memory phase 1 (Eliot\u2019s back reload)",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol memory phase 2 a brand new day (official)",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Nightmare",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol of Proof",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol of the Dead \u2014 Episode 1: Eleven Minutes on Calyx-9",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Omega: Resist and Survive",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Outpost Unity",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol Paradox",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Rhythm",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Shift",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Solari: Escape Room",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Sundog: Rogue Memory Heist",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol T60",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL TOM",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Variance",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol Watchtower",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Z",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Zero or One",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: \"Harmony\"",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: ********",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Annihilation",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Ascent",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Awaken",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Flawless",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Freedom",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Ghost Sync",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Halt",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol: Last Stand",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "PROTOCOL: Loop",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Lost Memory",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: NENNE",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "PROTOCOL: OBEY",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Outbreak",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol: Purge",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Purple",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: RECLAIM",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: Signal Lost",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Starfighter",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: STIGMA",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Umbra",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Umbral",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "PROTOCOL: VOID",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: ZERO",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Zero Fih",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: ZERO RIFT",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol:Chrono",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOLE PANOPTE",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocole Z\u00e9ro",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocole: BLACKOUT",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo 8",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo de Extin\u00e7\u00e3o: Isla Umbra A-06",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Fenda",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Midas",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo R0-B",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Sombra",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo-DMN",
+   "year": 2026,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo: Batata",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Pumpkin protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Purge Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Purge Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PURGE PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Purge Protocol: Zombie Arena",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Purple Zero Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt; Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Quarantine Zone: Border Zombie Checkpoint \u2013 Defense Protocol",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Quarantine Zone: Border Zombie Checkpoint \u2013 Infection Protocol",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rabbit Closed Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rainer Protocol: Run to the Summit",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rainfall Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rat Protocol",
+   "year": 2026,
+   "platforms": "Nintendo eShop; PlayStation; Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Raze Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Recursivity Protocol \u2014 Battle System Alpha",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Reflex Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Relapse Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Relay Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Remnant: Protocol 1",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Requiem Black Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "RICOCHET: Echo Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rift Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Riverline Protocol \u00b7 \u695a\u6cb3\u534f\u8bae",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Robot Factory Escape Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ROOTKIT://\u6b7b (ROOTKIT PROTOCOL DEATH)",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Routing Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rush Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store; Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SableSyn Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Scavenge Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SCP Extraction Protocol",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SCP Foundation: Universe Horror \u2013 Survival Protocol",
+   "year": 2026,
+   "platforms": "Nintendo eShop",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SCP: Chaos Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SCP:Watchman Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Scrap Fire Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Scrap Protocol",
+   "year": 2026,
+   "platforms": "Newgrounds; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Scrapyard Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Second_shot. Shadows of a past protocol failure (Oneshot fan game)",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Security Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Senescence Protocol",
+   "year": 2026,
+   "platforms": "Newgrounds",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Shadow Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Shadow Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Shadow Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SHADOW PROTOCOL",
+   "year": 2026,
+   "platforms": "Game Jolt; itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Shadow Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SHADOW PROTOCOL: ZERO",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Shatter Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Shift 0: Anomaly Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Sigma Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SIGNAL: Merge Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SignalForgeProtocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Silent Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Skybreaker: Rebuild Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Slipmask Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Smile Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Sol Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Sonic.exe The Disaster 2D Remake: Project TD ~ Execution Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Star Seed Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Stardust Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Starfall Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "StarhandProtocol2",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Starward Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "STASIS PROTOCOL",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Stellar Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Sweep Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Synthellia: Awakening Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "System Pixel: Glitch Protocol   \u0418\u0433\u0440\u0430 \u0441\u0434\u0435\u043b\u0430\u043d\u0430 \u0441 \u043f\u043e\u043c\u043e\u0449\u044c\u044e ai",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "System Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Tails.EXE:Corruption Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "TENANT PROTOCOL",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Tension Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The 7 Hour Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Arrival Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Cat Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The End Protocol \u7ec8\u7109\u534f\u8bae",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Eye Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Furry Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Fury Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Ghost Protocol: Echoes of Steel",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Hadal Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Icarus Protocol",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Ishmael Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The M.E.A.T. Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Override Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Protocol: Psychological Assessment",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Salvage Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "the scavenge protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Silent Expedition Echo Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The subject: Protocol zero",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Sunflower Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Unheist Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The: Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Tower Defense Ultimate: Crashfall Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Twilight Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ultrakill 3D Protocol (Very very stoopid game)",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "V.A.U.L.T. PROTOCOL",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Vanguard: Zero-G Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Vault Protocol (A Wire and Rust Game)",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Vermin Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "VER\u00cdDIA: PROTOCOLO ZERO",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Vestigraid: The Echo Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Veto Protocol: Director's Cut",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Future: Hacking Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "VS Protocol",
+   "year": 2026,
+   "platforms": "Game Jolt",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Wake Protocol // Project Hesperus",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Wayfarer Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Whisper_Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "WHUCK Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Winter Survivor Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "WRAITH_PROTOCOL",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "XENOCIDE PROTOCOL",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ZELQARON: Depot Protocol",
+   "year": 2026,
+   "platforms": "Xbox",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Zero One Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Zero One Protocol: Logic",
+   "year": 2026,
+   "platforms": "Apple App Store",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Zombie Day Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Zoo Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Zulu Protocol",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "\u00daltima se\u00f1al: Protocolo Cero",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "\u767d\u8272\u534f\u8bae The White: Protocol",
+   "year": 2026,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "\u7ec8\u7109\u534f\u8bae | Protocol: Endgame",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Archive Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Breaking Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cadaverium Protocol 1994",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Cargo Protocol: Cyberpunk Trains",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "CE-III Protocol: Last Drop",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ConOps21: Subversion Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Contact Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Contagion Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cyber Demon Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Deadship Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Decommission Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Duo Escape: Eden Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Emergent Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Engagement Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Estancia Protocol Zero",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Feramek Protocols",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fox Two Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Frost Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Guardians of the Abyss: Rogue Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hazard Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hephaestus Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Instar Ecdysis: Protocol Limos",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Iteration Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Krevik Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Lobotomy Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "MAGNUM Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mesozoic Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "MYTRA: No Escape Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Observation Protocol: The Observed",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Overflow Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "OVERRIDE PROTOCOL",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Overrun Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL BOUND",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Non-Human",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: Requiem",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: Zero-day",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ramen://protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Regen Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SALUS Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Schizophrenia: R.EM. Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SECTOR GRID: Efficiency Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Spellriggers: Unification Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Bastion Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Core: Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Ignition Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Resilience Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Xenon Protocol",
+   "year": 2027,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "KAELIS: Seraph Protocol",
+   "year": 2028,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "AI Peace Protocol",
+   "year": 2033,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "\"Protocol\"",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": ".synth_protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "A. P. T. : Ascension Protocol Teredo",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "A.I.M. War Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "A.M.B.E.R. PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Aberration Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Abyss Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ACK: Return Protocol",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Agon Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Airstrike Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Anchor Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Angle Protocol \u2014 Tactical Aim Trainer",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ANIMAL USE PROTOCOL",
+   "year": null,
+   "platforms": "GOG; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Annihilate Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Anomaly Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Archivist: Protocol Zero",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Aria Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ARID Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ascension Protocol: Idle Game",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ashes Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Astrea Protocol: Sci-Fi Story",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Backrooms Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Barricade Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Battle Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Battleline SWAT Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Biomech Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Blacklight Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Blackout Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BOOT // Reminiscence Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Boton Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Bounce Protocol: Brick Breaker",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "BREACH PROTOCOL",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Breach Protocol (alpha).",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Breakout Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Bunker Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cape Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Captain Protocol: No-Win",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Chamber Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Chaos Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Checkmate Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cloaked Protocol: Stealth Action Thriller",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "CodeX Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Coneworks Scavenger Fleet Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Conflict Protocol TCG",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Core Protocol:Tetri-Defense",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Corrosion Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cortex Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Country Balls: Power Protocol",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Crimson System: V\u0245\u0394 Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cyber Breach: Protocol Zero",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cyber Sword Immortal: The Heavenly Dao Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Cyberia Protocol : Tower Defense",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "CyberRush: Neon Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dark Mind: Morpheus Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dark Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dead Dock Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Dead Stadium: The Extinction Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Deadlock Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Death Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Decontamination Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Delta 4 Terminal Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Devour Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Diaspora Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Driftkill: Repurpose Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Duct Tape Protocol",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Echo Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ego Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "EL PROTOCOLO",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "El Protocolo Mutazion",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Elevator Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Elimination Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Epsilon Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ERRAPA PROTOCOL : FRONTI\u00c8RE Z\u00c9RO",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Escape Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Escape Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ESCAPE Protocol: Online",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Exile Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Exit Protocol",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Exit Protocol: Emergency",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Expansion Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Extinction Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Fall Protocol: Arcade Survival",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "FRACTURED PROTOCOL",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Galactic Frontiers - Defense Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Garbage Collection Protocol: Failed",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "GENESIS Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Giddy Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Goddess Protocol: Zero",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Goliath: Protocol Zero",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Grillhouse Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "H. Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hestian Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hex Protocol: Neural Network",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "HotFix Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Hours 2\u20134: Dead City Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Human Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Husk Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "I Thought This Was Paradise: Glitch Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Incursion Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Instar Ecdysis: Protocol Limos",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Intake protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "IRON SHADOW : Survival Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Iron Wall Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Justice Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "KILL PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Last Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "LIAM-Protocolo Zero",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Life Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "LITA Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Lockdown Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "LOCUS PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Loop Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Memory Trap: Hidden Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "METAMORPH PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Mirror Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Missing Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mnemosyne Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Mycelium Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NEON PROTOCOL",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NEON Protocol TCG",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Neon Protocol: Idle Cyberpunk",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "New Dawn Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "New Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Nightfall Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NODE: PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "NOVA-7: O \u00daltimo Protocolo",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Number Protocol, mental speed",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Obsolete - Salvation Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Omega Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Omega Protocol",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Oracle: Pythia Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Overclock Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "OVERHEAT PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Override Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Override Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ozersk Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Package Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Panic Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pantheum Protocol : The Vault of Memory",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Payback Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Perspective Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Phantom Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Phantom Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Phoenix Protocol Beta",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pigeon Protocol 2",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PlanetForge Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Plunder Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Pressure Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Probation Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROJECT ZERO: EL ULTIMO PROTOCOLO",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "PROTOCOL",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol \"Tihiy Tunnel\"",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol - Chapter 1: Limbo",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL - Trigger Switch (PUBLIC BETA)",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol // Last Breath",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 0 - beta 0.4.3",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 0.1",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 1578",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 2030",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 73: The Zenith",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 74",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL 87",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol 9: Containment Breach",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Adventure (OUTDATED)",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "protocol apes",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Breach",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Breach",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Breach",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Edge",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Endfall (Rus)",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol HIDE",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "protocol knight: the fallen angel",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Nadir",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Neurophage",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol of Destruction",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Onboarding",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol panic",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol RAID 1.0",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Rift",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Twelve - 1.0",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocol Umbra",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Undeath",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Unplugged",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Virus",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol X14",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol XENO",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Z",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Zero",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Zero",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol Zero",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol zero",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL-05",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol-19",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol-X16",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol-YOLO",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol90: Twin Stick Shooter",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Assimilation",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Best of Luck",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: BLACKOUT",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Debug Blitz",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Elysium",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Entropy",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: First Attack",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Genesis",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: KILL-SWITCH [INFILTRATION_TEST_V0.1]",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Lina\u2013Cyber Roguelike",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Memoriam",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: NOAH",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Rabbit",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Repair",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Sector 14",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PROTOCOL: SOLVER",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Terminate",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Touch Fire",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: U",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol: Zero",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol:Agora-Testing Vanguards",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol:RUN: Endless Runner",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol:VoidShift",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocol_Z",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocole : Hedera",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo 5",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo 70 - O novo c\u00f3digo",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo 86",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Alfa",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Andromeda",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo C.A.P.Y.",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Caspian",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Centinela",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Fracmentado(alfa)",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Gaia",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo J\u00fapiter",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Nicole",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Nueve Vidas",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Ocaso",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Pandora",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo para fugitivos_",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Pesadilla",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Poaht\u00e3 - O Recurso Final",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo Renascimento",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Respiro Zero",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo Vermelho",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo \u00c9den",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo-Xeque-Mate",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Protocolo: 67 Ant\u00e1rtica",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Protocolo:Crytical",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Psion Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Purge Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Purge Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "PURGE://PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ragnar\u00f6k Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rebirth: Denied Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Reclaim: Earth Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Redline Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Redundant Witness Protocol: Two-Player Horror",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Reikoneo: Purge Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Remnant Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Resonance Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Resonance Protocol",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rift Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Rift Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "RIVAL PROTOCOL \u2014 Free Public Alpha",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ROGUE PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Route Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Run Protocol",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Salvage Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SAMOPAL Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Sanity Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SCP: Containment Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "SCP: Dead Letter Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SCP: PROTOCOL 4000-ESHU",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SHADE Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Shadow Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Siege Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Silent Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SINX: PROTOCOL",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SLINGSHOT PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Space Lemur Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Space Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Spartacus Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "SPECIMEN PROTOCOL",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Spectral Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Star Hook Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Stellarvoid: Cold Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Sticky Sticky: Surplus Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Strike Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Subject Zero : Benzene Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Summit Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Terminal Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Acorn Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Astra Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Atlantis Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Bicameral Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Blindside Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "The Cloudvale Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Cloudvale Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Consensus Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "THE DESCENT PROTOCOL.",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "The Elevator Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Exit Protocol",
+   "year": null,
+   "platforms": "PlayStation; Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Exogenesis Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Fool Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Friendship Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Judge\u2019s Quandary: Chimera Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Last Leukocyte: Immune Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "THE OCCULT PROTOCOL",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Phoenix Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Revenant Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Switch Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "The Twilight Hour Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Turncoat Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Ultimo Protocolo Survivor",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Urban Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Velocity Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Verdant Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Vertige Protocol",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "VIEWPORT: The A.R.K. Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Void Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "VOID PROTOCOL",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Vortex Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Vortex Protocol",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "V\u00d3RTEX CERO: Protocolo de Combate",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-13"
+  },
+  {
+   "title": "Wake Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "WEB STORIES: Graveyard Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Whisper Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "YellowRooms: Exit Protocol 0",
+   "year": null,
+   "platforms": "Google Play",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "ZOA Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "Zombie Protocol",
+   "year": null,
+   "platforms": "Steam",
+   "first_counted": "2026-11-15"
+  },
+  {
+   "title": "\u2623\ufe0f SURVIVOR PROTOCOL: BIO-OUTBREAK \u2623\ufe0f",
+   "year": null,
+   "platforms": "itch.io",
+   "first_counted": "2026-11-15"
+  }
+ ]
+}

@@ -14,6 +14,7 @@ Companion to the article *Mustache Protocol and the 1,075 Games Named "Protocol"
 
 ## Data
 
+- `census.csv` / `census.json` — the full verified census: all 1,075 titles with year, platforms, and date first counted.
 - `data.json` — latest sweep output (last swept, candidate sightings).
 - Platform presences at Dec 13, 2026: itch.io 449, Steam 407, Game Jolt 138, App Store 60 (overlap; counted once in the total).
 
