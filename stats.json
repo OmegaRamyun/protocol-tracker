@@ -26,6 +26,34 @@
       "percent": 37.1
     }
   },
+  "template_words": {
+    "source": "GIES, September 29, 2026",
+    "scope": "Steam titles by year",
+    "start_year": 2021,
+    "end_year": 2025,
+    "words": [
+      {
+        "word": "Survivors",
+        "start": 3,
+        "end": 90
+      },
+      {
+        "word": "Backrooms",
+        "start": 1,
+        "end": 66
+      },
+      {
+        "word": "Idle",
+        "start": 20,
+        "end": 96
+      },
+      {
+        "word": "Cozy",
+        "start": 3,
+        "end": 41
+      }
+    ]
+  },
   "platforms_note": "Google Play was not re-checked in December.",
   "mustache_protocol": {
     "title": "Mustache Protocol",

@@ -5,12 +5,13 @@
   const SVG_NS = 'http://www.w3.org/2000/svg';
   const TOP_PARTNER_LIMIT = 8;
   const EXACT_COLLISION_TITLE = 'shadow protocol';
+  const SANS_FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif";
 
   const FEATURED_PLATFORMS = [
-    { key: 'itch.io', label: 'itch.io', fillClass: '', numClass: 'cyan' },
-    { key: 'Steam', label: 'Steam', fillClass: 'mid', numClass: '' },
-    { key: 'Game Jolt', label: 'Game Jolt', fillClass: 'green', numClass: '' },
-    { key: 'Apple App Store', label: 'App Store', fillClass: 'slate', numClass: '' },
+    { key: 'itch.io', label: 'itch.io' },
+    { key: 'Steam', label: 'Steam' },
+    { key: 'Game Jolt', label: 'Game Jolt' },
+    { key: 'Apple App Store', label: 'App Store' },
   ];
 
   const SMALL_NUMBER_WORDS = [
@@ -230,8 +231,8 @@
   }
 
   function setText(id, value) {
-    const el = document.getElementById(id);
-    if (el) el.textContent = value;
+    const elNode = document.getElementById(id);
+    if (elNode) elNode.textContent = value;
   }
 
   function el(tag, className, text) {
@@ -349,8 +350,7 @@
   }
 
   function renderYearChart(metrics) {
-    const svg = document.getElementById('chart-years-svg');
-    if (!svg || metrics.yearEntries.length === 0) return;
+    if (metrics.yearEntries.length === 0) return;
 
     const minYear = metrics.yearEntries[0].year;
     const maxYear = metrics.yearEntries.at(-1).year;
@@ -361,20 +361,6 @@
     const tickStep = niceSteps.find((s) => maxCount / s <= 4.6) ?? Math.ceil(maxCount / 4);
     const yCeiling = Math.max(tickStep, Math.ceil((maxCount * 1.04) / (tickStep / 2)) * (tickStep / 2));
 
-    const viewWidth = 680;
-    const plotLeft = 46;
-    const plotRight = 664;
-    const plotTop = 30;
-    const plotBottom = 222;
-    const plotHeight = plotBottom - plotTop;
-    const innerPad = 6;
-    const usableWidth = plotRight - plotLeft - innerPad * 2;
-    const pitch = usableWidth / slotCount;
-    const barWidth = Math.min(24, Math.max(8, Math.floor(pitch * 0.67)));
-
-    const slotCenter = (idx) => plotLeft + innerPad + pitch * (idx + 0.5);
-    const yFor = (val) => plotBottom - (val / yCeiling) * plotHeight;
-
     const surgeRangeLabel = metrics.surgeStartYear === maxYear
       ? String(maxYear)
       : `${metrics.surgeStartYear}\u2013${maxYear}`;
@@ -383,200 +369,231 @@
       (entry) => `${fmtInt(entry.count)} in ${entry.year}`,
     );
 
-    const nodes = [];
+    // 1. Desktop SVG column chart (single editorial crimson accent + warm neutral grey)
+    const svg = document.getElementById('chart-years-svg');
+    if (svg) {
+      const viewWidth = 740;
+      const viewHeight = 288;
+      const plotLeft = 46;
+      const plotRight = 726;
+      const plotTop = 32;
+      const plotBottom = 244;
+      const plotHeight = plotBottom - plotTop;
+      const innerPad = 8;
+      const usableWidth = plotRight - plotLeft - innerPad * 2;
+      const pitch = usableWidth / slotCount;
+      const barWidth = Math.min(24, Math.max(8, Math.floor(pitch * 0.62)));
 
-    nodes.push(
-      svgEl('title', { id: 'chart-years-title' }, `Dated Protocol game releases by year, ${minYear} to ${maxYear}`),
-      svgEl(
-        'desc',
-        { id: 'chart-years-desc' },
-        `Vertical bar chart of ${fmtInt(metrics.datedCount)} dated Protocol games from ${minYear} to ${maxYear}. ` +
-          `Surge window (${surgeRangeLabel}): ${surgeSummaryParts.join(', ')}. ` +
-          `Combined, ${fmtInt(metrics.surgeCount)} dated titles (${metrics.surgeSharePct} percent) released in ${surgeRangeLabel}.`,
-      ),
-    );
+      const slotCenter = (idx) => plotLeft + innerPad + pitch * (idx + 0.5);
+      const yFor = (val) => plotBottom - (val / yCeiling) * plotHeight;
 
-    // Highlight zone for surge window
-    const surgeStartIdx = Math.max(0, metrics.surgeStartYear - minYear);
-    const surgeLeftX = Math.max(plotLeft, slotCenter(surgeStartIdx) - pitch / 2);
-    const surgeZoneWidth = Math.max(0, plotRight - surgeLeftX);
-    nodes.push(
-      svgEl('rect', {
-        x: surgeLeftX.toFixed(1),
-        y: 24,
-        width: surgeZoneWidth.toFixed(1),
-        height: plotBottom - 24,
-        fill: '#e6b450',
-        'fill-opacity': '0.08',
-      }),
-      svgEl('line', {
-        x1: surgeLeftX.toFixed(1),
-        y1: 24,
-        x2: surgeLeftX.toFixed(1),
-        y2: plotBottom,
-        stroke: '#e6b450',
-        'stroke-opacity': '0.45',
-        'stroke-dasharray': '3 3',
-      }),
-    );
+      const nodes = [];
 
-    // Horizontal gridlines and Y-axis ticks
-    const gridGroup = svgEl('g', { stroke: '#253140', 'stroke-width': 1 });
-    const yAxisGroup = svgEl('g', {
-      fill: '#90a2b6',
-      'font-family': 'ui-monospace, Menlo, Consolas, monospace',
-      'font-size': 11,
-      'text-anchor': 'end',
-    });
+      nodes.push(
+        svgEl('title', { id: 'chart-years-title' }, `Dated Protocol game releases by year, ${minYear} to ${maxYear}`),
+        svgEl(
+          'desc',
+          { id: 'chart-years-desc' },
+          `Column chart of ${fmtInt(metrics.datedCount)} dated Protocol games from ${minYear} to ${maxYear}. ` +
+            `Surge window (${surgeRangeLabel}): ${surgeSummaryParts.join(', ')}. ` +
+            `Combined, ${fmtInt(metrics.surgeCount)} dated titles (${metrics.surgeSharePct} percent) released in ${surgeRangeLabel}.`,
+        ),
+      );
 
-    for (let tick = 0; tick <= yCeiling; tick += tickStep) {
-      const y = yFor(tick);
-      if (y < plotTop - 2) break;
-      gridGroup.appendChild(
+      // Subtle dashed separator at start of surge window
+      const surgeStartIdx = Math.max(0, metrics.surgeStartYear - minYear);
+      const surgeLeftX = Math.max(plotLeft, slotCenter(surgeStartIdx) - pitch / 2);
+      nodes.push(
         svgEl('line', {
-          x1: plotLeft,
-          y1: y.toFixed(1),
-          x2: plotRight,
-          y2: y.toFixed(1),
-          ...(tick === 0 ? { stroke: '#3c4d61' } : {}),
+          x1: surgeLeftX.toFixed(1),
+          y1: 24,
+          x2: surgeLeftX.toFixed(1),
+          y2: plotBottom,
+          stroke: '#9e1b1e',
+          'stroke-opacity': '0.55',
+          'stroke-dasharray': '3 3',
         }),
       );
-      yAxisGroup.appendChild(
-        svgEl('text', { x: 39, y: (y + 4).toFixed(1) }, fmtInt(tick)),
-      );
-    }
-    nodes.push(gridGroup, yAxisGroup);
 
-    // Editorial callout positioned cleanly to the left of the surge line
-    if (surgeLeftX > 250) {
-      const calloutGroup = svgEl('g');
-      const textAnchorX = surgeLeftX - 23;
-      calloutGroup.append(
-        svgEl(
-          'text',
-          {
-            x: textAnchorX.toFixed(1),
-            y: 64,
-            fill: '#e6b450',
-            'font-family': 'ui-monospace, Menlo, Consolas, monospace',
-            'font-size': 12.5,
-            'font-weight': 700,
-            'text-anchor': 'end',
-          },
-          `${fmtInt(metrics.surgeCount)} releases in ${surgeRangeLabel}`,
-        ),
-        svgEl(
-          'text',
-          {
-            x: textAnchorX.toFixed(1),
-            y: 81,
-            fill: '#b8c6d6',
-            'font-family': 'Noto Sans, Segoe UI, Helvetica, Arial, sans-serif',
-            'font-size': 11.5,
-            'text-anchor': 'end',
-          },
-          `${metrics.surgeSharePct}% of all ${fmtInt(metrics.datedCount)} dated titles`,
-        ),
-        svgEl('path', {
-          d: `M${(textAnchorX + 6).toFixed(1)} 60 L${(surgeLeftX - 3).toFixed(1)} 60`,
-          fill: 'none',
-          stroke: '#e6b450',
-          'stroke-width': 1.25,
-        }),
-      );
-      nodes.push(calloutGroup);
-    }
+      // Horizontal gridlines and Y-axis ticks
+      const gridGroup = svgEl('g', { stroke: '#e0ddd5', 'stroke-width': 1 });
+      const yAxisGroup = svgEl('g', {
+        fill: '#5c5a54',
+        'font-family': SANS_FONT,
+        'font-size': 11.5,
+        'text-anchor': 'end',
+      });
 
-    // Bars, value labels, and X-axis year labels
-    const barsGroup = svgEl('g');
-    const valuesGroup = svgEl('g', {
-      fill: '#b8c6d6',
-      'font-family': 'ui-monospace, Menlo, Consolas, monospace',
-      'font-size': 10.5,
-      'text-anchor': 'middle',
-    });
-    const xAxisGroup = svgEl('g', {
-      fill: '#90a2b6',
-      'font-family': 'ui-monospace, Menlo, Consolas, monospace',
-      'font-size': 10.5,
-      'text-anchor': 'middle',
-    });
-
-    for (let yr = minYear; yr <= maxYear; yr += 1) {
-      const idx = yr - minYear;
-      const cx = slotCenter(idx);
-      const count = metrics.yearCounts.get(yr) ?? 0;
-
-      if (count === 0) {
-        barsGroup.appendChild(
+      for (let tick = 0; tick <= yCeiling; tick += tickStep) {
+        const y = yFor(tick);
+        if (y < plotTop - 2) break;
+        gridGroup.appendChild(
           svgEl('line', {
-            x1: cx.toFixed(1),
-            y1: plotBottom,
-            x2: cx.toFixed(1),
-            y2: plotBottom + 4,
-            stroke: '#3c4d61',
+            x1: plotLeft,
+            y1: y.toFixed(1),
+            x2: plotRight,
+            y2: y.toFixed(1),
+            ...(tick === 0 ? { stroke: '#1b1a18', 'stroke-width': 1.25 } : {}),
           }),
         );
-        continue;
+        yAxisGroup.appendChild(
+          svgEl('text', { x: 38, y: (y + 4).toFixed(1) }, fmtInt(tick)),
+        );
+      }
+      nodes.push(gridGroup, yAxisGroup);
+
+      // Direct callout to the left of the surge separator
+      if (surgeLeftX > 250) {
+        const calloutGroup = svgEl('g');
+        const textAnchorX = surgeLeftX - 22;
+        calloutGroup.append(
+          svgEl(
+            'text',
+            {
+              x: textAnchorX.toFixed(1),
+              y: 66,
+              fill: '#9e1b1e',
+              'font-family': SANS_FONT,
+              'font-size': 13,
+              'font-weight': 700,
+              'text-anchor': 'end',
+            },
+            `${fmtInt(metrics.surgeCount)} releases in ${surgeRangeLabel}`,
+          ),
+          svgEl(
+            'text',
+            {
+              x: textAnchorX.toFixed(1),
+              y: 84,
+              fill: '#4f4d47',
+              'font-family': SANS_FONT,
+              'font-size': 12,
+              'text-anchor': 'end',
+            },
+            `${metrics.surgeSharePct}% of ${fmtInt(metrics.datedCount)} dated titles`,
+          ),
+          svgEl('path', {
+            d: `M${(textAnchorX + 6).toFixed(1)} 62 L${(surgeLeftX - 3).toFixed(1)} 62`,
+            fill: 'none',
+            stroke: '#9e1b1e',
+            'stroke-width': 1.25,
+          }),
+        );
+        nodes.push(calloutGroup);
       }
 
-      const rawHeight = (count / yCeiling) * plotHeight;
-      const barHeight = Math.max(1.5, rawHeight);
-      const barY = plotBottom - barHeight;
-      const isPeakYear = yr === maxYear;
-      const isSurgeYear = yr >= metrics.surgeStartYear && yr <= maxYear;
-      const isRampYear = yr >= metrics.surgeStartYear - 2 && yr < metrics.surgeStartYear;
+      // Bars, direct value labels, and X-axis year labels
+      const barsGroup = svgEl('g');
+      const valuesGroup = svgEl('g', {
+        fill: '#4a4842',
+        'font-family': SANS_FONT,
+        'font-size': 11,
+        'text-anchor': 'middle',
+      });
+      const xAxisGroup = svgEl('g', {
+        fill: '#5c5a54',
+        'font-family': SANS_FONT,
+        'font-size': 11.5,
+        'text-anchor': 'middle',
+      });
 
-      let fill = '#5c748e';
-      if (isPeakYear) fill = '#e6b450';
-      else if (isSurgeYear) fill = '#5ccfe6';
-      else if (isRampYear) fill = '#4e89ae';
+      for (let yr = minYear; yr <= maxYear; yr += 1) {
+        const idx = yr - minYear;
+        const cx = slotCenter(idx);
+        const count = metrics.yearCounts.get(yr) ?? 0;
 
-      barsGroup.appendChild(
-        svgEl('rect', {
-          x: (cx - barWidth / 2).toFixed(1),
-          y: barY.toFixed(1),
-          width: barWidth,
-          height: barHeight.toFixed(1),
-          fill,
-          'data-year': yr,
-          'data-count': count,
-        }),
-      );
+        if (count === 0) {
+          barsGroup.appendChild(
+            svgEl('line', {
+              x1: cx.toFixed(1),
+              y1: plotBottom,
+              x2: cx.toFixed(1),
+              y2: plotBottom + 4,
+              stroke: '#9b9890',
+            }),
+          );
+          continue;
+        }
 
-      const valAttrs = {
-        x: cx.toFixed(1),
-        y: Math.max(16, barY - 6).toFixed(1),
-      };
-      if (isPeakYear) {
-        valAttrs.fill = '#e6b450';
-        valAttrs['font-size'] = 13.5;
-        valAttrs['font-weight'] = 700;
-      } else if (isSurgeYear) {
-        valAttrs.fill = '#5ccfe6';
-        valAttrs['font-size'] = 12;
-        valAttrs['font-weight'] = 700;
+        const rawHeight = (count / yCeiling) * plotHeight;
+        const barHeight = Math.max(1.5, rawHeight);
+        const barY = plotBottom - barHeight;
+        const isPeakYear = yr === maxYear;
+        const isSurgeYear = yr >= metrics.surgeStartYear && yr <= maxYear;
+
+        const fill = isSurgeYear ? '#9e1b1e' : '#827f77';
+
+        barsGroup.appendChild(
+          svgEl('rect', {
+            x: (cx - barWidth / 2).toFixed(1),
+            y: barY.toFixed(1),
+            width: barWidth,
+            height: barHeight.toFixed(1),
+            fill,
+            'data-year': yr,
+            'data-count': count,
+          }),
+        );
+
+        const valAttrs = {
+          x: cx.toFixed(1),
+          y: Math.max(16, barY - 7).toFixed(1),
+        };
+        if (isPeakYear) {
+          valAttrs.fill = '#9e1b1e';
+          valAttrs['font-size'] = 13.5;
+          valAttrs['font-weight'] = 700;
+        } else if (isSurgeYear) {
+          valAttrs.fill = '#9e1b1e';
+          valAttrs['font-size'] = 12.5;
+          valAttrs['font-weight'] = 700;
+        }
+        valuesGroup.appendChild(svgEl('text', valAttrs, fmtInt(count)));
+
+        const showFullYear = yr === minYear || yr % 10 === 0 || isSurgeYear;
+        const yearLabel = showFullYear ? String(yr) : `\u2019${String(yr).slice(-2)}`;
+        const xAttrs = { x: cx.toFixed(1), y: 266 };
+        if (isSurgeYear) {
+          xAttrs.fill = '#9e1b1e';
+          xAttrs['font-weight'] = 700;
+        }
+        xAxisGroup.appendChild(svgEl('text', xAttrs, yearLabel));
       }
-      valuesGroup.appendChild(svgEl('text', valAttrs, fmtInt(count)));
 
-      const showFullYear = yr === minYear || yr % 10 === 0 || isSurgeYear;
-      const yearLabel = showFullYear ? String(yr) : `\u2019${String(yr).slice(-2)}`;
-      const xAttrs = { x: cx.toFixed(1), y: 242 };
-      if (isPeakYear) {
-        xAttrs.fill = '#e6b450';
-        xAttrs['font-weight'] = 700;
-      } else if (isSurgeYear) {
-        xAttrs.fill = '#5ccfe6';
-        xAttrs['font-weight'] = 700;
-      }
-      xAxisGroup.appendChild(svgEl('text', xAttrs, yearLabel));
+      nodes.push(barsGroup, valuesGroup, xAxisGroup);
+      svg.setAttribute('viewBox', `0 0 ${viewWidth} ${viewHeight}`);
+      svg.replaceChildren(...nodes);
     }
 
-    nodes.push(barsGroup, valuesGroup, xAxisGroup);
-    svg.setAttribute('viewBox', `0 0 ${viewWidth} 262`);
-    svg.replaceChildren(...nodes);
+    // 2. Mobile horizontal bar list (legible at 390px without shrinking SVG text)
+    const mobileCallout = document.getElementById('mobile-surge-callout');
+    if (mobileCallout) {
+      mobileCallout.replaceChildren(
+        el('strong', '', `${fmtInt(metrics.surgeCount)} releases in ${surgeRangeLabel}:`),
+        document.createTextNode(` ${metrics.surgeSharePct}% of ${fmtInt(metrics.datedCount)} dated titles.`),
+      );
+    }
 
-    // Accessible companion data table
+    const mobileList = document.getElementById('chart-years-mobile-list');
+    if (mobileList) {
+      const rows = metrics.yearEntries.map((entry) => {
+        const isSurge = entry.year >= metrics.surgeStartYear && entry.year <= maxYear;
+        const li = el('li', isSurge ? 'year-bar-row is-surge' : 'year-bar-row');
+        const label = el('span', 'year-bar-label', String(entry.year));
+        const track = el('span', 'year-bar-track');
+        track.setAttribute('aria-hidden', 'true');
+        const fill = el('span', isSurge ? 'year-bar-fill is-accent' : 'year-bar-fill');
+        const pct = Math.max(0.4, (entry.count / maxCount) * 100);
+        fill.style.setProperty('--w', `${pct.toFixed(1)}%`);
+        track.appendChild(fill);
+        const val = el('span', 'year-bar-val', fmtInt(entry.count));
+        li.append(label, track, val);
+        return li;
+      });
+      mobileList.replaceChildren(...rows);
+    }
+
+    // 3. Accessible companion data table
     setText('years-table-caption', `Dated Protocol game releases by year (${fmtInt(metrics.datedCount)} titles)`);
     const tbody = document.getElementById('years-table-body');
     if (tbody) {
@@ -585,9 +602,10 @@
         if (entry.year >= metrics.surgeStartYear && entry.year <= maxYear) {
           tr.className = 'surge-row';
         }
-        const tdYear = el('td', '', String(entry.year));
+        const thYear = el('th', '', String(entry.year));
+        thYear.scope = 'row';
         const tdCount = el('td', 'num', fmtInt(entry.count));
-        tr.append(tdYear, tdCount);
+        tr.append(thYear, tdCount);
         return tr;
       });
       tbody.replaceChildren(...trNodes);
@@ -619,25 +637,22 @@
       setText('census-eyebrow-date', `Verified census \u00b7 ${formattedDate}`);
     }
 
+    // Say the headline count once above the fold (in h1), plus lower-page data notes
     setText('hero-h1-count', totalFmt);
-    setText('deck-count-title', totalFmt);
-    setText('deck-count-floor', totalFmt);
-    setText('count', totalFmt);
-    setText('cell-total-num', totalFmt);
     setText('dossier-total', totalFmt);
     setText('dossier-csv-total', totalFmt);
     setText('platform-total-count', totalFmt);
 
     setText(
-      'ledger-dated-note',
-      `${datedFmt} titles carry a verified release year; ${undatedFmt} have no verified release year.`,
+      'deck-dated-note',
+      `${datedFmt} titles carry a confirmed release year and ${undatedFmt} have none.`,
     );
 
     setText('cell-surge-label', `${surgeRange} share`);
     setText('cell-surge-pct', `${metrics.surgeSharePct}%`);
     setText(
       'cell-surge-desc',
-      `${surgeFmt} of ${datedFmt} released titles with a verified release year appeared in ${surgeRange}.`,
+      `${surgeFmt} of ${datedFmt} dated releases appeared in ${surgeRange}.`,
     );
 
     setText('timeline-dated-eyebrow', `Release timeline \u00b7 ${datedFmt} dated titles`);
@@ -654,20 +669,21 @@
     setText('partner-eyebrow', `Partner words \u00b7 of ${surgeFmt} dated ${surgeRange} titles`);
     setText('shadow-protocol-count', fmtSmallWord(metrics.shadowProtocolCount, true));
 
-    // Platform presences bars
+    // Platform presences bars (monochrome editorial grey scale)
     const platList = document.getElementById('platform-bars-list');
     if (platList) {
       const maxPlat = Math.max(...metrics.featuredPlatforms.map((p) => p.count), 1);
-      const items = metrics.featuredPlatforms.map((plat) => {
+      const items = metrics.featuredPlatforms.map((plat, idx) => {
         const li = document.createElement('li');
         const meta = el('div', 'bar-meta');
         meta.append(
           el('span', 'bar-label', plat.label),
-          el('span', plat.numClass ? `bar-num ${plat.numClass}` : 'bar-num', fmtInt(plat.count)),
+          el('span', 'bar-num', fmtInt(plat.count)),
         );
         const track = el('div', 'bar-track');
         track.setAttribute('aria-hidden', 'true');
-        const fill = el('div', plat.fillClass ? `bar-fill ${plat.fillClass}` : 'bar-fill');
+        const fillClass = idx === 0 ? 'bar-fill is-ink' : (idx === 1 ? 'bar-fill' : 'bar-fill is-muted');
+        const fill = el('div', fillClass);
         fill.style.setProperty('--w', `${((plat.count / maxPlat) * 100).toFixed(2)}%`);
         track.appendChild(fill);
         li.append(meta, track);
@@ -676,7 +692,6 @@
       platList.replaceChildren(...items);
     }
 
-    // Update baseline delta when both census and stats are available
     if (stats && stats.baseline && Number.isFinite(stats.baseline.count)) {
       renderBaselineDelta(metrics, stats);
     }
@@ -690,29 +705,21 @@
     const days = diffCalendarDays(baseDate, censusDate);
     const sign = delta >= 0 ? '+' : '';
     const baseDateText = formatCalendarDate(baseDate);
-    const censusDateText = formatCalendarDate(censusDate);
+
+    setText('cell-delta-num', `${sign}${fmtInt(delta)}`);
 
     if (days !== null && days > 0) {
-      setText('delta-pill', `${sign}${fmtInt(delta)} in ${fmtInt(days)} days`);
+      setText('cell-delta-label', delta >= 0 ? `Added in ${fmtInt(days)} days` : `Change in ${fmtInt(days)} days`);
       const perDay = Math.round(Math.abs(delta) / days);
       const perDayPhrase = perDay > 0 ? `, roughly ${fmtSmallWord(perDay)} a day` : '';
       const dirWord = delta >= 0 ? 'Up' : 'Down';
       setText(
-        'ledger-baseline-note',
-        `${dirWord} from ${fmtInt(baseCount)} on ${baseDateText}${perDayPhrase}.`,
-      );
-      const weeks = days % 7 === 0 ? `${fmtSmallWord(days / 7)} weeks` : `${fmtInt(days)} days`;
-      setText(
-        'cell-total-desc',
-        `Distinct Protocol games on ${censusDateText}, ${dirWord.toLowerCase()} from ${fmtInt(baseCount)} ${weeks} earlier (${sign}${fmtInt(delta)} in ${fmtInt(days)} days).`,
+        'cell-delta-desc',
+        `${dirWord} from the ${fmtInt(baseCount)} baseline on ${baseDateText}${perDayPhrase}.`,
       );
     } else {
-      setText('delta-pill', `${sign}${fmtInt(delta)} since baseline`);
-      setText('ledger-baseline-note', `Baseline ${fmtInt(baseCount)} on ${baseDateText}.`);
-      setText(
-        'cell-total-desc',
-        `Distinct Protocol games on ${censusDateText}, baseline ${fmtInt(baseCount)} on ${baseDateText}.`,
-      );
+      setText('cell-delta-label', 'Since baseline');
+      setText('cell-delta-desc', `Baseline ${fmtInt(baseCount)} on ${baseDateText}.`);
     }
 
     setText('footer-date-range', formatCalendarRange(baseDate, censusDate));
@@ -726,7 +733,74 @@
     return null;
   }
 
-  function renderStatsSections(stats, censusMetrics) {
+  function renderTemplateWords(templateData, controlItems) {
+    if (!templateData || !Array.isArray(templateData.words) || templateData.words.length === 0) {
+      return;
+    }
+
+    const startYear = templateData.start_year;
+    const endYear = templateData.end_year;
+    if (Number.isInteger(startYear)) setText('template-start-year', String(startYear));
+    if (Number.isInteger(endYear)) setText('template-end-year', String(endYear));
+
+    if (Number.isInteger(startYear) && Number.isInteger(endYear)) {
+      setText(
+        'template-words-caption',
+        `${templateData.scope || 'Steam titles by year'} for storefront template words, ${startYear} versus ${endYear}`,
+      );
+    }
+
+    const tbody = document.getElementById('template-words-body');
+    if (tbody) {
+      const trNodes = templateData.words
+        .filter((item) => item && typeof item.word === 'string' && Number.isFinite(item.start) && Number.isFinite(item.end))
+        .map((item) => {
+          const tr = document.createElement('tr');
+          const th = el('th', '', item.word);
+          th.scope = 'row';
+          tr.append(
+            th,
+            el('td', 'num', fmtInt(item.start)),
+            el('td', 'num', fmtInt(item.end)),
+          );
+          return tr;
+        });
+      if (trNodes.length > 0) {
+        tbody.replaceChildren(...trNodes);
+      }
+    }
+
+    const wordNames = templateData.words
+      .map((w) => (w && typeof w.word === 'string' ? w.word.trim() : ''))
+      .filter(Boolean);
+
+    if (wordNames.length > 0) {
+      const peersText = Array.isArray(controlItems) && controlItems.length >= 2
+        ? controlItems.slice(1).map((c) => `${c.word} ${fmtInt(c.count)}`).join(', ')
+        : 'Directive 28, Initiative 25';
+      const leadWord = Array.isArray(controlItems) && controlItems.length >= 1
+        ? controlItems[0].word
+        : 'Protocol';
+      setText(
+        'template-words-framing',
+        `Words like ${formatWordList(wordNames)} tell Steam\u2019s search box a genre, setting, or format. ` +
+          `\u201c${leadWord}\u201d files a game nowhere, and its peer institutional nouns (${peersText}) never moved.`,
+      );
+    }
+
+    const sourceParts = [];
+    if (typeof templateData.source === 'string' && templateData.source.trim()) {
+      sourceParts.push(templateData.source.trim());
+    }
+    if (typeof templateData.scope === 'string' && templateData.scope.trim()) {
+      sourceParts.push(`(${templateData.scope.trim()})`);
+    }
+    if (sourceParts.length > 0) {
+      setText('template-words-source', `Source: ${sourceParts.join(' ')}.`);
+    }
+  }
+
+  function renderStatsSections(stats, censusMetrics, controlItems) {
     if (!stats || typeof stats !== 'object') {
       throw new Error('stats.json is not a valid object');
     }
@@ -745,7 +819,7 @@
         setText('cell-ai-pct', fmtPct1(s26Pct));
         setText(
           'cell-ai-desc',
-          `${fmtInt(ai.steam_2026.disclosed)} of ${fmtInt(ai.steam_2026.total)} Steam Protocol games from ${cohortYear} disclose AI use, ${multMin}\u00d7 to ${multMax}\u00d7 wider ${cohortYear} Steam benchmarks.`,
+          `${fmtInt(ai.steam_2026.disclosed)} of ${fmtInt(ai.steam_2026.total)} titles disclose AI use, ${multMin}\u00d7 to ${multMax}\u00d7 wider ${cohortYear} Steam benchmarks.`,
         );
         setText('ai-heading', `${fmtPct1(s26Pct)} of ${cohortYear} Steam Protocol games disclose AI`);
 
@@ -754,14 +828,14 @@
             label: `${cohortYear} Steam Protocol games`,
             sub: `(${fmtInt(ai.steam_2026.disclosed)} of ${fmtInt(ai.steam_2026.total)})`,
             pct: s26Pct,
-            numClass: 'gold',
-            fillClass: 'gold',
+            numClass: 'is-accent',
+            fillClass: 'is-accent',
           },
           {
             label: 'All Steam Protocol games',
             sub: `(${fmtInt(ai.steam_all.disclosed)} of ${fmtInt(ai.steam_all.total)})`,
             pct: sAllPct,
-            numClass: 'cyan',
+            numClass: '',
             fillClass: '',
           },
           {
@@ -769,7 +843,7 @@
             sub: `(${fmtInt(ai.itch_all.disclosed)} of ${fmtInt(ai.itch_all.total)})`,
             pct: iAllPct,
             numClass: '',
-            fillClass: 'mid',
+            fillClass: 'is-muted',
           },
         ];
 
@@ -807,6 +881,10 @@
           );
         }
       }
+    }
+
+    if (stats.template_words) {
+      renderTemplateWords(stats.template_words, controlItems);
     }
 
     if (typeof stats.platforms_note === 'string' && stats.platforms_note.trim()) {
@@ -860,29 +938,18 @@
 
     const maxCount = Math.max(...items.map((item) => item.count), 1);
 
-    // Hero micro-bars
-    const microWrap = document.getElementById('hero-control-bars');
-    if (microWrap) {
-      microWrap.setAttribute(
-        'aria-label',
-        `Steam title counts: ${items.map((i) => `${i.word} ${fmtInt(i.count)}`).join(', ')}`,
+    // Summary strip comparison figure
+    setText('cell-control-ratio', items.map((i) => fmtInt(i.count)).join(' vs. '));
+    if (items.length >= 2) {
+      const lead = items[0];
+      const others = items.slice(1);
+      setText(
+        'cell-control-desc',
+        `Steam titles matching ${lead.word} against ${formatWordList(others.map((o) => o.word))}.`,
       );
-      const rows = items.map((item, idx) => {
-        const row = el('div', 'micro-bar-row');
-        const wordEl = el('span', idx === 0 ? 'micro-bar-word lead-word' : 'micro-bar-word', item.word);
-        const track = el('span', 'micro-track');
-        track.setAttribute('aria-hidden', 'true');
-        const fill = el('span', idx === 0 ? 'micro-fill primary' : 'micro-fill');
-        fill.style.setProperty('--w', `${((item.count / maxCount) * 100).toFixed(2)}%`);
-        track.appendChild(fill);
-        const val = el('span', 'micro-val', fmtInt(item.count));
-        row.append(wordEl, track, val);
-        return row;
-      });
-      microWrap.replaceChildren(...rows);
     }
 
-    // Control words section bars
+    // Control words section bars (single accent for lead word + neutral grey for controls)
     const list = document.getElementById('control-bars-list');
     if (list) {
       const liNodes = items.map((item, idx) => {
@@ -890,11 +957,11 @@
         const meta = el('div', 'bar-meta');
         meta.append(
           el('span', 'bar-label', `\u201c${item.word}\u201d`),
-          el('span', idx === 0 ? 'bar-num cyan' : 'bar-num', fmtInt(item.count)),
+          el('span', idx === 0 ? 'bar-num is-accent' : 'bar-num', fmtInt(item.count)),
         );
         const track = el('div', 'bar-track');
         track.setAttribute('aria-hidden', 'true');
-        const fill = el('div', idx === 0 ? 'bar-fill' : 'bar-fill slate');
+        const fill = el('div', idx === 0 ? 'bar-fill is-accent' : 'bar-fill is-muted');
         fill.style.setProperty('--w', `${((item.count / maxCount) * 100).toFixed(2)}%`);
         track.appendChild(fill);
         li.append(meta, track);
@@ -929,6 +996,8 @@
         );
       }
     }
+
+    return items;
   }
 
   function renderPartnerWords(csvText) {
@@ -963,7 +1032,7 @@
         const fill = el('span', isNew ? 'partner-fill is-new' : 'partner-fill');
         fill.style.setProperty('--w', `${((item.recent / maxRecent) * 100).toFixed(2)}%`);
         track.appendChild(fill);
-        const val = el('span', 'partner-val', fmtInt(item.recent));
+        const val = el('span', isNew ? 'partner-val is-accent' : 'partner-val', fmtInt(item.recent));
         li.append(wordSpan, track, val);
         return li;
       });
@@ -1073,6 +1142,7 @@
     const failedFiles = [];
     let statsData = null;
     let censusMetrics = null;
+    let controlItems = null;
 
     if (statsRes.status === 'fulfilled') {
       statsData = statsRes.value;
@@ -1091,22 +1161,22 @@
       failedFiles.push('census.json');
     }
 
-    if (statsData !== null) {
-      try {
-        renderStatsSections(statsData, censusMetrics);
-      } catch {
-        if (!failedFiles.includes('stats.json')) failedFiles.push('stats.json');
-      }
-    }
-
     if (controlRes.status === 'fulfilled') {
       try {
-        renderControlWords(controlRes.value);
+        controlItems = renderControlWords(controlRes.value);
       } catch {
         failedFiles.push('control-words.csv');
       }
     } else {
       failedFiles.push('control-words.csv');
+    }
+
+    if (statsData !== null) {
+      try {
+        renderStatsSections(statsData, censusMetrics, controlItems);
+      } catch {
+        if (!failedFiles.includes('stats.json')) failedFiles.push('stats.json');
+      }
     }
 
     if (partnerRes.status === 'fulfilled') {
