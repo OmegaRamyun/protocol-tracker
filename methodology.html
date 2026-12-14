@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methodology — The Protocol Census</title>
+<style>body{background:#0d1117;color:#e6edf3;font-family:"Noto Sans","Segoe UI",Helvetica,Arial,sans-serif;line-height:1.65;max-width:820px;margin:0 auto;padding:48px 24px}a{color:#58c4dc}h1{font-size:36px}h2{margin-top:36px;color:#58c4dc}.muted{color:#9fb0c1}</style></head><body>
+<p><a href="./">&larr; The Protocol Census</a></p>
+<h1>Methodology</h1>
+<p class="muted">How the 1,075-game census was built, so anyone can check it. Dataset: <a href="census.csv">census.csv</a> · <a href="census.json">census.json</a> · <a href="partner-words.csv">partner-words.csv</a> · <a href="control-words.csv">control-words.csv</a></p>
+<h2>Scope</h2>
+<p>Base games with "Protocol" in the title in any capitalization, including Portuguese "Protocolo." Excluded: DLC, demos, bundles, soundtracks, asset packs, comics, books, physical and tabletop games, and non-game apps. Identical titles by different authors count separately.</p>
+<h2>Collection</h2>
+<p>Baseline November 15, 2026: 990 distinct titles swept from itch.io, Steam, Game Jolt, the Apple App Store, and Google Play, merged across platforms under 54 explicit rules with all 104 multi-record title groups hand-adjudicated. Refresh December 13, 2026: the searchable PC and Apple storefronts re-swept, +85 titles, total 1,075. Google Play has no public search API; it was checked manually on December 13 and further candidates are pending verification. Store sweeps continue every six hours; candidate sightings join the verified count only after hand verification.</p>
+<h2>Known limits</h2>
+<p>1,075 is a floor, not a total. itch.io search caps at 54 relevance results with no pagination; the newest-games scan covers about 2,160 games. 332 titles have no verified release year. A dozen possible-duplicate pairs remain from the baseline. One free Steam prologue (<i>Mycelium Protocol: Prologue</i>) is listed by its store as a full game and counted as one.</p>
+<h2>AI disclosure audit</h2>
+<p>Every Steam and itch.io page in the census was checked for its platform AI-disclosure field: Steam 159 of 407 titles disclose (39.1%); 2026 releases 63 of 116 (54.3%, Wilson 95% interval 45.3–63.1%). itch.io 166 of 448 pages disclose (37.1%); among pages that filled the optional field, 166 of 335 (49.6%). Disclosure is self-reported; a missing declaration proves nothing. Steam narrowed its form in January 2026 to player-facing content, exempting development tools including coding assistants, so code assistance is systematically invisible in 2026 Steam numbers. Live-generation split across 160 disclosing Steam apps: 4 live, 37 pre-generated, 1 mixed, 118 unspecified.</p>
+<h2>Control words</h2>
+<p>December 13, 2026, same Steam title-matching method: Protocol 402 titles, Directive 28, Initiative 25. Live search surfaces five fewer Protocol titles than the census's 407, which includes delisted and region-locked pages.</p>
+<h2>Disclosure</h2>
+<p>The author has released a Protocol game, <i>Cigarette Protocol 2 Turbo</i> (itch.io, 2026). It is included in the census.</p>
+</body></html>
