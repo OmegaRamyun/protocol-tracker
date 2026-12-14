@@ -1103,6 +1103,7 @@
 
   .visually-hidden:where(:not(:focus-within, :active)) {
     position: absolute !important;
+    left: -9999px !important;
     clip-path: inset(50%) !important;
     overflow: hidden !important;
     width: 1px !important;
