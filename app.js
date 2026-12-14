@@ -1707,7 +1707,7 @@
       );
 
       setText('star-quote-text', `\u201c${mp.hook_line}\u201d`);
-      setText('star-quote-attr', `Open note to ${mp.star}, from the Protocol Census`);
+      setText('star-quote-attr', 'Mustache Protocol: the star of a trend nobody saw coming.');
     }
 
     if (censusMetrics) {

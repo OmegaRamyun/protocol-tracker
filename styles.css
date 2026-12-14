@@ -44,7 +44,7 @@
     --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Noto Serif", "Liberation Serif", serif;
     --font-mono: ui-monospace, "SFMono-Regular", "Liberation Mono", Menlo, Consolas, monospace;
 
-    --measure: 70rem;
+    --measure: 64rem;
     --measure-doc: 50rem;
     --gutter: clamp(1rem, 3vw, 2.25rem);
   }
@@ -55,7 +55,8 @@
     background: var(--surface);
     color: var(--ink);
     font-family: var(--font-sans);
-    line-height: 1.5;
+    font-size: 17px;
+    line-height: 1.6;
     -webkit-text-size-adjust: 100%;
   }
 
@@ -244,7 +245,7 @@
     }
 
     .primary-nav a {
-      font-size: 0.82rem;
+      font-size: 0.85rem;
     }
 
     .lead-band {
@@ -287,7 +288,7 @@
 
   .data-notice strong {
     color: var(--accent);
-    font-size: 0.76rem;
+    font-size: 0.85rem;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     margin-inline-end: 0.5rem;
@@ -295,7 +296,7 @@
 
   .lead-date {
     font-family: var(--font-mono);
-    font-size: 0.78rem;
+    font-size: 0.85rem;
     font-weight: 600;
     color: var(--ink-muted);
     letter-spacing: 0.02em;
@@ -362,7 +363,7 @@
   }
 
   .platforms-inline {
-    font-size: 0.82rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
   }
 
@@ -377,14 +378,14 @@
 
   .block-scope {
     font-family: var(--font-mono);
-    font-size: 0.77rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
     font-variant-numeric: tabular-nums;
   }
 
   .scope-tag {
     font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-size: 0.85rem;
     font-weight: 600;
     color: var(--accent);
     margin-block-end: 0.2rem;
@@ -395,7 +396,7 @@
     margin-block-start: 1.1rem;
     padding-block-start: 0.65rem;
     border-block-start: 1px solid var(--rule);
-    font-size: 0.9rem;
+    font-size: 0.90rem;
     color: var(--ink-soft);
   }
 
@@ -501,7 +502,7 @@
 
   .star-quote-attr {
     margin-block-start: 0.5rem;
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     font-weight: 600;
     color: var(--ink-muted);
   }
@@ -545,7 +546,7 @@
   }
 
   .source-note {
-    font-size: 0.79rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
     margin-block-start: 0.65rem;
   }
@@ -589,7 +590,7 @@
   }
 
   .clean-table thead th {
-    font-size: 0.74rem;
+    font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 0.04em;
     text-transform: uppercase;
@@ -652,7 +653,7 @@
   }
 
   .control-field label {
-    font-size: 0.76rem;
+    font-size: 0.85rem;
     font-weight: 700;
     color: var(--ink-soft);
   }
@@ -686,7 +687,7 @@
   }
 
   .pill-label {
-    font-size: 0.78rem;
+    font-size: 0.85rem;
     font-weight: 600;
     color: var(--ink-muted);
     margin-inline-end: 0.15rem;
@@ -694,7 +695,7 @@
 
   .filter-pill {
     font: inherit;
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     font-weight: 600;
     color: var(--ink-soft);
     background: var(--surface);
@@ -761,7 +762,7 @@
     }
 
     .explorer-table tbody td {
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: var(--ink-muted);
       margin-block-start: 0.12rem;
     }
@@ -794,7 +795,7 @@
 
   .pager-btn {
     font: inherit;
-    font-size: 0.84rem;
+    font-size: 0.85rem;
     font-weight: 600;
     padding: 0.38rem 0.85rem;
     min-block-size: 36px;
@@ -817,7 +818,7 @@
 
   .pager-info {
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
     font-variant-numeric: tabular-nums;
   }
@@ -870,7 +871,7 @@
     flex-wrap: wrap;
     align-items: baseline;
     gap: 0.2rem 0.65rem;
-    font-size: 0.82rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
   }
 
@@ -905,7 +906,7 @@
 
   .method-line {
     margin-block-start: 0.95rem;
-    font-size: 0.83rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
     line-height: 1.5;
   }
@@ -923,13 +924,13 @@
     align-items: baseline;
     gap: 0.35rem 0.7rem;
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
   }
 
   .raw-files-label {
     font-family: var(--font-sans);
-    font-size: 0.78rem;
+    font-size: 0.85rem;
     font-weight: 700;
     color: var(--ink-soft);
   }
@@ -962,7 +963,7 @@
 
   .pending-label {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -972,7 +973,7 @@
   }
 
   .sweep-meta {
-    font-size: 0.83rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
     margin-block-start: 0.4rem;
   }
@@ -1011,13 +1012,13 @@
 
   .sighting-plat {
     font-family: var(--font-mono);
-    font-size: 0.74rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
     font-variant-numeric: tabular-nums;
   }
 
   .sweep-note {
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
     margin-block-start: 0.65rem;
     max-inline-size: 74ch;
@@ -1030,7 +1031,7 @@
     background: var(--surface-subtle);
     border-block: 1px solid var(--rule-mid);
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
     display: flex;
     align-items: center;
@@ -1043,7 +1044,7 @@
     color: var(--ink);
     text-transform: uppercase;
     letter-spacing: 0.06em;
-    font-size: 0.72rem;
+    font-size: 0.85rem;
   }
 
   .method-section p {
@@ -1061,7 +1062,7 @@
     align-items: flex-end;
     gap: 0.85rem 1.75rem;
     flex-wrap: wrap;
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     color: var(--ink-muted);
   }
 
@@ -1080,7 +1081,7 @@
   }
 
   .footer-caveat {
-    font-size: 0.77rem;
+    font-size: 0.85rem;
     line-height: 1.48;
     color: var(--ink-muted);
     max-inline-size: 74ch;
@@ -1090,7 +1091,7 @@
     font-family: var(--font-mono);
     font-weight: 700;
     color: var(--ink);
-    font-size: 0.9rem;
+    font-size: 0.90rem;
     flex-shrink: 0;
   }
 }
