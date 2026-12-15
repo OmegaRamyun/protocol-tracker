@@ -1,69 +1,15 @@
 {
  "verified_count": 1075,
- "candidate_sightings": 10,
+ "candidate_sightings": 1,
  "census_baseline": 1075,
  "census_date": "2026-12-13",
- "last_swept": "2026-12-15T19:40:11.031593+00:00",
+ "last_swept": "2026-12-15T19:40:50.124318+00:00",
  "new_this_sweep": [],
  "sightings": [
   {
-   "title": "Protocol 36",
-   "platform": "itch.io",
-   "url": "https://theraptor28.itch.io/protocol-36",
-   "first_seen": "2026-12-15T14:12:16.963995+00:00"
-  },
-  {
-   "title": "PROTOCOL 11 (ex SUPER Cute Alien)",
-   "platform": "itch.io",
-   "url": "https://setentia-studios.itch.io/super-cute-alien",
-   "first_seen": "2026-12-15T14:12:16.963995+00:00"
-  },
-  {
-   "title": "Protocol: R.W.S.",
-   "platform": "itch.io",
-   "url": "https://derekvolker.itch.io/protocol-rws",
-   "first_seen": "2026-12-15T14:12:16.963995+00:00"
-  },
-  {
-   "title": "SCP: PROTOCOL 4000-ESHU",
-   "platform": "itch.io",
-   "url": "https://olobosk.itch.io/protocol-4000-eshu",
-   "first_seen": "2026-12-15T14:12:16.963995+00:00"
-  },
-  {
-   "title": "Protocol 060 [v0.15.3]",
-   "platform": "itch.io",
-   "url": "https://raven-hymn.itch.io/protocol-060",
-   "first_seen": "2026-12-15T14:12:16.963995+00:00"
-  },
-  {
    "title": "Code Brown: Protocol",
    "platform": "Steam",
-   "url": null,
-   "first_seen": "2026-12-14T01:41:13.577282+00:00"
-  },
-  {
-   "title": "ROOTKIT://\u6b7b (ROOTKIT PROTOCOL DEATH)",
-   "platform": "Steam",
-   "url": null,
-   "first_seen": "2026-12-14T01:41:13.577282+00:00"
-  },
-  {
-   "title": "G.D.F. PHALANX: Missile Defense Protocol",
-   "platform": "Steam",
-   "url": null,
-   "first_seen": "2026-12-14T01:41:13.577282+00:00"
-  },
-  {
-   "title": "DUAL PROTOCOL: The Case of Eva &amp; Miles",
-   "platform": "Steam",
-   "url": null,
-   "first_seen": "2026-12-14T01:41:13.577282+00:00"
-  },
-  {
-   "title": "Protocol:hyperspace Diver",
-   "platform": "App Store",
-   "url": "https://apps.apple.com/us/app/protocol-hyperspace-diver/id1124788464?uo=4",
+   "url": "https://store.steampowered.com/app/4738630/",
    "first_seen": "2026-12-14T01:41:13.577282+00:00"
   }
  ],
