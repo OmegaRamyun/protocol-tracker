@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Methodology: The Protocol Census</title>
-<meta name="description" content="How the 1,075-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
+<meta name="description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="doc-page">
@@ -24,9 +24,9 @@
 
   <main id="main">
     <div class="doc-head">
-      <p class="lead-date">Methodology &middot; December 13, 2026</p>
+      <p class="lead-date">Methodology &middot; December 15, 2026</p>
       <h1 id="main-heading" tabindex="-1">Methodology</h1>
-      <p class="thesis">How the 1,075-game census was built, so anyone can check it.</p>
+      <p class="thesis">How the 1,076-game census was built, so anyone can check it.</p>
       <div class="dataset-strip">
         <strong>Dataset</strong>
         <a href="census.csv">census.csv</a>
@@ -49,22 +49,22 @@
 
       <section class="method-section" id="collection">
         <h2>Collection</h2>
-        <p>Baseline November 15, 2026: 990 distinct titles swept from itch.io, Steam, Game Jolt, the Apple App Store, and Google Play, merged across platforms under 54 explicit rules with all 104 multi-record title groups hand-adjudicated. Refresh December 13, 2026: the searchable PC and Apple storefronts re-swept, +85 titles, total 1,075. Google Play has no public search API; it was checked manually on December 13 and further candidates are pending verification. Store sweeps continue every six hours; candidate sightings join the verified count only after hand verification.</p>
+        <p>Baseline November 15, 2026: 990 distinct titles swept from itch.io, Steam, Game Jolt, the Apple App Store, and Google Play, merged across platforms under 54 explicit rules with all 104 multi-record title groups hand-adjudicated. Refresh December 13, 2026: the searchable PC and Apple storefronts re-swept, +85 titles, total 1,075. December 15, 2026: <i>Code Brown: Protocol</i> (Steam, full release December 7, 2026) hand-verified from sweep candidates and added, total 1,076. Google Play has no public search API; it was checked manually on December 13 and further candidates are pending verification. Store sweeps continue every six hours; candidate sightings join the verified count only after hand verification.</p>
       </section>
 
       <section class="method-section" id="limits">
         <h2>Known limits</h2>
-        <p>1,075 is a floor, not a total. itch.io search caps at 54 relevance results with no pagination; the newest-games scan covers about 2,160 games. 332 titles have no verified release year. A dozen possible-duplicate pairs remain from the baseline. One free Steam prologue (<i>Mycelium Protocol: Prologue</i>) is listed by its store as a full game and counted as one.</p>
+        <p>1,076 is a floor, not a total. itch.io search caps at 54 relevance results with no pagination; the newest-games scan covers about 2,160 games. 332 titles have no verified release year. A dozen possible-duplicate pairs remain from the baseline. One free Steam prologue (<i>Mycelium Protocol: Prologue</i>) is listed by its store as a full game and counted as one.</p>
       </section>
 
       <section class="method-section" id="ai-disclosure">
         <h2>AI disclosure audit</h2>
-        <p>Every Steam and itch.io page in the census was checked for its platform AI-disclosure field: Steam 159 of 407 titles disclose (39.1%); 2026 releases 63 of 116 (54.3%, Wilson 95% interval 45.3&ndash;63.1%). itch.io 166 of 448 pages disclose (37.1%); among pages that filled the optional field, 166 of 335 (49.6%). Disclosure is self-reported; a missing declaration proves nothing. Steam narrowed its form in January 2026 to player-facing content, exempting development tools including coding assistants, so code assistance is systematically invisible in 2026 Steam numbers. Live-generation split across 160 disclosing Steam apps: 4 live, 37 pre-generated, 1 mixed, 118 unspecified.</p>
+        <p>Every Steam and itch.io page in the census was checked for its platform AI-disclosure field: Steam 160 of 408 titles disclose (39.2%); 2026 releases 64 of 117 (54.7%, Wilson 95% interval 45.7&ndash;63.4%). itch.io 166 of 448 pages disclose (37.1%); among pages that filled the optional field, 166 of 335 (49.6%). Disclosure is self-reported; a missing declaration proves nothing. Steam narrowed its form in January 2026 to player-facing content, exempting development tools including coding assistants, so code assistance is systematically invisible in 2026 Steam numbers. Live-generation split across 160 disclosing Steam apps: 4 live, 37 pre-generated, 1 mixed, 118 unspecified.</p>
       </section>
 
       <section class="method-section" id="control-words">
         <h2>Control words</h2>
-        <p>December 13, 2026, same Steam title-matching method: Protocol 402 titles, Directive 28, Initiative 25. Live search surfaces five fewer Protocol titles than the census&rsquo;s 407, which includes delisted and region-locked pages.</p>
+        <p>December 13, 2026, same Steam title-matching method: Protocol 402 titles, Directive 28, Initiative 25. Live search surfaces six fewer Protocol titles than the census&rsquo;s 408, which includes delisted and region-locked pages.</p>
       </section>
 
       <section class="method-section" id="disclosure">

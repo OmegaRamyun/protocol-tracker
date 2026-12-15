@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "census_date": "2026-12-13",
+  "census_date": "2026-12-15",
   "baseline": {
     "count": 990,
     "date": "2026-11-15"
@@ -9,16 +9,16 @@
   "ai_disclosure": {
     "steam_2026": {
       "year": 2026,
-      "disclosed": 63,
-      "total": 116,
-      "percent": 54.3,
-      "benchmark_multiplier_min": 1.35,
-      "benchmark_multiplier_max": 1.76
+      "disclosed": 64,
+      "total": 117,
+      "percent": 54.7,
+      "benchmark_multiplier_min": 1.36,
+      "benchmark_multiplier_max": 1.77
     },
     "steam_all": {
-      "disclosed": 159,
-      "total": 407,
-      "percent": 39.1
+      "disclosed": 160,
+      "total": 408,
+      "percent": 39.2
     },
     "itch_all": {
       "disclosed": 166,
