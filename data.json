@@ -3,13 +3,14 @@
  "candidate_sightings": 0,
  "census_baseline": 1076,
  "census_date": "2026-12-15",
- "last_swept": "2026-12-16T08:12:12.746742+00:00",
+ "last_swept": "2026-12-16T14:12:21.050329+00:00",
  "new_this_sweep": [],
  "sightings": [],
- "errors": {},
+ "errors": {
+  "itch.io": "The read operation timed out"
+ },
  "stores_checked": [
   "Steam",
-  "itch.io",
   "App Store"
  ]
 }
