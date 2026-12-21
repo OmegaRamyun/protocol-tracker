@@ -190,7 +190,8 @@
       const title = String(g.title ?? '').trim();
       const stores = String(g.platforms ?? '').split(';').map((p) => p.trim()).filter(Boolean);
       const year = Number.isInteger(g.year) ? g.year : null;
-      let group = 'unknown';
+      // Later: announced for a future year, or on a store page that says it isn't out yet
+      let group = g.status === 'unreleased' ? 'later' : 'unknown';
       if (year !== null) group = year > censusYear ? 'later' : 'dated';
       return {
         title,
@@ -219,7 +220,7 @@
         games: dated.filter((g) => g.year === year),
       });
     }
-    stacks.push({ filter: 'later', label: `${censusYear + 1}+`, state: 'is-later', games: later });
+    stacks.push({ filter: 'later', label: 'Later', state: 'is-later', games: later });
     stacks.push({ filter: 'unknown', label: 'No year', state: 'is-unknown', games: unknown });
 
     const storeCounts = STORES.map((s) => ({ ...s, count: games.filter((g) => g.stores.includes(s.key)).length }));
@@ -238,6 +239,11 @@
       storeCounts,
       elsewhereCount: games.filter((g) => g.elsewhere).length,
     };
+  }
+
+  function yearText(game) {
+    if (game.year !== null) return String(game.year);
+    return game.group === 'later' ? 'Not out yet' : 'No year';
   }
 
   function matchesYear(game, filter) {
@@ -316,7 +322,7 @@
       active?.classList.remove('is-active');
       active = mark;
       mark.classList.add('is-active');
-      const when = game.year === null ? 'no release year found' : String(game.year);
+      const when = game.year === null && game.group === 'unknown' ? 'no release year found' : yearText(game).replace(/^N/, 'n');
       tip.replaceChildren(el('strong', {}, game.title), `${game.storeText}, ${when}`);
       tip.hidden = false;
 
@@ -348,7 +354,7 @@
     setText('floor-count', total);
     setText('legend-before', `Before ${census.surgeRange.slice(0, 4)}`);
     setText('legend-recent', census.surgeRange.replace('\u2013', ' and '));
-    setText('legend-later', `Announced for ${census.censusYear + 1} or later`);
+    setText('legend-later', 'Not out yet');
     renderStacks(census);
   }
 
@@ -598,7 +604,7 @@
       'li',
       {},
       el('strong', {}, g.title),
-      el('span', {}, `${g.storeText}, ${g.year ?? 'no year'}`),
+      el('span', {}, `${g.storeText}, ${yearText(g).replace(/^N/, 'n')}`),
     )));
 
     const counts = new Map();
@@ -641,7 +647,7 @@
       ...census.stacks.slice(-2).filter((s) => s.games.length > 0).map((s) => el(
         'option',
         { value: s.filter },
-        `${s.filter === 'later' ? `${s.label.slice(0, -1)} or later` : 'No year found'} (${fmtInt(s.games.length)})`,
+        `${s.filter === 'later' ? 'Not out yet' : 'No year found'} (${fmtInt(s.games.length)})`,
       )),
     );
     const isNew = (g) => Boolean(baseDate) && g.added > baseDate;
@@ -651,7 +657,7 @@
     // Newest years first, then announced games, then games with no year
     const rank = { dated: 0, later: 1, unknown: 2 };
     const ordered = [...census.games].sort((a, b) => rank[a.group] - rank[b.group]
-      || (a.group === 'later' ? a.year - b.year : b.year - a.year)
+      || (a.group === 'later' ? (a.year ?? 9999) - (b.year ?? 9999) : b.year - a.year)
       || compareTitles(a, b));
 
     function filters() {
@@ -663,7 +669,7 @@
       if (f.q) parts.push(`matching \u201c${f.q}\u201d`);
       if (f.store) parts.push(f.store === ELSEWHERE ? 'in other stores' : `on ${storeLabel(f.store)}`);
       if (f.year === 'unknown') parts.push('with no release year');
-      else if (f.year === 'later') parts.push(`for ${census.censusYear + 1} or later`);
+      else if (f.year === 'later') parts.push('not out yet');
       else if (f.year) parts.push(`from ${f.year}`);
       if (f.added && baseDate) parts.push(`added since ${fmtMonthDay(baseDate)}`);
       return parts.join(' ');
@@ -691,7 +697,7 @@
           {},
           el('th', { scope: 'row' }, g.title),
           el('td', {}, g.storeText),
-          el('td', { class: 'num' }, g.year === null ? 'No year' : String(g.year)),
+          el('td', { class: 'num' }, yearText(g)),
         )));
       }
 

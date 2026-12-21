@@ -1,5 +1,6 @@
 {
  "generated": "2026-12-15",
+ "years_checked": "2026-12-21",
  "count": 1076,
  "games": [
   {
@@ -1804,7 +1805,7 @@
   },
   {
    "title": "Break Protocol",
-   "year": 2026,
+   "year": 2027,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -2536,7 +2537,7 @@
   },
   {
    "title": "Math Defense Protocol",
-   "year": 2026,
+   "year": 2027,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -3778,7 +3779,7 @@
   },
   {
    "title": "Star Seed Protocol",
-   "year": 2026,
+   "year": 2027,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -4366,9 +4367,10 @@
   },
   {
    "title": "PROTOCOL BOUND",
-   "year": 2027,
+   "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Protocol Non-Human",
@@ -4414,9 +4416,10 @@
   },
   {
    "title": "SECTOR GRID: Efficiency Protocol",
-   "year": 2027,
+   "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Spellriggers: Unification Protocol",
@@ -4476,7 +4479,8 @@
    "title": ".synth_protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "A. P. T. : Ascension Protocol Teredo",
@@ -4486,13 +4490,13 @@
   },
   {
    "title": "A.I.M. War Protocol",
-   "year": null,
+   "year": 2027,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
   {
    "title": "A.M.B.E.R. PROTOCOL",
-   "year": null,
+   "year": 2026,
    "platforms": "Steam",
    "first_counted": "2026-12-13"
   },
@@ -4500,7 +4504,8 @@
    "title": "Aberration Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Abyss Protocol",
@@ -4518,19 +4523,22 @@
    "title": "Agon Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Airstrike Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Anchor Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Angle Protocol — Tactical Aim Trainer",
@@ -4542,7 +4550,8 @@
    "title": "ANIMAL USE PROTOCOL",
    "year": null,
    "platforms": "GOG; Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Annihilate Protocol",
@@ -4554,13 +4563,15 @@
    "title": "Anomaly Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Archivist: Protocol Zero",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Aria Protocol",
@@ -4582,7 +4593,7 @@
   },
   {
    "title": "Ashes Protocol",
-   "year": null,
+   "year": 2026,
    "platforms": "Steam",
    "first_counted": "2026-12-13"
   },
@@ -4596,13 +4607,15 @@
    "title": "Backrooms Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Barricade Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Battle Protocol",
@@ -4614,31 +4627,36 @@
    "title": "Battleline SWAT Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Biomech Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Blacklight Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Blackout Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "BOOT // Reminiscence Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "Boton Protocol",
@@ -4674,13 +4692,15 @@
    "title": "Bunker Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Cape Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Captain Protocol: No-Win",
@@ -4692,11 +4712,12 @@
    "title": "Chamber Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Chaos Protocol",
-   "year": null,
+   "year": 2027,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -4704,25 +4725,29 @@
    "title": "Checkmate Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Cloaked Protocol: Stealth Action Thriller",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "CodeX Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Coneworks Scavenger Fleet Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Conflict Protocol TCG",
@@ -4740,13 +4765,15 @@
    "title": "Corrosion Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Cortex Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Country Balls: Power Protocol",
@@ -4758,7 +4785,8 @@
    "title": "Crimson System: VɅΔ Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Cyber Breach: Protocol Zero",
@@ -4770,7 +4798,8 @@
    "title": "Cyber Sword Immortal: The Heavenly Dao Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Cyberia Protocol : Tower Defense",
@@ -4788,47 +4817,54 @@
    "title": "Dark Mind: Morpheus Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Dark Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Dead Dock Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Dead Stadium: The Extinction Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Deadlock Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Death Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Decontamination Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Delta 4 Terminal Protocol",
-   "year": null,
+   "year": 2026,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -4836,19 +4872,22 @@
    "title": "Devour Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Diaspora Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "Driftkill: Repurpose Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Duct Tape Protocol",
@@ -4890,13 +4929,15 @@
    "title": "Elimination Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Epsilon Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "ERRAPA PROTOCOL : FRONTIÈRE ZÉRO",
@@ -4908,25 +4949,29 @@
    "title": "Escape Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Escape Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "ESCAPE Protocol: Online",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Exile Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Exit Protocol",
@@ -4938,19 +4983,22 @@
    "title": "Exit Protocol: Emergency",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Expansion Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Extinction Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Fall Protocol: Arcade Survival",
@@ -4968,7 +5016,8 @@
    "title": "Galactic Frontiers - Defense Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Garbage Collection Protocol: Failed",
@@ -4980,25 +5029,29 @@
    "title": "GENESIS Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Giddy Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Goliath: Protocol Zero",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Grillhouse Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "H. Protocol",
@@ -5022,25 +5075,29 @@
    "title": "HotFix Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Hours 2–4: Dead City Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Human Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Husk Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "I Thought This Was Paradise: Glitch Protocol",
@@ -5052,7 +5109,8 @@
    "title": "Incursion Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Instar Ecdysis: Protocol Limos",
@@ -5064,37 +5122,43 @@
    "title": "Intake protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "IRON SHADOW : Survival Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Iron Wall Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Justice Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "KILL PROTOCOL",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "Last Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "LIAM-Protocolo Zero",
@@ -5106,13 +5170,15 @@
    "title": "Life Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "LITA Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Lockdown Protocol",
@@ -5124,7 +5190,8 @@
    "title": "LOCUS PROTOCOL",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Loop Protocol",
@@ -5136,13 +5203,15 @@
    "title": "Memory Trap: Hidden Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "METAMORPH PROTOCOL",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "Mirror Protocol",
@@ -5154,7 +5223,8 @@
    "title": "Missing Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Mnemosyne Protocol",
@@ -5166,7 +5236,8 @@
    "title": "Mycelium Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "NEON PROTOCOL",
@@ -5188,7 +5259,7 @@
   },
   {
    "title": "New Dawn Protocol",
-   "year": null,
+   "year": 2026,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -5202,11 +5273,12 @@
    "title": "Nightfall Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "NODE: PROTOCOL",
-   "year": null,
+   "year": 2026,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -5226,13 +5298,15 @@
    "title": "Obsolete - Salvation Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Omega Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Omega Protocol",
@@ -5244,7 +5318,8 @@
    "title": "Oracle: Pythia Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Overclock Protocol",
@@ -5256,7 +5331,8 @@
    "title": "OVERHEAT PROTOCOL",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Override Protocol",
@@ -5272,7 +5348,7 @@
   },
   {
    "title": "Ozersk Protocol",
-   "year": null,
+   "year": 2026,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -5280,13 +5356,15 @@
    "title": "Package Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "Panic Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Pantheum Protocol : The Vault of Memory",
@@ -5298,25 +5376,29 @@
    "title": "Payback Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Perspective Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Phantom Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Phantom Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Phoenix Protocol Beta",
@@ -5328,31 +5410,36 @@
    "title": "Pigeon Protocol 2",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "PlanetForge Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Plunder Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Pressure Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Probation Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "PROJECT ZERO: EL ULTIMO PROTOCOLO",
@@ -5442,7 +5529,8 @@
    "title": "Protocol 73: The Zenith",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "PROTOCOL 87",
@@ -5550,7 +5638,8 @@
    "title": "Protocol Rift",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Protocol Twelve - 1.0",
@@ -5604,7 +5693,8 @@
    "title": "Protocol Zero",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Protocol Zero",
@@ -5658,13 +5748,15 @@
    "title": "Protocol: Assimilation",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Protocol: Best of Luck",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "PROTOCOL: BLACKOUT",
@@ -5694,13 +5786,15 @@
    "title": "Protocol: First Attack",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Protocol: Genesis",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "PROTOCOL: KILL-SWITCH [INFILTRATION_TEST_V0.1]",
@@ -5722,7 +5816,7 @@
   },
   {
    "title": "PROTOCOL: NOAH",
-   "year": null,
+   "year": 2026,
    "platforms": "Steam",
    "first_counted": "2026-11-15"
   },
@@ -5754,7 +5848,8 @@
    "title": "Protocol: Terminate",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Protocol: Touch Fire",
@@ -5802,7 +5897,8 @@
    "title": "Protocole : Hedera",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Protocolo 5",
@@ -5958,7 +6054,8 @@
    "title": "Psion Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Purge Protocol",
@@ -5976,49 +6073,57 @@
    "title": "PURGE://PROTOCOL",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Ragnarök Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Rebirth: Denied Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Reclaim: Earth Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Redline Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Redundant Witness Protocol: Two-Player Horror",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "Reikoneo: Purge Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Remnant Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Resonance Protocol",
@@ -6036,13 +6141,15 @@
    "title": "Rift Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Rift Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "RIVAL PROTOCOL — Free Public Alpha",
@@ -6054,13 +6161,15 @@
    "title": "ROGUE PROTOCOL",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Route Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Run Protocol",
@@ -6078,25 +6187,29 @@
    "title": "SAMOPAL Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Sanity Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "SCP: Containment Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "SCP: Dead Letter Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "SCP: PROTOCOL 4000-ESHU",
@@ -6108,7 +6221,8 @@
    "title": "SHADE Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Shadow Protocol",
@@ -6120,7 +6234,8 @@
    "title": "Siege Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Silent Protocol",
@@ -6138,7 +6253,8 @@
    "title": "SLINGSHOT PROTOCOL",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Space Lemur Protocol",
@@ -6168,25 +6284,29 @@
    "title": "Spectral Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Star Hook Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "Stellarvoid: Cold Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Sticky Sticky: Surplus Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Strike Protocol",
@@ -6198,7 +6318,8 @@
    "title": "Subject Zero : Benzene Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Summit Protocol",
@@ -6210,19 +6331,22 @@
    "title": "Terminal Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Acorn Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Astra Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Atlantis Protocol",
@@ -6234,13 +6358,15 @@
    "title": "The Bicameral Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Blindside Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "The Cloudvale Protocol",
@@ -6252,7 +6378,8 @@
    "title": "The Cloudvale Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Consensus Protocol",
@@ -6264,19 +6391,22 @@
    "title": "THE DESCENT PROTOCOL.",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-12-13"
+   "first_counted": "2026-12-13",
+   "status": "unreleased"
   },
   {
    "title": "The Elevator Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Exit Protocol",
    "year": null,
    "platforms": "PlayStation; Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Exogenesis Protocol",
@@ -6288,49 +6418,57 @@
    "title": "The Fool Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Friendship Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Judge’s Quandary: Chimera Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Last Leukocyte: Immune Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Phoenix Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Revenant Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Switch Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "The Twilight Hour Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Turncoat Protocol",
@@ -6348,7 +6486,8 @@
    "title": "Urban Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Velocity Protocol",
@@ -6360,7 +6499,8 @@
    "title": "Verdant Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Vertige Protocol",
@@ -6372,19 +6512,22 @@
    "title": "VIEWPORT: The A.R.K. Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Void Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Void Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Void Protocol",
@@ -6402,7 +6545,8 @@
    "title": "Vortex Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Vortex Protocol",
@@ -6420,19 +6564,22 @@
    "title": "Wake Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "WEB STORIES: Graveyard Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Whisper Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "YellowRooms: Exit Protocol 0",
@@ -6444,13 +6591,15 @@
    "title": "ZOA Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "Zombie Protocol",
    "year": null,
    "platforms": "Steam",
-   "first_counted": "2026-11-15"
+   "first_counted": "2026-11-15",
+   "status": "unreleased"
   },
   {
    "title": "☣️ SURVIVOR PROTOCOL: BIO-OUTBREAK ☣️",

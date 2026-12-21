@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21">
 <meta property="og:image:width" content="2048">
 <meta property="og:image:height" content="1152">
-<meta property="og:image:alt" content="1,076 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 129 in 2025 and 432 in 2026.">
+<meta property="og:image:alt" content="1,076 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 129 in 2025 and 436 in 2026.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Methodology: The Protocol Census">
 <meta name="twitter:description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
@@ -80,7 +80,8 @@
           <p>1,076 is a floor, not a total.</p>
           <ul>
             <li>itch.io search returns at most 54 results with no further pages. The scan of its newest games covers about 2,160.</li>
-            <li>332 titles have no verified release year.</li>
+            <li>177 titles have no release year that could be found. Another 200 are not out yet: 52 have an announced year and 148 don&rsquo;t.</li>
+            <li>Steam release years were checked again on December 21, 2026. A game that has slipped moves to its new year, unless it already came out in another store.</li>
             <li>A dozen possible duplicate pairs remain from the first count.</li>
             <li>One free Steam prologue, <cite>Mycelium Protocol: Prologue</cite>, is listed by its store as a full game and counted as one.</li>
           </ul>
@@ -98,13 +99,13 @@
               <tr><th scope="col">Games</th><th scope="col" class="num">Disclose</th><th scope="col" class="num">Checked</th><th scope="col" class="num">Share</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Steam, 2026 releases</th><td class="num">64</td><td class="num">117</td><td class="num">54.7%</td></tr>
+              <tr><th scope="row">Steam, 2026 releases</th><td class="num">68</td><td class="num">121</td><td class="num">56.2%</td></tr>
               <tr><th scope="row">Steam, all years</th><td class="num">160</td><td class="num">408</td><td class="num">39.2%</td></tr>
               <tr><th scope="row">itch.io, all pages</th><td class="num">166</td><td class="num">448</td><td class="num">37.1%</td></tr>
               <tr><th scope="row">itch.io, pages that filled in the field</th><td class="num">166</td><td class="num">335</td><td class="num">49.6%</td></tr>
             </tbody>
           </table>
-          <p>The 95% interval (Wilson) for the 2026 Steam share is 45.7% to 63.4%.</p>
+          <p>The 2026 row was read again on December 21, 2026, one page at a time. It leaves out <cite>XENOCIDE PROTOCOL</cite>, which Steam no longer lists. The other rows are from December 13 to 15. The 95% interval (Wilson) for the 2026 Steam share is 47.3% to 64.7%.</p>
           <p>Disclosure is self-reported, and a missing declaration proves nothing. In January 2026 Steam narrowed its form to content players see, exempting development tools including coding assistants, so code assistance does not show up in the 2026 Steam numbers.</p>
           <p>Of the 160 Steam apps that disclose, 4 describe live generation during play, 37 describe pre-generated material, 1 is mixed and 118 don&rsquo;t say.</p>
         </div>
@@ -115,7 +116,7 @@
         <h2 id="ai-benchmarks-h">What the Steam rate is compared with</h2>
         <div class="answer">
           <p>Protocol games are compared with two outside counts of Steam as a whole: a <a href="https://fragwyz.substack.com/p/three-years-of-ai-on-steam">census by Haro</a> (30.8% of games from January to July 2026) and a <a href="https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/">count by u/ploz reported by Dexerto</a> (40.1% from January to early November 2026, and 49.9% in October alone).</p>
-          <p>The 54.7% share is 1.36 to 1.78 times the two year-to-date rates, a gap too large to be chance (z&nbsp;=&nbsp;3.2 against 40.1%). Against October alone the gap is not statistically significant (z&nbsp;=&nbsp;1.04, p&nbsp;&asymp;&nbsp;0.30).</p>
+          <p>The 56.2% share is 1.40 to 1.82 times the two year-to-date rates, a gap too large to be chance (z&nbsp;=&nbsp;3.6 against 40.1%). Against October alone the gap is not statistically significant (z&nbsp;=&nbsp;1.39, p&nbsp;&asymp;&nbsp;0.17).</p>
         </div>
       </div>
     </section>
@@ -141,7 +142,7 @@
             </tbody>
           </table>
           <p>The share since 2025 is higher for Protocol than for either group, by more than chance would explain (Fisher&rsquo;s exact test, p &lt; 0.001 for both). It is no higher than for &ldquo;Directive&rdquo; alone, which has far fewer games. The <a href="similar-words.csv">full table</a> has every word by year.</p>
-          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly: it shows 108 Protocol games for 2026, against the census&rsquo;s 118.</p>
+          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly: it shows 108 Protocol games for 2026, against the census&rsquo;s 122.</p>
         </div>
       </div>
     </section>

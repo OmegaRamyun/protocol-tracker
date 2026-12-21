@@ -9,11 +9,11 @@
   "ai_disclosure": {
     "steam_2026": {
       "year": 2026,
-      "disclosed": 64,
-      "total": 117,
-      "percent": 54.7,
-      "benchmark_multiplier_min": 1.36,
-      "benchmark_multiplier_max": 1.78
+      "disclosed": 68,
+      "total": 121,
+      "percent": 56.2,
+      "benchmark_multiplier_min": 1.4,
+      "benchmark_multiplier_max": 1.82
     },
     "benchmarks": [
       {

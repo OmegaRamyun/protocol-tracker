@@ -1,6 +1,6 @@
 # The Protocol Census: Live Tracker
 
-**1,076 distinct video games with "Protocol" in the title** as of December 15, 2026, up 86 since November 15. 695 have a verified release year, and 81% of those came out in 2025–2026.
+**1,076 distinct video games with "Protocol" in the title** as of December 15, 2026, up 86 since November 15. 699 have a verified release year, and 81% of those came out in 2025–2026.
 
 - **Live page:** https://omegaramyun.github.io/protocol-tracker/
 - **Full write-up:** [*Mustache Protocol* and the Games Named "Protocol"](https://omegaramyun.github.io/protocol-tracker/writeup.html) (also as [`writeup.md`](writeup.md))
@@ -10,7 +10,7 @@ Google's *Mustache Protocol*, made with Henry Cavill for Movember, is the most v
 
 ## How it works
 
-- **Verified census** (November 15, 2026 baseline: 990; December 13 refresh: 1,075; December 15: 1,076), deduplicated across itch.io, Steam, Game Jolt, the App Store, and Google Play. It is a floor, not a total: itch.io search caps results, Google Play has no public search API (a manual search on December 13 found more titles that are still waiting to be verified), and 332 titles have no verified release year.
+- **Verified census** (November 15, 2026 baseline: 990; December 13 refresh: 1,075; December 15: 1,076), deduplicated across itch.io, Steam, Game Jolt, the App Store, and Google Play. It is a floor, not a total: itch.io search caps results, Google Play has no public search API (a manual search on December 13 found more titles that are still waiting to be verified), and 200 titles are not out yet and 177 more have no release year that could be found.
 - **Store sweeps** every six hours check Steam, itch.io, and App Store search for Protocol-titled games, deduplicated against the census. New matches are listed on the page as **possible new games** until they are verified. Candidates join the verified count only after hand verification.
 - Every sweep that finds something new is committed here, so the sighting history is public and auditable.
 

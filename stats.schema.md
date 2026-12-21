@@ -6,7 +6,7 @@
 
 | File | Owned by | What `app.js` derives or renders |
 | :--- | :--- | :--- |
-| `census.json` | Census refresh script | Total, verified census date (`generated`), the stacks of ovals by release year (`year <= censusYear`, then later years, then `null`), counts from `surge_start_year` on, store counts (split on `;`), games counted since the baseline (`first_counted`), games titled exactly *Shadow Protocol*, other repeated titles, and the searchable title list. |
+| `census.json` | Census refresh script | Total, verified census date (`generated`), the stacks of ovals by release year (`year <= censusYear`, then games not out yet, then games with no year found; a game is not out yet if its `year` is later or its `status` is `unreleased`), counts from `surge_start_year` on, store counts (split on `;`), games counted since the baseline (`first_counted`), games titled exactly *Shadow Protocol*, other repeated titles, and the searchable title list. |
 | `partner-words.csv` | Census refresh script | Top 10 partner words by `in_2025_2026` descending, as ovals before 2025 and since, and the list of words with `before_2025 === 0`. |
 | `similar-words.csv` | One-time count, December 21, 2026 | Steam games by release year for each `word`, with its `group` (`protocol`, `official`, `thriller`, `genre`). The race chart compares `protocol` with `any official`, where a title with two official words counts once. The fads table lists `genre` words beside `protocol`. |
 | `data.json` | 6-hour sweep cron | `last_swept`, `stores_checked`, and `sightings` (`title`, `platform`, `first_seen`, optional `url`). |
@@ -28,11 +28,11 @@ All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` reads and p
   "ai_disclosure": {
     "steam_2026": {
       "year": 2026,
-      "disclosed": 64,
-      "total": 117,
-      "percent": 54.7,
-      "benchmark_multiplier_min": 1.36,
-      "benchmark_multiplier_max": 1.78
+      "disclosed": 68,
+      "total": 121,
+      "percent": 56.2,
+      "benchmark_multiplier_min": 1.4,
+      "benchmark_multiplier_max": 1.82
     },
     "benchmarks": [
       {
