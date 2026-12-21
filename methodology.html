@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Methodology: The Protocol Census</title>
-<meta name="description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
+<meta name="description" content="How the 1,079-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
 <link rel="canonical" href="https://omegaramyun.github.io/protocol-tracker/methodology.html">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Protocol Census">
 <meta property="og:title" content="Methodology: The Protocol Census">
-<meta property="og:description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
+<meta property="og:description" content="How the 1,079-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
 <meta property="og:url" content="https://omegaramyun.github.io/protocol-tracker/methodology.html">
-<meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21-2">
+<meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21-3">
 <meta property="og:image:width" content="2048">
 <meta property="og:image:height" content="1152">
-<meta property="og:image:alt" content="1,076 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 155 in 2025 and 520 in 2026.">
+<meta property="og:image:alt" content="1,079 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 155 in 2025 and 523 in 2026.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Methodology: The Protocol Census">
-<meta name="twitter:description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
-<meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21-2">
+<meta name="twitter:description" content="How the 1,079-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
+<meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21-3">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -43,7 +43,7 @@
   <main id="main">
     <header class="doc-head">
       <h1 id="main-heading" tabindex="-1">Methodology</h1>
-      <p class="lede">How the 1,076-game census was built, so anyone can check it. Last updated December 15, 2026.</p>
+      <p class="lede">How the 1,079-game census was built, so anyone can check it. Last updated December 21, 2026.</p>
       <p>Every file is <a href="./#data">free to download</a>, starting with the full list as <a href="census.csv">CSV</a> or <a href="census.json">JSON</a>.</p>
     </header>
 
@@ -67,6 +67,8 @@
             <dd>The searchable PC stores and the App Store were searched again, which added 85 titles for a total of 1,075.</dd>
             <dt>December 15, 2026</dt>
             <dd><cite>Code Brown: Protocol</cite> (Steam, full release December 7, 2026) turned up in a store search, was verified by hand and brought the total to 1,076.</dd>
+            <dt>December 21, 2026</dt>
+            <dd>Three of the <a href="#disclosure">author&rsquo;s own games</a> on itch.io were added, which brought the total to 1,079.</dd>
           </dl>
           <p>Google Play has no public search API. It was searched manually on December 13, and the titles found there are still waiting to be verified.</p>
           <p>Store searches run every six hours. Anything they find joins the count only after a person has checked it.</p>
@@ -91,7 +93,7 @@
       <div class="split">
         <h2 id="limits-h">Known limits</h2>
         <div class="answer">
-          <p>1,076 is a floor, not a total.</p>
+          <p>1,079 is a floor, not a total.</p>
           <ul>
             <li>itch.io search returns at most 54 results with no further pages. The scan of its newest games covers about 2,160.</li>
             <li>48 titles have no release year that could be found. Another 201 are not out yet: 52 have an announced year and 149 don&rsquo;t.</li>
@@ -175,8 +177,7 @@
       <div class="split">
         <h2 id="disclosure-h">Author&rsquo;s disclosure</h2>
         <div class="answer">
-          <p>The author has released a Protocol game, <cite>Cigarette Protocol 2 Turbo</cite> (itch.io, 2026), a joke game made during the research. It is included in the census, and its page discloses AI use.</p>
-          <p>Three more, <cite>Signal</cite>, <cite>Shadow</cite> and <cite>Cigarette</cite>, were made to blow off steam during the research. They have &ldquo;protocol&rdquo; in their itch.io addresses but not in their titles, so they don&rsquo;t meet the rule for the census. The <a href="#itch-words">itch.io word comparison</a> goes by address, so it does include them.</p>
+          <p>The author has made a few games named Protocol as a joke. They are included in the census.</p>
         </div>
       </div>
     </section>

@@ -5,8 +5,8 @@ echo,0,13
 breach,0,10
 escape,1,9
 defense,2,9
+shadow,2,8
 loop,0,7
-shadow,2,7
 last,0,7
 night,0,6
 memory,0,6
@@ -29,6 +29,7 @@ system,1,4
 zombie,0,4
 umbra,1,4
 kill,0,4
+signal,0,4
 core,0,4
 containment,1,4
 glitch,0,4
@@ -43,7 +44,6 @@ rogue,0,3
 black,0,3
 outbreak,0,3
 exe,0,3
-signal,0,3
 checkmate,0,3
 dead,0,3
 rift,0,3
