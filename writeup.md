@@ -11,7 +11,7 @@ source: "Exported from the Google Doc on 2026-12-21"
 
 > **About these figures.** This article reports the census as of 13 December 2026 (1,075 games). The [live tracker](./) keeps counting; it stood at 1,076 on 15 December.
 
-![The Protocol Census at a glance, 13 December 2026.](infographic.jpg)
+![The Protocol Census at a glance, 13 December 2026.](images/infographic-2026-12-13.jpg)
 
 ## 1\. The Mustache in the Flood
 Henry Cavill's mustache has spent nearly a decade as internet shorthand for bad CGI, so Google turned it into a retro 16-bit side-scroller. Teased on 29 September 2026 (tbreak, 2026), named on 4 November (Google, 2026a), and launched on 11 November at googlebook.com/henry (Google, 2026b), Mustache Protocol runs across three levels in which players chase a rogue CGI agent erasing every mustache on the planet. Google built the project with Antigravity and other AI tools on a Googlebook (the HP Googlebook 14), a project Digital Trends described as made "with a healthy amount of help from AI" (Digital Trends, 2026). From 11 to 30 November 2026, each play donated \$11 to Movember, up to \$500,000 (Google, 2026b; Movember, 2026). Readers sometimes spell it "Moustache Protocol"; the game's actual title uses the American spelling, *Mustache Protocol*.
@@ -128,7 +128,7 @@ Storefront keywords also spike without language models. Between 2021 and 2025 on
 
 Three differences separate "Protocol" from those templates without closing the case. First, *Survivors*, *Backrooms*, *Idle*, and *Cozy* tell Steam's search box a genre, setting, or format, whereas Protocol files a game nowhere. Second, it arrived alongside five new top partner words (Echo, Neon, Loop, Breach, Ghost) with zero dated appearances before 2025\. Third, Protocol titles sit above Steam's platform average on AI disclosure across 2025 and 2026, running 1.35 to 1.76 times the platform rate in 2026 depending on the benchmark. Even so, none of this settles the template objection on its own. Title counts measure supply rather than player demand. A control-word check on Steam, run 13 December 2026 with the same title-matching method, found 402 games with "Protocol" in the title (live search surfaces five fewer than the census's 407, which includes delisted and region-locked pages) against 28 with "Directive" and 25 with "Initiative," peer institutional nouns with the same official flavour (Control words, 2026). Whatever is driving the word, it is specific to "Protocol," not to bureaucratic vocabulary in general. The data establish a sharp rise in supply and an above-average disclosure rate, while leaving the split between human imitation and model phrasing open.
 
-![Peer institutional nouns did not move: 402 Protocol titles against 28 Directive and 25 Initiative on Steam.](images/fig-control-words.svg)
+!["Protocol" is far more common than similar official-sounding words: 402 Steam titles against 28 for "Directive" and 25 for "Initiative."](images/fig-control-words.svg)
 
 ## 8\. Closing: Back to Henry Cavill's Mustache
 The Movember window closed on 30 November. In the 28 days between 15 November and 13 December, 85 more Protocol titles entered the census and pushed the floor to 1,075: *Mycelium Protocol: Prologue*, *TENANT PROTOCOL*, *Cadaverium Protocol 1994*, and six itch.io entries dated 13 December alone (Census refresh, 2026). Across 2025 and 2026, Steam Protocol games climbed from 38.6 percent to 54.3 percent AI disclosure while the wider catalog rose behind them (Full census, 2026).

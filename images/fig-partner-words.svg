@@ -2,39 +2,39 @@
 <title id="t">Top ten words paired with Protocol in game titles, before 2025 versus 2025 to 2026</title>
 <desc id="d">Paired bars. Zero 2 then 16; Echo 0 then 13; Neon 0 then 11; Escape 1 then 9; Defense 2 then 8; Loop 0 then 7; Shadow 2 then 7; Breach 0 then 7; Void 2 then 5; Ghost 0 then 5.</desc>
 <rect width="960" height="476" fill="#ffffff"/>
-<text x="24.0" y="30.0" font-size="18" fill="#0e1116" text-anchor="start" font-weight="800">Words paired with &quot;Protocol&quot;, before 2025 vs 2025–2026</text>
-<rect x="24" y="44" width="12" height="12" fill="#94a3b8"/><text x="42.0" y="54.0" font-size="12.5" fill="#374151" text-anchor="start" font-weight="400">Titles before 2025 (of 134)</text>
-<rect x="240" y="44" width="12" height="12" fill="#1447e6"/><text x="258.0" y="54.0" font-size="12.5" fill="#374151" text-anchor="start" font-weight="400">Titles in 2025–2026 (of 560)</text>
-<text x="470.0" y="54.0" font-size="12.5" fill="#1447e6" text-anchor="start" font-weight="700">★ = no dated title before 2025</text>
-<text x="118.0" y="102.0" font-size="14" fill="#0e1116" text-anchor="end" font-weight="700">Zero</text>
-<rect x="130" y="88" width="78.9" height="9" fill="#94a3b8"/><text x="214.9" y="97.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">2</text>
-<rect x="130" y="99" width="631.1" height="12" fill="#1447e6"/><text x="767.1" y="110.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">16</text>
-<text x="118.0" y="136.0" font-size="14" fill="#1447e6" text-anchor="end" font-weight="700">★ Echo</text>
-<rect x="130" y="122" width="1.5" height="9" fill="#94a3b8"/><text x="136.0" y="131.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">0</text>
-<rect x="130" y="133" width="512.8" height="12" fill="#1447e6"/><text x="648.8" y="144.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">13</text>
-<text x="118.0" y="170.0" font-size="14" fill="#1447e6" text-anchor="end" font-weight="700">★ Neon</text>
-<rect x="130" y="156" width="1.5" height="9" fill="#94a3b8"/><text x="136.0" y="165.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">0</text>
-<rect x="130" y="167" width="433.9" height="12" fill="#1447e6"/><text x="569.9" y="178.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">11</text>
-<text x="118.0" y="204.0" font-size="14" fill="#0e1116" text-anchor="end" font-weight="700">Escape</text>
-<rect x="130" y="190" width="39.4" height="9" fill="#94a3b8"/><text x="175.4" y="199.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">1</text>
-<rect x="130" y="201" width="355.0" height="12" fill="#1447e6"/><text x="491.0" y="212.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">9</text>
-<text x="118.0" y="238.0" font-size="14" fill="#0e1116" text-anchor="end" font-weight="700">Defense</text>
-<rect x="130" y="224" width="78.9" height="9" fill="#94a3b8"/><text x="214.9" y="233.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">2</text>
-<rect x="130" y="235" width="315.6" height="12" fill="#1447e6"/><text x="451.6" y="246.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">8</text>
-<text x="118.0" y="272.0" font-size="14" fill="#1447e6" text-anchor="end" font-weight="700">★ Loop</text>
-<rect x="130" y="258" width="1.5" height="9" fill="#94a3b8"/><text x="136.0" y="267.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">0</text>
-<rect x="130" y="269" width="276.1" height="12" fill="#1447e6"/><text x="412.1" y="280.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">7</text>
-<text x="118.0" y="306.0" font-size="14" fill="#0e1116" text-anchor="end" font-weight="700">Shadow</text>
-<rect x="130" y="292" width="78.9" height="9" fill="#94a3b8"/><text x="214.9" y="301.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">2</text>
-<rect x="130" y="303" width="276.1" height="12" fill="#1447e6"/><text x="412.1" y="314.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">7</text>
-<text x="118.0" y="340.0" font-size="14" fill="#1447e6" text-anchor="end" font-weight="700">★ Breach</text>
-<rect x="130" y="326" width="1.5" height="9" fill="#94a3b8"/><text x="136.0" y="335.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">0</text>
-<rect x="130" y="337" width="276.1" height="12" fill="#1447e6"/><text x="412.1" y="348.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">7</text>
-<text x="118.0" y="374.0" font-size="14" fill="#0e1116" text-anchor="end" font-weight="700">Void</text>
-<rect x="130" y="360" width="78.9" height="9" fill="#94a3b8"/><text x="214.9" y="369.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">2</text>
-<rect x="130" y="371" width="197.2" height="12" fill="#1447e6"/><text x="333.2" y="382.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">5</text>
-<text x="118.0" y="408.0" font-size="14" fill="#1447e6" text-anchor="end" font-weight="700">★ Ghost</text>
-<rect x="130" y="394" width="1.5" height="9" fill="#94a3b8"/><text x="136.0" y="403.0" font-size="11.5" fill="#525c6a" text-anchor="start" font-weight="400">0</text>
-<rect x="130" y="405" width="197.2" height="12" fill="#1447e6"/><text x="333.2" y="416.0" font-size="13" fill="#1447e6" text-anchor="start" font-weight="800">5</text>
-<text x="936.0" y="458.0" font-size="11.5" fill="#525c6a" text-anchor="end" font-weight="400">Source: partner-words.csv (The Protocol Census, 13 December 2026).</text>
+<text x="24.0" y="30.0" font-size="18" fill="#15152a" text-anchor="start" font-weight="800">Words paired with &quot;Protocol&quot;, before 2025 vs 2025–2026</text>
+<rect x="24" y="44" width="12" height="12" fill="#15152a"/><text x="42.0" y="54.0" font-size="12.5" fill="#15152a" text-anchor="start" font-weight="400">Titles before 2025 (of 134)</text>
+<rect x="240" y="44" width="12" height="12" fill="#1f37d0"/><text x="258.0" y="54.0" font-size="12.5" fill="#15152a" text-anchor="start" font-weight="400">Titles in 2025–2026 (of 560)</text>
+<text x="470.0" y="54.0" font-size="12.5" fill="#1f37d0" text-anchor="start" font-weight="700">★ = no dated title before 2025</text>
+<text x="118.0" y="102.0" font-size="14" fill="#15152a" text-anchor="end" font-weight="700">Zero</text>
+<rect x="130" y="88" width="78.9" height="9" fill="#15152a"/><text x="214.9" y="97.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">2</text>
+<rect x="130" y="99" width="631.1" height="12" fill="#1f37d0"/><text x="767.1" y="110.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">16</text>
+<text x="118.0" y="136.0" font-size="14" fill="#1f37d0" text-anchor="end" font-weight="700">★ Echo</text>
+<rect x="130" y="122" width="1.5" height="9" fill="#15152a"/><text x="136.0" y="131.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">0</text>
+<rect x="130" y="133" width="512.8" height="12" fill="#1f37d0"/><text x="648.8" y="144.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">13</text>
+<text x="118.0" y="170.0" font-size="14" fill="#1f37d0" text-anchor="end" font-weight="700">★ Neon</text>
+<rect x="130" y="156" width="1.5" height="9" fill="#15152a"/><text x="136.0" y="165.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">0</text>
+<rect x="130" y="167" width="433.9" height="12" fill="#1f37d0"/><text x="569.9" y="178.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">11</text>
+<text x="118.0" y="204.0" font-size="14" fill="#15152a" text-anchor="end" font-weight="700">Escape</text>
+<rect x="130" y="190" width="39.4" height="9" fill="#15152a"/><text x="175.4" y="199.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">1</text>
+<rect x="130" y="201" width="355.0" height="12" fill="#1f37d0"/><text x="491.0" y="212.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">9</text>
+<text x="118.0" y="238.0" font-size="14" fill="#15152a" text-anchor="end" font-weight="700">Defense</text>
+<rect x="130" y="224" width="78.9" height="9" fill="#15152a"/><text x="214.9" y="233.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">2</text>
+<rect x="130" y="235" width="315.6" height="12" fill="#1f37d0"/><text x="451.6" y="246.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">8</text>
+<text x="118.0" y="272.0" font-size="14" fill="#1f37d0" text-anchor="end" font-weight="700">★ Loop</text>
+<rect x="130" y="258" width="1.5" height="9" fill="#15152a"/><text x="136.0" y="267.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">0</text>
+<rect x="130" y="269" width="276.1" height="12" fill="#1f37d0"/><text x="412.1" y="280.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">7</text>
+<text x="118.0" y="306.0" font-size="14" fill="#15152a" text-anchor="end" font-weight="700">Shadow</text>
+<rect x="130" y="292" width="78.9" height="9" fill="#15152a"/><text x="214.9" y="301.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">2</text>
+<rect x="130" y="303" width="276.1" height="12" fill="#1f37d0"/><text x="412.1" y="314.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">7</text>
+<text x="118.0" y="340.0" font-size="14" fill="#1f37d0" text-anchor="end" font-weight="700">★ Breach</text>
+<rect x="130" y="326" width="1.5" height="9" fill="#15152a"/><text x="136.0" y="335.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">0</text>
+<rect x="130" y="337" width="276.1" height="12" fill="#1f37d0"/><text x="412.1" y="348.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">7</text>
+<text x="118.0" y="374.0" font-size="14" fill="#15152a" text-anchor="end" font-weight="700">Void</text>
+<rect x="130" y="360" width="78.9" height="9" fill="#15152a"/><text x="214.9" y="369.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">2</text>
+<rect x="130" y="371" width="197.2" height="12" fill="#1f37d0"/><text x="333.2" y="382.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">5</text>
+<text x="118.0" y="408.0" font-size="14" fill="#1f37d0" text-anchor="end" font-weight="700">★ Ghost</text>
+<rect x="130" y="394" width="1.5" height="9" fill="#15152a"/><text x="136.0" y="403.0" font-size="11.5" fill="#4b4a60" text-anchor="start" font-weight="400">0</text>
+<rect x="130" y="405" width="197.2" height="12" fill="#1f37d0"/><text x="333.2" y="416.0" font-size="13" fill="#1f37d0" text-anchor="start" font-weight="800">5</text>
+<text x="936.0" y="458.0" font-size="11.5" fill="#4b4a60" text-anchor="end" font-weight="400">Source: partner-words.csv (The Protocol Census, 13 December 2026).</text>
 </svg>

@@ -6,20 +6,20 @@
 
 | File | Owned by | What `app.js` derives or renders |
 | :--- | :--- | :--- |
-| `census.json` | Census refresh script | Total count (`games.length`), verified census date (`generated`), dated released count (`year <= censusYear`), undated count (`year == null`), by-year release counts (desktop SVG column chart, mobile horizontal year bars, and companion data table), surge-window (`surge_start_year..censusYear`) count and share (%), platform presences (split on `;`), and exact-title `Shadow Protocol` count. |
-| `partner-words.csv` | Census refresh script | Top 8 partner words by `in_2025_2026` descending, bar widths, `New` markers where `before_2025 === 0`, and the zero-before-2025 legend list. |
-| `control-words.csv` | Control-word audit script | Summary-strip comparison (`402 vs. 28 vs. 25`), Steam control-words bar chart (`word`, `steam_titles_containing_word`), scale ceiling, and summary/context text. |
-| `data.json` | 6-hour sweep cron | `last_swept` timestamp, relative elapsed time, `stores_checked`, and `sightings` list (`title`, `platform`, `first_seen`, optional `url`). |
-| `stats.json` | Census refresh / editorial cron | Curated non-derivable figures only: baseline snapshot, surge start year, AI-disclosure audit results, storefront template-word growth context, platform coverage note, and *Mustache Protocol* facts. |
+| `census.json` | Census refresh script | Total, verified census date (`generated`), the stacks of ovals by release year (`year <= censusYear`, then later years, then `null`), counts from `surge_start_year` on, store counts (split on `;`), games counted since the baseline (`first_counted`), games titled exactly *Shadow Protocol*, other repeated titles, and the searchable title list. |
+| `partner-words.csv` | Census refresh script | Top 10 partner words by `in_2025_2026` descending, as ovals before 2025 and since, and the list of words with `before_2025 === 0`. |
+| `control-words.csv` | Control-word audit script | Counts for Protocol, Directive and Initiative (`word`, `steam_titles_containing_word`, `checked`), one oval per title. |
+| `data.json` | 6-hour sweep cron | `last_swept`, `stores_checked`, and `sightings` (`title`, `platform`, `first_seen`, optional `url`). |
+| `stats.json` | Census refresh / editorial cron | Curated figures that can't be derived: baseline, surge start year, AI-disclosure audit and its Steam-wide benchmarks, template-word counts, store coverage note, and *Mustache Protocol* facts. |
 
 ## `stats.json` Schema (v1)
 
-All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` parses them as location-agnostic calendar dates (`Temporal.PlainDate` when available, UTC calendar fallback otherwise) so dates never shift across time zones.
+All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` reads and prints them in UTC so dates never shift across time zones.
 
 ```json
 {
   "schema_version": 1,
-  "census_date": "2026-12-13",
+  "census_date": "2026-12-15",
   "baseline": {
     "count": 990,
     "date": "2026-11-15"
@@ -28,16 +28,39 @@ All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` parses them
   "ai_disclosure": {
     "steam_2026": {
       "year": 2026,
-      "disclosed": 63,
-      "total": 116,
-      "percent": 54.3,
-      "benchmark_multiplier_min": 1.35,
-      "benchmark_multiplier_max": 1.76
+      "disclosed": 64,
+      "total": 117,
+      "percent": 54.7,
+      "benchmark_multiplier_min": 1.36,
+      "benchmark_multiplier_max": 1.78
     },
+    "benchmarks": [
+      {
+        "kind": "latest_month",
+        "period": "October 2026",
+        "percent": 49.9,
+        "source": "u/ploz count, via Dexerto",
+        "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
+      },
+      {
+        "kind": "year_to_date",
+        "period": "January to early November 2026",
+        "percent": 40.1,
+        "source": "u/ploz count, via Dexerto",
+        "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
+      },
+      {
+        "kind": "earlier",
+        "period": "January to July 2026",
+        "percent": 30.8,
+        "source": "Haro census",
+        "url": "https://fragwyz.substack.com/p/three-years-of-ai-on-steam"
+      }
+    ],
     "steam_all": {
-      "disclosed": 159,
-      "total": 407,
-      "percent": 39.1
+      "disclosed": 160,
+      "total": 408,
+      "percent": 39.2
     },
     "itch_all": {
       "disclosed": 166,
@@ -51,24 +74,40 @@ All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` parses them
     "start_year": 2021,
     "end_year": 2025,
     "words": [
-      { "word": "Survivors", "start": 3, "end": 90 },
-      { "word": "Backrooms", "start": 1, "end": 66 },
-      { "word": "Idle", "start": 20, "end": 96 },
-      { "word": "Cozy", "start": 3, "end": 41 }
+      {
+        "word": "Survivors",
+        "start": 3,
+        "end": 90
+      },
+      {
+        "word": "Backrooms",
+        "start": 1,
+        "end": 66
+      },
+      {
+        "word": "Idle",
+        "start": 20,
+        "end": 96
+      },
+      {
+        "word": "Cozy",
+        "start": 3,
+        "end": 41
+      }
     ]
   },
-  "platforms_note": "Google Play was not re-checked in December.",
+  "platforms_note": "Google Play has no public search API, so its figure is from the November count. A manual search on December 13 found more titles there that are still waiting to be verified.",
   "mustache_protocol": {
     "title": "Mustache Protocol",
     "star": "Henry Cavill",
-    "built_with": "Gemini in Antigravity on a Googlebook",
+    "built_with": "Antigravity and other AI tools on a Googlebook",
     "cause": "Movember",
     "live_date": "2026-11-11",
     "donation_per_play_usd": 11,
     "campaign_start": "2026-11-11",
     "campaign_end": "2026-11-30",
     "donation_cap_usd": 500000,
-    "hook_line": "You're the star of a phenomenon nobody saw coming."
+    "hook_line": "The star of a phenomenon nobody saw coming."
   }
 }
 ```
@@ -85,20 +124,20 @@ All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` parses them
   - `disclosed` (`integer`): Titles disclosing AI use.
   - `total` (`integer`): Titles audited in the cohort.
   - `percent` (`number`, optional): Display percentage to one decimal place. If omitted, `app.js` computes `(disclosed / total) * 100`.
-  - `benchmark_multiplier_min` / `benchmark_multiplier_max` (`number`): Wider Steam benchmark multiplier range.
+  - `benchmark_multiplier_min` / `benchmark_multiplier_max` (`number`): `percent` divided by the highest and lowest year-to-date benchmark. Only shown if `benchmarks` is missing. Recompute both whenever `percent` changes.
+- `ai_disclosure.benchmarks` (`array`, optional): Disclosure rates for all of Steam, listed in the chart in this order. Each has `kind`, `period`, `percent`, `source` and `url`. The text compares Protocol games with the `year_to_date` and `latest_month` entries, and says so when the gap to the latest month is within chance (one-sample z test, 95%).
 - `ai_disclosure.steam_all` / `ai_disclosure.itch_all` (`object`, required): Same `{ disclosed, total, percent? }` shape.
-- `template_words` (`object`, optional): Curated storefront template-word growth context rendered as a subordinate table beneath the Steam control-word bars:
+- `template_words` (`object`, optional): Counts for other title words that surged on Steam, shown as a table under the similar-words section:
   - `source` (`string`): Attribution string (e.g. `GIES, September 29, 2026`).
   - `scope` (`string`): Series scope (e.g. `Steam titles by year`).
   - `start_year` / `end_year` (`integer`): Comparison years for the table columns.
   - `words` (`array` of `{ word, start, end }`): Curated title counts in `start_year` and `end_year`.
-- `platforms_note` (`string`, optional): Coverage caveat appended to the Storefronts note.
-- `mustache_protocol` (`object`, required): Structured facts for the featured section (`title`, `star`, `built_with`, `cause`, `live_date`, `donation_per_play_usd`, `campaign_start`, `campaign_end`, `donation_cap_usd`, `hook_line`).
+- `platforms_note` (`string`, optional): Coverage caveat shown beside the store counts.
+- `mustache_protocol` (`object`, required): Structured facts for the featured section (`title`, `star`, `built_with`, `cause`, `live_date`, `donation_per_play_usd`, `campaign_start`, `campaign_end`, `donation_cap_usd`, `hook_line`). `built_with` completes the sentence "Google built it with …". `campaign_start` and `hook_line` are kept for reference but not shown.
 
 ## Fallback Behaviour
 
 `index.html` ships a complete static fallback snapshot in its markup so the page remains readable without JavaScript or if a fetch fails. Each source (`census.json`, `partner-words.csv`, `control-words.csv`, `stats.json`, `data.json`) is fetched independently with a 10-second timeout. If any file fails to load or fails basic shape validation:
 
 1. The fallback markup for that file's sections stays intact (no blank sections, no `NaN`).
-2. A visible `role="status"` notice banner at the top of `<main>` names the file(s) that could not be loaded.
-3. If `data.json` fails, the live sweep list also reports `Sweep data unavailable.`
+2. A visible notice at the top of `<main>` names the file(s) that could not be loaded.

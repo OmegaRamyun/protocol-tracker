@@ -10,8 +10,8 @@ Google's *Mustache Protocol*, made with Henry Cavill for Movember, is the most v
 
 ## How it works
 
-- **Verified census** (November 15, 2026 baseline: 990; December 13 refresh: 1,075; December 15: 1,076), deduplicated across itch.io, Steam, Game Jolt, the App Store, and Google Play. It is a floor, not a total: itch.io search caps results, Google Play has no public search API and was not re-checked in December, and 332 titles have no verified release year.
-- **Store sweeps** every six hours check Steam, itch.io, and App Store search for Protocol-titled games, deduplicated against the census. New matches appear on the page as **candidate sightings, pending census verification**. Candidates join the verified count only after hand verification.
+- **Verified census** (November 15, 2026 baseline: 990; December 13 refresh: 1,075; December 15: 1,076), deduplicated across itch.io, Steam, Game Jolt, the App Store, and Google Play. It is a floor, not a total: itch.io search caps results, Google Play has no public search API (a manual search on December 13 found more titles that are still waiting to be verified), and 332 titles have no verified release year.
+- **Store sweeps** every six hours check Steam, itch.io, and App Store search for Protocol-titled games, deduplicated against the census. New matches are listed on the page as **possible new games** until they are verified. Candidates join the verified count only after hand verification.
 - Every sweep that finds something new is committed here, so the sighting history is public and auditable.
 
 ## Data
@@ -23,13 +23,17 @@ Google's *Mustache Protocol*, made with Henry Cavill for Movember, is the most v
 | `control-words.csv` | Steam title-match counts for Protocol, Directive, and Initiative |
 | `stats.json` | Curated figures that can't be derived from the census (AI-disclosure audit, baseline, *Mustache Protocol* facts); schema in `stats.schema.md` |
 | `data.json` | Latest sweep output (last swept, candidate sightings) |
-| `infographic.jpg` | One-page summary graphic (December 13 snapshot), free to republish with credit |
+| `infographic.jpg` | One-page summary graphic (December 15 snapshot), free to republish with credit. The write-up uses the December 13 version in `images/` |
 
 Platform presences at December 15, 2026: itch.io 449, Steam 408, Game Jolt 138, App Store 60 (overlapping; each game counted once in the total).
 
 ## How the page is built
 
-A static site served by GitHub Pages from `main`. `index.html` holds a no-JavaScript fallback snapshot; at load, `app.js` fetches the data files above and redraws every figure, so updating the data updates the page with no HTML edits.
+A static site served by GitHub Pages from `main`. `index.html` holds a no-JavaScript fallback snapshot; at load, `app.js` fetches the data files above and updates every figure, so updating the data updates the page with no HTML edits.
+
+The charts are plain HTML, drawn by `styles.css`. One oval is always one game: filled if its release year is known, empty if it isn't out yet or no year was found. Fonts are self-hosted in `fonts/` (Archivo and Source Serif 4, both under the SIL Open Font License).
+
+Searches can be linked: `?q=neon&store=Steam&year=2026#explorer`.
 
 ## Citing
 

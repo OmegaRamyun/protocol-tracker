@@ -13,8 +13,31 @@
       "total": 117,
       "percent": 54.7,
       "benchmark_multiplier_min": 1.36,
-      "benchmark_multiplier_max": 1.77
+      "benchmark_multiplier_max": 1.78
     },
+    "benchmarks": [
+      {
+        "kind": "latest_month",
+        "period": "October 2026",
+        "percent": 49.9,
+        "source": "u/ploz count, via Dexerto",
+        "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
+      },
+      {
+        "kind": "year_to_date",
+        "period": "January to early November 2026",
+        "percent": 40.1,
+        "source": "u/ploz count, via Dexerto",
+        "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
+      },
+      {
+        "kind": "earlier",
+        "period": "January to July 2026",
+        "percent": 30.8,
+        "source": "Haro census",
+        "url": "https://fragwyz.substack.com/p/three-years-of-ai-on-steam"
+      }
+    ],
     "steam_all": {
       "disclosed": 160,
       "total": 408,
@@ -54,11 +77,11 @@
       }
     ]
   },
-  "platforms_note": "Google Play was not re-checked in December.",
+  "platforms_note": "Google Play has no public search API, so its figure is from the November count. A manual search on December 13 found more titles there that are still waiting to be verified.",
   "mustache_protocol": {
     "title": "Mustache Protocol",
     "star": "Henry Cavill",
-    "built_with": "Google, using Antigravity and other AI tools on a Googlebook",
+    "built_with": "Antigravity and other AI tools on a Googlebook",
     "cause": "Movember",
     "live_date": "2026-11-11",
     "donation_per_play_usd": 11,

@@ -6,7 +6,7 @@
 <title>Methodology: The Protocol Census</title>
 <meta name="description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
 <link rel="canonical" href="https://omegaramyun.github.io/protocol-tracker/methodology.html">
-<meta name="theme-color" content="#1447e6">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Protocol Census">
@@ -16,92 +16,142 @@
 <meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg">
 <meta property="og:image:width" content="2048">
 <meta property="og:image:height" content="1152">
-<meta property="og:image:alt" content="Infographic: games named Protocol by release year, surging in 2025 and 2026">
+<meta property="og:image:alt" content="1,076 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 129 in 2025 and 432 in 2026.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Methodology: The Protocol Census">
 <meta name="twitter:description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
 <meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body class="doc-page">
+<body>
 <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
 
-<div class="page page-doc">
+<div class="page">
   <header class="masthead">
-    <a class="brand" href="./">&larr; The Protocol Census</a>
+    <a class="brand" href="./"><svg viewBox="0 0 64 44" width="35" height="24" aria-hidden="true"><ellipse cx="32" cy="22" rx="32" ry="22" fill="#1f37d0"/><path transform="translate(7.5 14.4) scale(.288)" d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="#fff"/></svg>The Protocol Census</a>
     <nav class="primary-nav" aria-label="Primary">
       <ul>
-        <li><a href="./#explorer">Explorer</a></li>
-        <li><a href="./#data">Data &amp; Press</a></li>
-        <li><a class="nav-writeup" href="writeup.html">Write-up</a></li>
-        <li><a href="https://github.com/OmegaRamyun/protocol-tracker">GitHub</a></li>
+        <li><a href="./#explorer">Search titles</a></li>
+        <li><a href="./#data">Data</a></li>
+        <li><a href="methodology.html" aria-current="page">Methodology</a></li>
+        <li><a href="writeup.html">Write-up</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <div class="doc-head">
-      <p class="lead-date">Methodology &middot; December 15, 2026</p>
+    <header class="doc-head">
       <h1 id="main-heading" tabindex="-1">Methodology</h1>
-      <p class="thesis">How the 1,076-game census was built, so anyone can check it.</p>
-      <div class="dataset-strip">
-        <strong>Dataset</strong>
-        <a href="census.csv">census.csv</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="census.json">census.json</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="partner-words.csv">partner-words.csv</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="control-words.csv">control-words.csv</a>
-        <span aria-hidden="true">&middot;</span>
-        <a href="stats.json">stats.json</a>
+      <p class="lede">How the 1,076-game census was built, so anyone can check it. Last updated December 15, 2026.</p>
+      <p>Every file is <a href="./#data">free to download</a>, starting with the full list as <a href="census.csv">CSV</a> or <a href="census.json">JSON</a>.</p>
+    </header>
+
+    <section class="method" id="scope" aria-labelledby="scope-h">
+      <div class="split">
+        <h2 id="scope-h">What counts</h2>
+        <div class="answer">
+          <p>Base games with &ldquo;Protocol&rdquo; in the title, in any capitalization, including Portuguese &ldquo;Protocolo&rdquo; and French &ldquo;Protocole.&rdquo; Identical titles by different authors count separately.</p>
+          <p>Left out: DLC, demos, bundles, soundtracks, asset packs, comics, books, physical and tabletop games, and apps that aren&rsquo;t games.</p>
+        </div>
       </div>
-    </div>
-
-    <div class="doc-body">
-      <section class="method-section" id="scope">
-        <h2>Scope</h2>
-        <p>Base games with &ldquo;Protocol&rdquo; in the title in any capitalization, including Portuguese &ldquo;Protocolo.&rdquo; Excluded: DLC, demos, bundles, soundtracks, asset packs, comics, books, physical and tabletop games, and non-game apps. Identical titles by different authors count separately.</p>
-      </section>
-
-      <section class="method-section" id="collection">
-        <h2>Collection</h2>
-        <p>Baseline November 15, 2026: 990 distinct titles swept from itch.io, Steam, Game Jolt, the Apple App Store, and Google Play, merged across platforms under 54 explicit rules with all 104 multi-record title groups hand-adjudicated. Refresh December 13, 2026: the searchable PC and Apple storefronts re-swept, +85 titles, total 1,075. December 15, 2026: <i>Code Brown: Protocol</i> (Steam, full release December 7, 2026) hand-verified from sweep candidates and added, total 1,076. Google Play has no public search API; it was checked manually on December 13 and further candidates are pending verification. Store sweeps continue every six hours; candidate sightings join the verified count only after hand verification.</p>
-      </section>
-
-      <section class="method-section" id="limits">
-        <h2>Known limits</h2>
-        <p>1,076 is a floor, not a total. itch.io search caps at 54 relevance results with no pagination; the newest-games scan covers about 2,160 games. 332 titles have no verified release year. A dozen possible-duplicate pairs remain from the baseline. One free Steam prologue (<i>Mycelium Protocol: Prologue</i>) is listed by its store as a full game and counted as one.</p>
-      </section>
-
-      <section class="method-section" id="ai-disclosure">
-        <h2>AI disclosure audit</h2>
-        <p>Every Steam and itch.io page in the census was checked for its platform AI-disclosure field: Steam 160 of 408 titles disclose (39.2%); 2026 releases 64 of 117 (54.7%, Wilson 95% interval 45.7&ndash;63.4%). itch.io 166 of 448 pages disclose (37.1%); among pages that filled the optional field, 166 of 335 (49.6%). Disclosure is self-reported; a missing declaration proves nothing. Steam narrowed its form in January 2026 to player-facing content, exempting development tools including coding assistants, so code assistance is systematically invisible in 2026 Steam numbers. Live-generation split across 160 disclosing Steam apps: 4 live, 37 pre-generated, 1 mixed, 118 unspecified.</p>
-      </section>
-
-      <section class="method-section" id="control-words">
-        <h2>Control words</h2>
-        <p>December 13, 2026, same Steam title-matching method: Protocol 402 titles, Directive 28, Initiative 25. Live search surfaces six fewer Protocol titles than the census&rsquo;s 408, which includes delisted and region-locked pages.</p>
-      </section>
-
-      <section class="method-section" id="disclosure">
-        <h2>Disclosure</h2>
-        <p>The author has released a Protocol game, <i>Cigarette Protocol 2 Turbo</i> (itch.io, 2026), a joke game made during the research. It is included in the census.</p>
-      </section>
-    </div>
+    </section>
+    <section class="method" id="collection" aria-labelledby="collection-h">
+      <div class="split">
+        <h2 id="collection-h">How the games were collected</h2>
+        <div class="answer">
+          <dl class="timeline">
+            <dt>November 15, 2026</dt>
+            <dd>The first count found 990 distinct titles on itch.io, Steam, Game Jolt, the Apple App Store and Google Play. Records were merged across stores under 54 explicit rules, and all 104 groups of titles with more than one record were judged by hand.</dd>
+            <dt>December 13, 2026</dt>
+            <dd>The searchable PC stores and the App Store were searched again, which added 85 titles for a total of 1,075.</dd>
+            <dt>December 15, 2026</dt>
+            <dd><cite>Code Brown: Protocol</cite> (Steam, full release December 7, 2026) turned up in a store search, was verified by hand and brought the total to 1,076.</dd>
+          </dl>
+          <p>Google Play has no public search API. It was searched manually on December 13, and the titles found there are still waiting to be verified.</p>
+          <p>Store searches run every six hours. Anything they find joins the count only after a person has checked it.</p>
+        </div>
+      </div>
+    </section>
+    <section class="method" id="limits" aria-labelledby="limits-h">
+      <div class="split">
+        <h2 id="limits-h">Known limits</h2>
+        <div class="answer">
+          <p>1,076 is a floor, not a total.</p>
+          <ul>
+            <li>itch.io search returns at most 54 results with no further pages. The scan of its newest games covers about 2,160.</li>
+            <li>332 titles have no verified release year.</li>
+            <li>A dozen possible duplicate pairs remain from the first count.</li>
+            <li>One free Steam prologue, <cite>Mycelium Protocol: Prologue</cite>, is listed by its store as a full game and counted as one.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="method" id="ai-disclosure" aria-labelledby="ai-disclosure-h">
+      <div class="split">
+        <h2 id="ai-disclosure-h">How AI disclosure was checked</h2>
+        <div class="answer">
+          <p>The AI-disclosure field was read on Steam and itch.io pages in the census. One itch.io page, <cite>Mask Protocol</cite>, was left out of the audit.</p>
+          <table class="table">
+            <caption class="visually-hidden">AI disclosure audit results</caption>
+            <thead>
+              <tr><th scope="col">Games</th><th scope="col" class="num">Disclose</th><th scope="col" class="num">Checked</th><th scope="col" class="num">Share</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Steam, 2026 releases</th><td class="num">64</td><td class="num">117</td><td class="num">54.7%</td></tr>
+              <tr><th scope="row">Steam, all years</th><td class="num">160</td><td class="num">408</td><td class="num">39.2%</td></tr>
+              <tr><th scope="row">itch.io, all pages</th><td class="num">166</td><td class="num">448</td><td class="num">37.1%</td></tr>
+              <tr><th scope="row">itch.io, pages that filled in the field</th><td class="num">166</td><td class="num">335</td><td class="num">49.6%</td></tr>
+            </tbody>
+          </table>
+          <p>The 95% interval (Wilson) for the 2026 Steam share is 45.7% to 63.4%.</p>
+          <p>Disclosure is self-reported, and a missing declaration proves nothing. In January 2026 Steam narrowed its form to content players see, exempting development tools including coding assistants, so code assistance does not show up in the 2026 Steam numbers.</p>
+          <p>Of the 160 Steam apps that disclose, 4 describe live generation during play, 37 describe pre-generated material, 1 is mixed and 118 don&rsquo;t say.</p>
+        </div>
+      </div>
+    </section>
+    <section class="method" id="ai-benchmarks" aria-labelledby="ai-benchmarks-h">
+      <div class="split">
+        <h2 id="ai-benchmarks-h">What the Steam rate is compared with</h2>
+        <div class="answer">
+          <p>Protocol games are compared with two outside counts of Steam as a whole: a <a href="https://fragwyz.substack.com/p/three-years-of-ai-on-steam">census by Haro</a> (30.8% of games from January to July 2026) and a <a href="https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/">count by u/ploz reported by Dexerto</a> (40.1% from January to early November 2026, and 49.9% in October alone).</p>
+          <p>The 54.7% share is 1.36 to 1.78 times the two year-to-date rates, a gap too large to be chance (z&nbsp;=&nbsp;3.2 against 40.1%). Against October alone the gap is not statistically significant (z&nbsp;=&nbsp;1.04, p&nbsp;&asymp;&nbsp;0.30).</p>
+        </div>
+      </div>
+    </section>
+    <section class="method" id="control-words" aria-labelledby="control-words-h">
+      <div class="split">
+        <h2 id="control-words-h">How similar words were counted</h2>
+        <div class="answer">
+          <p>On December 13, 2026, the same title-matching method on Steam found 402 titles with &ldquo;Protocol,&rdquo; 28 with &ldquo;Directive&rdquo; and 25 with &ldquo;Initiative.&rdquo; This is a single day&rsquo;s count, so it can&rsquo;t show whether the other words have grown.</p>
+          <p>Live search shows six fewer Protocol titles than the census&rsquo;s 408, which includes delisted and region-locked pages.</p>
+        </div>
+      </div>
+    </section>
+    <section class="method" id="disclosure" aria-labelledby="disclosure-h">
+      <div class="split">
+        <h2 id="disclosure-h">Author&rsquo;s disclosure</h2>
+        <div class="answer">
+          <p>The author has released a Protocol game, <cite>Cigarette Protocol 2 Turbo</cite> (itch.io, 2026), a joke game made during the research. It is included in the census.</p>
+        </div>
+      </div>
+    </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="footer-meta">
-      <p class="footer-source">
-        <a href="./">&larr; Back to The Protocol Census</a> &middot; <a href="writeup.html">Full write-up</a> &middot; <a href="https://github.com/OmegaRamyun/protocol-tracker">GitHub repository</a>
-      </p>
-      <p class="footer-caveat">
-        This page was researched, written, and built with AI assistance, then checked line by line against the published dataset. The irony is noted. The numbers are checkable either way.
-      </p>
-    </div>
-    <span class="footer-tag">&gt;Protocol</span>
-  </footer>
 </div>
+
+<footer class="page">
+  <div class="site-footer">
+    <div>
+      <ul role="list">
+        <li><a href="writeup.html">Write-up</a></li>
+        <li><a href="methodology.html">Methodology</a></li>
+        <li><a href="./#data">Data</a></li>
+        <li><a href="https://github.com/OmegaRamyun/protocol-tracker">GitHub</a></li>
+      </ul>
+      <p>This page was researched, written, and built with AI assistance, then checked line by line against the published dataset. The irony is noted. The numbers are checkable either way.</p>
+    </div>
+    <span class="sign-off">&gt;Protocol</span>
+  </div>
+</footer>
 </body>
 </html>

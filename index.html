@@ -4,23 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Protocol Census: 1,076 Games Named "Protocol"</title>
-<meta name="description" content="Verified census of 1,076 video games named Protocol across five storefronts, with release timeline, AI disclosure rates, Steam control words, searchable title explorer, and open data.">
+<meta name="description" content="A verified count of 1,076 video games with Protocol in the title. See when they came out, where they are sold, how many disclose AI, and search every one.">
 <link rel="canonical" href="https://omegaramyun.github.io/protocol-tracker/">
-<meta name="theme-color" content="#1447e6">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Protocol Census">
 <meta property="og:title" content="1,076 games named &ldquo;Protocol&rdquo;">
-<meta property="og:description" content="A verified, open-data census of 1,076 video games named Protocol across five storefronts, with AI disclosure rates and a live store sweep.">
+<meta property="og:description" content="A verified count of 1,076 video games with Protocol in the title. See when they came out, where they are sold, how many disclose AI, and search every one.">
 <meta property="og:url" content="https://omegaramyun.github.io/protocol-tracker/">
 <meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg">
 <meta property="og:image:width" content="2048">
 <meta property="og:image:height" content="1152">
-<meta property="og:image:alt" content="Infographic: games named Protocol by release year, surging in 2025 and 2026">
+<meta property="og:image:alt" content="1,076 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 129 in 2025 and 432 in 2026.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="1,076 games named &ldquo;Protocol&rdquo;">
-<meta name="twitter:description" content="A verified, open-data census of 1,076 video games named Protocol across five storefronts, with AI disclosure rates and a live store sweep.">
+<meta name="twitter:description" content="A verified count of 1,076 video games with Protocol in the title. See when they came out, where they are sold, how many disclose AI, and search every one.">
 <meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <link rel="preload" href="census.json" as="fetch" crossorigin>
 <script src="app.js" defer></script>
@@ -30,661 +31,330 @@
 
 <div class="page">
   <header class="masthead">
-    <a class="brand" href="./">The Protocol Census</a>
+    <a class="brand" href="./"><svg viewBox="0 0 64 44" width="35" height="24" aria-hidden="true"><ellipse cx="32" cy="22" rx="32" ry="22" fill="#1f37d0"/><path transform="translate(7.5 14.4) scale(.288)" d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="#fff"/></svg>The Protocol Census</a>
     <nav class="primary-nav" aria-label="Primary">
       <ul>
-        <li><a href="#explorer">Explorer</a></li>
-        <li><a href="#data">Data &amp; Press</a></li>
+        <li><a href="#explorer">Search titles</a></li>
+        <li><a href="#data">Data</a></li>
         <li><a href="methodology.html">Methodology</a></li>
-        <li><a class="nav-writeup" href="writeup.html">Write-up</a></li>
+        <li><a href="writeup.html">Write-up</a></li>
       </ul>
     </nav>
   </header>
 
   <!--
-    No-JS / fetch-failure fallback snapshot below.
-    At runtime, app.js fetches census.json, stats.json, control-words.csv,
-    partner-words.csv, and data.json and replaces every derived and curated value.
+    Everything below is a complete snapshot of the December 15, 2026 census.
+    app.js replaces the figures with whatever the data files say at load, so
+    updating the data does not mean editing this file.
   -->
   <main id="main" data-fallback-snapshot="2026-12-15">
-    <div id="data-notice" class="data-notice" role="status" aria-live="polite" hidden>
-      <strong>Snapshot fallback</strong>
-      <span id="data-notice-text">Live data files could not be loaded. Showing the built-in snapshot.</span>
-    </div>
+    <p id="data-notice" class="notice" role="status" hidden></p>
 
-    <section class="lead-band" aria-labelledby="main-heading">
-      <div class="lead-copy">
-        <p class="lead-date" id="census-eyebrow-date">Verified census &middot; December 15, 2026</p>
-        <h1 id="main-heading" tabindex="-1"><span id="hero-h1-count">1,076</span> games named &ldquo;Protocol&rdquo;</h1>
-        <p class="thesis" id="lead-thesis">
-          In 2025&ndash;2026, releases titled &ldquo;Protocol&rdquo; surged to 561 dated games (81% of all dated titles), and 54.7% of 2026 Steam entries disclose AI use. On November 11, 2026, Google launched Henry Cavill&rsquo;s <cite>Mustache Protocol</cite> straight into the middle of that flood.
-        </p>
-
-        <p class="lead-cta">
-          <a class="cta-link" href="writeup.html">Read the full write-up<span aria-hidden="true"> &rarr;</span></a>
-          <span class="cta-note">The story behind the census, with charts and sources</span>
-        </p>
-
-        <div class="accounting-bar">
-          <p class="accounting-line">
-            <span id="deck-accounting">695 dated, 332 undated, and 49 upcoming titles across five storefronts (+86 in 30 days from the 990 November 15 baseline).</span>
-            <span class="bow-inline">A floor, not a total.</span>
-          </p>
-          <p class="platforms-inline" id="platforms-inline">
-            <strong class="inline-label">Storefront presences (overlapping):</strong>
-            <span id="platforms-inline-values">itch.io 449 &middot; Steam 408 &middot; Game Jolt 138 &middot; App Store 60.</span>
-            <span class="platforms-note" id="platform-coverage-note">Google Play was not re-checked in December.</span>
+    <section class="hero" aria-labelledby="main-heading">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 id="main-heading" tabindex="-1"><span id="hero-count">1,076</span> games <br>named &ldquo;Protocol&rdquo;</h1>
+          <p class="lede" id="lede">A verified count, as of December 15, 2026, of video games with &ldquo;Protocol&rdquo; in the title. Of the 695 with a known release year, 561 are from 2025 or 2026.</p>
+          <p class="actions">
+            <a class="button button-filled" href="writeup.html">Read the write-up</a>
+            <a href="#explorer" id="search-link">Search all 1,076 titles</a>
           </p>
         </div>
+
+        <figure class="stacks" id="timeline" aria-label="Protocol games by release year">
+          <ol class="years" id="years">
+            <li class="year" style="--i:0"><a class="yr" href="?year=2010#explorer" data-year="2010">2010</a><span class="n">1<span class="visually-hidden"> game</span></span><span class="ovals" aria-hidden="true"><i></i></span></li>
+            <li class="year" style="--i:1"><span class="yr">2011</span><span class="n">0<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"></span></li>
+            <li class="year" style="--i:2"><span class="yr">2012</span><span class="n">0<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"></span></li>
+            <li class="year" style="--i:3"><a class="yr" href="?year=2013#explorer" data-year="2013">2013</a><span class="n">2<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i></span></li>
+            <li class="year" style="--i:4"><a class="yr" href="?year=2014#explorer" data-year="2014">2014</a><span class="n">2<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i></span></li>
+            <li class="year" style="--i:5"><a class="yr" href="?year=2015#explorer" data-year="2015">2015</a><span class="n">6<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year" style="--i:6"><a class="yr" href="?year=2016#explorer" data-year="2016">2016</a><span class="n">2<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i></span></li>
+            <li class="year" style="--i:7"><a class="yr" href="?year=2017#explorer" data-year="2017">2017</a><span class="n">5<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year" style="--i:8"><a class="yr" href="?year=2018#explorer" data-year="2018">2018</a><span class="n">5<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year" style="--i:9"><a class="yr" href="?year=2019#explorer" data-year="2019">2019</a><span class="n">6<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year" style="--i:10"><a class="yr" href="?year=2020#explorer" data-year="2020">2020</a><span class="n">7<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year" style="--i:11"><a class="yr" href="?year=2021#explorer" data-year="2021">2021</a><span class="n">10<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year" style="--i:12"><a class="yr" href="?year=2022#explorer" data-year="2022">2022</a><span class="n">15<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year" style="--i:13"><a class="yr" href="?year=2023#explorer" data-year="2023">2023</a><span class="n">29<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year" style="--i:14"><a class="yr" href="?year=2024#explorer" data-year="2024">2024</a><span class="n">44<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year is-recent" style="--i:15"><a class="yr" href="?year=2025#explorer" data-year="2025">2025</a><span class="n">129<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year is-recent" style="--i:16"><a class="yr" href="?year=2026#explorer" data-year="2026">2026</a><span class="n">432<span class="visually-hidden"> games</span></span><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="is-pinned" style="--k:2"><span class="pin"><svg viewBox="0 0 170 42"><path d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="currentColor"/></svg><strong>Mustache Protocol</strong>November 11, 2026</span></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year is-later" style="--i:17"><a class="yr" href="?year=later#explorer" data-year="later">2027+</a><span class="n">49<span class="visually-hidden"> games</span></span><span class="ovals is-empty" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+            <li class="year is-unknown" style="--i:18"><a class="yr" href="?year=unknown#explorer" data-year="unknown">No year</a><span class="n">332<span class="visually-hidden"> games</span></span><span class="ovals is-empty" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+          </ol>
+          <figcaption class="legend">
+            <strong>One oval is one game</strong>
+            <span class="key"><span class="ovals" aria-hidden="true"><i class="is-before"></i></span><span id="legend-before">Before 2025</span></span>
+            <span class="key"><span class="ovals" aria-hidden="true"><i></i></span><span id="legend-recent">2025 and 2026</span></span>
+            <span class="key"><span class="ovals is-empty is-later" aria-hidden="true"><i></i></span><span id="legend-later">Announced for 2027 or later</span></span>
+            <span class="key"><span class="ovals is-empty" aria-hidden="true"><i></i></span><span>No release year found</span></span>
+          </figcaption>
+        </figure>
       </div>
 
-      <div class="timeline-block" id="timeline">
-        <div class="block-head">
-          <h2 id="timeline-heading">Releases by year: 129 in 2025, 432 in 2026</h2>
-          <p class="block-scope" id="timeline-scope">695 dated releases &middot; 2010&ndash;2026 (332 undated, 49 upcoming excluded)</p>
+      <div class="count-notes note">
+        <p id="growth-note">The first count, on November 15, found 990. 30 days later it was 1,076, or about three more a day.</p>
+        <p><span id="floor-count">1,076</span> is a floor, not a total. Store searches cap their results, so there are more out there. <a href="methodology.html#limits">Known limits</a></p>
+      </div>
+    </section>
+
+    <section class="mustache" id="mustache" aria-labelledby="mustache-heading">
+      <div class="split">
+        <svg class="mustache-mark" viewBox="0 0 170 42" aria-hidden="true"><path d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="currentColor"/></svg>
+        <div class="split-text">
+          <h2 id="mustache-heading">It started with a mustache</h2>
+          <p id="mustache-facts">On November 11, 2026, Google released <cite>Mustache Protocol</cite>, a browser game made with Henry Cavill for Movember. Google built it with Antigravity and other AI tools on a Googlebook. Until November 30, every play gave Movember $11, up to $500,000.</p>
+          <p><span id="mustache-count">Four days later, the first count found 990 games already using the word.</span> The public record doesn&rsquo;t say who picked the name: Cavill, Google&rsquo;s team or an AI tool.</p>
         </div>
+      </div>
+    </section>
 
-        <figure class="chart-figure">
-          <svg id="chart-years-svg" class="year-chart-desktop" viewBox="0 0 1040 278" role="img" aria-labelledby="chart-years-title chart-years-desc">
-            <title id="chart-years-title">Dated Protocol game releases by year, 2010 to 2026</title>
-            <desc id="chart-years-desc">Vertical column chart of 695 dated Protocol games. Releases remain low from 2010 through 2020 (between 1 and 7 per year), climb through 2021 (10), 2022 (15), 2023 (29), and 2024 (44), then surge to 129 in 2025 and 432 in 2026. Combined, 561 dated titles (81 percent) appeared in 2025 and 2026. Mustache Protocol launched November 11, 2026.</desc>
-
-            <rect x="42" y="26" width="212" height="202" fill="#f4f6f8"/>
-            <line x1="254" y1="26" x2="254" y2="228" stroke="#cbd5e1" stroke-dasharray="3 3"/>
-
-            <g stroke="#e2e8f0" stroke-width="1">
-              <line x1="42" y1="228" x2="1028" y2="228" stroke="#0e1116" stroke-width="1.25"/>
-              <line x1="42" y1="183.1" x2="1028" y2="183.1"/>
-              <line x1="42" y1="138.2" x2="1028" y2="138.2"/>
-              <line x1="42" y1="93.3" x2="1028" y2="93.3"/>
-              <line x1="42" y1="48.4" x2="1028" y2="48.4"/>
-            </g>
-
-            <g fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11.5" text-anchor="end">
-              <text x="34" y="232">0</text>
-              <text x="34" y="187">100</text>
-              <text x="34" y="142">200</text>
-              <text x="34" y="97">300</text>
-              <text x="34" y="52">400</text>
-            </g>
-
-            <text x="148" y="44" fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">2010&ndash;2020 baseline (1&ndash;7 / yr)</text>
-
-            <rect x="52" y="226.5" width="10" height="1.5" fill="#94a3b8"/>
-            <rect x="106" y="226.5" width="10" height="1.5" fill="#94a3b8"/>
-            <rect x="124" y="226.5" width="10" height="1.5" fill="#94a3b8"/>
-            <rect x="142" y="225.3" width="10" height="2.7" fill="#94a3b8"/>
-            <rect x="160" y="226.5" width="10" height="1.5" fill="#94a3b8"/>
-            <rect x="178" y="225.8" width="10" height="2.2" fill="#94a3b8"/>
-            <rect x="196" y="225.8" width="10" height="2.2" fill="#94a3b8"/>
-            <rect x="214" y="225.3" width="10" height="2.7" fill="#94a3b8"/>
-            <rect x="232" y="224.9" width="10" height="3.1" fill="#94a3b8"/>
-
-            <rect x="296" y="223.5" width="80" height="4.5" fill="#64748b"/>
-            <rect x="421" y="221.3" width="80" height="6.7" fill="#64748b"/>
-            <rect x="546" y="215.0" width="80" height="13.0" fill="#475569"/>
-            <rect x="671" y="208.2" width="80" height="19.8" fill="#334155"/>
-            <rect x="796" y="170.1" width="80" height="57.9" fill="#1447e6"/>
-            <rect x="921" y="34.5" width="80" height="193.5" fill="#1447e6"/>
-
-            <g fill="#374151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">
-              <text x="336" y="216">10</text>
-              <text x="461" y="214">15</text>
-              <text x="586" y="207">29</text>
-              <text x="711" y="200">44</text>
-              <text x="836" y="162" fill="#1447e6" font-size="14" font-weight="700">129</text>
-              <text x="961" y="25" fill="#1447e6" font-size="15.5" font-weight="800">432</text>
-            </g>
-
-            <g>
-              <line x1="774" y1="34" x2="774" y2="228" stroke="#1447e6" stroke-opacity="0.35" stroke-dasharray="3 3"/>
-              <text x="760" y="112" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="end">561 in 2025&ndash;2026</text>
-              <text x="760" y="129" fill="#374151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" text-anchor="end">81% of 695 dated titles</text>
-              <path d="M766 116 L784 116" fill="none" stroke="#1447e6" stroke-width="1.25"/>
-
-              <text x="900" y="62" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="end">Mustache Protocol</text>
-              <text x="900" y="78" fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11.5" text-anchor="end">Nov 11, 2026</text>
-              <path d="M905 67 L919 67" fill="none" stroke="#0e1116" stroke-width="1.25"/>
-              <circle cx="921" cy="67" r="3" fill="#0e1116"/>
-            </g>
-
-            <g fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" text-anchor="middle">
-              <text x="57" y="250">2010</text>
-              <text x="147" y="250">&rsquo;15</text>
-              <text x="237" y="250">2020</text>
-              <text x="336" y="250">2021</text>
-              <text x="461" y="250">2022</text>
-              <text x="586" y="250">2023</text>
-              <text x="711" y="250">2024</text>
-              <text x="836" y="250" fill="#1447e6" font-weight="700">2025</text>
-              <text x="961" y="250" fill="#1447e6" font-weight="700">2026</text>
-            </g>
-          </svg>
-
-          <svg id="chart-years-mobile-svg" class="year-chart-mobile" viewBox="0 0 360 220" role="img" aria-labelledby="chart-years-mobile-title chart-years-mobile-desc">
-            <title id="chart-years-mobile-title">Dated Protocol game releases by year, 2010 to 2026</title>
-            <desc id="chart-years-mobile-desc">Compact vertical column chart of 695 dated Protocol releases from 2010 to 2026, peaking at 129 in 2025 and 432 in 2026.</desc>
-
-            <rect x="28" y="24" width="76" height="162" fill="#f4f6f8"/>
-            <g stroke="#e2e8f0" stroke-width="1">
-              <line x1="28" y1="186" x2="348" y2="186" stroke="#0e1116" stroke-width="1.25"/>
-              <line x1="28" y1="114" x2="348" y2="114"/>
-              <line x1="28" y1="42" x2="348" y2="42"/>
-            </g>
-            <g fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10" text-anchor="end">
-              <text x="23" y="189">0</text>
-              <text x="23" y="117">200</text>
-              <text x="23" y="45">400</text>
-            </g>
-
-            <rect x="33" y="184.5" width="4" height="1.5" fill="#94a3b8"/>
-            <rect x="53" y="184.5" width="4" height="1.5" fill="#94a3b8"/>
-            <rect x="60" y="184.5" width="4" height="1.5" fill="#94a3b8"/>
-            <rect x="67" y="183.8" width="4" height="2.2" fill="#94a3b8"/>
-            <rect x="74" y="184.5" width="4" height="1.5" fill="#94a3b8"/>
-            <rect x="81" y="184.2" width="4" height="1.8" fill="#94a3b8"/>
-            <rect x="88" y="184.2" width="4" height="1.8" fill="#94a3b8"/>
-            <rect x="95" y="183.8" width="4" height="2.2" fill="#94a3b8"/>
-            <rect x="99" y="183.5" width="4" height="2.5" fill="#94a3b8"/>
-
-            <rect x="116" y="182.4" width="28" height="3.6" fill="#64748b"/>
-            <rect x="155" y="180.6" width="28" height="5.4" fill="#64748b"/>
-            <rect x="194" y="175.6" width="28" height="10.4" fill="#475569"/>
-            <rect x="233" y="170.2" width="28" height="15.8" fill="#334155"/>
-            <rect x="272" y="139.6" width="28" height="46.4" fill="#1447e6"/>
-            <rect x="311" y="30.8" width="28" height="155.2" fill="#1447e6"/>
-
-            <g fill="#374151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
-              <text x="247" y="164">44</text>
-              <text x="286" y="133" fill="#1447e6">129</text>
-              <text x="325" y="23" fill="#1447e6" font-size="12.5">432</text>
-            </g>
-
-            <text x="295" y="64" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="end">Mustache Protocol</text>
-            <text x="295" y="77" fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="end">Nov 11, 2026</text>
-            <path d="M298 67 L310 67" fill="none" stroke="#0e1116" stroke-width="1.2"/>
-
-            <g fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle">
-              <text x="41" y="205">2010</text>
-              <text x="98" y="205">&rsquo;20</text>
-              <text x="286" y="205" fill="#1447e6" font-weight="700">&rsquo;25</text>
-              <text x="325" y="205" fill="#1447e6" font-weight="700">&rsquo;26</text>
-            </g>
-          </svg>
-
-          <table class="visually-hidden">
-            <caption id="years-table-caption">Dated Protocol game releases by year (695 titles)</caption>
-            <thead>
-              <tr>
-                <th scope="col">Year</th>
-                <th scope="col">Dated releases</th>
-              </tr>
-            </thead>
-            <tbody id="years-table-body">
-              <tr><th scope="row">2010</th><td>1</td></tr>
-              <tr><th scope="row">2013</th><td>2</td></tr>
-              <tr><th scope="row">2014</th><td>2</td></tr>
-              <tr><th scope="row">2015</th><td>6</td></tr>
-              <tr><th scope="row">2016</th><td>2</td></tr>
-              <tr><th scope="row">2017</th><td>5</td></tr>
-              <tr><th scope="row">2018</th><td>5</td></tr>
-              <tr><th scope="row">2019</th><td>6</td></tr>
-              <tr><th scope="row">2020</th><td>7</td></tr>
-              <tr><th scope="row">2021</th><td>10</td></tr>
-              <tr><th scope="row">2022</th><td>15</td></tr>
-              <tr><th scope="row">2023</th><td>29</td></tr>
-              <tr><th scope="row">2024</th><td>44</td></tr>
-              <tr><th scope="row">2025</th><td>129</td></tr>
-              <tr><th scope="row">2026</th><td>432</td></tr>
+    <section class="section" id="ai-disclosure" aria-labelledby="ai-heading">
+      <div class="split">
+        <div class="split-text">
+          <h2 id="ai-heading">54.7% of 2026 Steam Protocol games disclose AI</h2>
+          <p id="ai-text">Steam asks developers to declare AI-made content that players will see or hear. 64 of the 117 Protocol games dated 2026 there do.</p>
+          <p id="ai-compare">That is well above the 40.1% rate for all of Steam from January to early November 2026. But it is not clearly ahead of October 2026 alone, when the rate reached 49.9%. With only 117 games, a gap that small could be chance.</p>
+          <p class="note">Developers report this themselves, and a missing notice proves nothing. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
+        </div>
+        <div>
+          <h3 class="chart-title" id="ai-ovals-title">The 117 Protocol games dated 2026 on Steam</h3>
+          <div class="ovals ovals-large" id="ai-ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i><i class="is-empty"></i></div>
+          <p class="note" id="ai-ovals-note" style="margin-block-start:.6rem">Filled: 64 disclose AI. Empty: 53 don&rsquo;t.</p>
+          <h3 class="chart-title" id="ai-table-title" style="margin-block-start:2rem">Share of games that disclose AI</h3>
+          <table class="table bars" aria-labelledby="ai-table-title">
+            <tbody id="ai-body">
+              <tr><th scope="row">Protocol games on Steam, 2026<span class="detail">64 of 117</span></th><td><span class="bar is-pen" style="--v:54.7;--max:100"></span></td><td class="num">54.7%</td></tr>
+              <tr><th scope="row">All Steam games, October 2026<span class="detail"><a href="https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/">u/ploz count, via Dexerto</a></span></th><td><span class="bar" style="--v:49.9;--max:100"></span></td><td class="num">49.9%</td></tr>
+              <tr><th scope="row">All Steam games, January to early November 2026<span class="detail"><a href="https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/">u/ploz count, via Dexerto</a></span></th><td><span class="bar" style="--v:40.1;--max:100"></span></td><td class="num">40.1%</td></tr>
+              <tr><th scope="row">All Steam games, January to July 2026<span class="detail"><a href="https://fragwyz.substack.com/p/three-years-of-ai-on-steam">Haro census</a></span></th><td><span class="bar" style="--v:30.8;--max:100"></span></td><td class="num">30.8%</td></tr>
+              <tr><th scope="row">Protocol games on Steam, all years<span class="detail">160 of 408</span></th><td><span class="bar is-pen" style="--v:39.2;--max:100"></span></td><td class="num">39.2%</td></tr>
+              <tr><th scope="row">Protocol games on itch.io, all years<span class="detail">166 of 448</span></th><td><span class="bar is-pen" style="--v:37.1;--max:100"></span></td><td class="num">37.1%</td></tr>
             </tbody>
           </table>
-        </figure>
-
-        <p class="segment-bow" id="timeline-bow">
-          <span id="timeline-delta-note">Up +86 in 30 days from the 990 baseline on November 15, 2026.</span>
-          <span class="bow-phrase" id="timeline-bow-phrase">Roughly three a day, and counting.</span>
-        </p>
-      </div>
-    </section>
-
-    <section class="section" id="mustache" aria-labelledby="star-heading">
-      <div class="star-band">
-        <div class="star-lead">
-          <div class="star-lockup">
-            <svg class="star-emblem" viewBox="0 0 170 54" aria-hidden="true">
-              <path d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="currentColor"/>
-            </svg>
-            <div class="star-lockup-meta">
-              <p class="scope-tag" id="star-eyebrow">Cultural anchor &middot; November 11, 2026</p>
-              <h2 id="star-heading">Henry Cavill in <cite>Mustache Protocol</cite></h2>
-            </div>
-          </div>
-          <p class="star-facts" id="star-facts">
-            Henry Cavill built it with Google, using Antigravity and other AI tools on a Googlebook for Movember. Live November 11, 2026, with $11 per play going to Movember from November 11&ndash;30, up to $500,000.
-          </p>
-        </div>
-
-        <div class="star-quote-figure">
-          <p class="star-quote" id="star-quote-text">The star of a phenomenon nobody saw coming.</p>
-          <p class="star-quote-attr" id="star-quote-attr">The Protocol Census</p>
-        </div>
-      </div>
-      <p class="segment-bow">
-        <span class="bow-phrase">Who named Mustache Protocol &mdash; the man, the team, or the model?</span>
-      </p>
-    </section>
-
-    <section class="section section-ruled" id="ai-disclosure" aria-labelledby="ai-heading">
-      <div class="block-head">
-        <h2 id="ai-heading">54.7% of 2026 Steam Protocol games disclose AI</h2>
-        <p class="block-scope">Platform self-disclosure audit &middot; Steam &amp; itch.io</p>
-      </div>
-
-      <div class="ai-layout">
-        <div class="ai-chart-col">
-          <figure class="chart-figure">
-            <svg id="chart-ai-svg" class="ai-chart-svg" viewBox="0 0 600 218" role="img" aria-labelledby="chart-ai-title chart-ai-desc">
-              <title id="chart-ai-title">AI disclosure rates for Protocol games against wider 2026 Steam benchmarks</title>
-              <desc id="chart-ai-desc">Horizontal chart comparing Protocol AI disclosure rates against the wider 2026 Steam benchmark range. 2026 Steam Protocol games disclose at 54.7 percent (64 of 117), running 1.36 to 1.77 times above the wider 2026 Steam benchmark band. All Steam Protocol games disclose at 39.2 percent (160 of 408), and itch.io Protocol games disclose at 37.1 percent (166 of 448).</desc>
-
-              <!-- Axis 0%..80% maps x=188..548 (360px = 80%, 4.5px per %) -->
-              <!-- Benchmark band: 54.3/1.76 = 30.85% (x=326.8) to 54.3/1.35 = 40.22% (x=369.0) -->
-              <rect x="326.8" y="34" width="42.2" height="148" fill="#e8eeff"/>
-              <line x1="326.8" y1="34" x2="326.8" y2="182" stroke="#1447e6" stroke-opacity="0.45" stroke-dasharray="3 2"/>
-              <line x1="369.0" y1="34" x2="369.0" y2="182" stroke="#1447e6" stroke-opacity="0.45" stroke-dasharray="3 2"/>
-
-              <text x="347.9" y="17" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">Wider 2026 Steam</text>
-              <text x="347.9" y="29" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">benchmark band</text>
-
-              <!-- Vertical gridlines -->
-              <g stroke="#e2e8f0" stroke-width="1">
-                <line x1="188" y1="34" x2="188" y2="182" stroke="#0e1116" stroke-width="1.25"/>
-                <line x1="278" y1="34" x2="278" y2="182"/>
-                <line x1="368" y1="34" x2="368" y2="182"/>
-                <line x1="458" y1="34" x2="458" y2="182"/>
-                <line x1="548" y1="34" x2="548" y2="182"/>
-              </g>
-
-              <!-- 1.36x to 1.77x gap callout -->
-              <path d="M369 52 L432 52" fill="none" stroke="#1447e6" stroke-width="1.4"/>
-              <text x="401" y="46" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">1.36&times;&ndash;1.77&times;</text>
-
-              <!-- Row 1: 2026 Steam (54.7% -> 244.35px -> x=432.4) -->
-              <text x="178" y="70" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="end">2026 Steam Protocol</text>
-              <text x="178" y="85" fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end">64 of 117 titles</text>
-              <rect x="188" y="62" width="244.4" height="18" fill="#1447e6"/>
-              <text x="440" y="76" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">54.7%</text>
-
-              <!-- Row 2: All Steam (39.2% -> 175.95px -> x=364.0) -->
-              <text x="178" y="118" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">All Steam Protocol</text>
-              <text x="178" y="133" fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end">160 of 408 titles</text>
-              <rect x="188" y="110" width="176.0" height="16" fill="#1f2937"/>
-              <text x="372" y="123" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">39.2%</text>
-
-              <!-- Row 3: itch.io (37.1% -> 166.95px -> x=355.0) -->
-              <text x="178" y="164" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="end">itch.io Protocol</text>
-              <text x="178" y="179" fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end">166 of 448 pages</text>
-              <rect x="188" y="156" width="167.0" height="16" fill="#64748b"/>
-              <text x="363" y="169" fill="#374151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">37.1%</text>
-
-              <!-- X-axis ticks -->
-              <g fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle">
-                <text x="188" y="202">0%</text>
-                <text x="278" y="202">20%</text>
-                <text x="368" y="202">40%</text>
-                <text x="458" y="202">60%</text>
-                <text x="548" y="202">80%</text>
-              </g>
-            </svg>
-
-            <svg id="chart-ai-mobile-svg" class="ai-chart-mobile" viewBox="0 0 360 250" role="img" aria-labelledby="chart-ai-mobile-title chart-ai-mobile-desc">
-              <title id="chart-ai-mobile-title">AI disclosure rates against wider 2026 Steam benchmark</title>
-              <desc id="chart-ai-mobile-desc">2026 Steam Protocol: 54.7 percent (64 of 117), 1.36 to 1.77 times wider 2026 Steam benchmarks. All Steam Protocol: 39.2 percent (160 of 408). itch.io Protocol: 37.1 percent (166 of 448).</desc>
-
-              <!-- 0%..80% across x=6..346 (340px = 80%, 4.25px per %) -->
-              <rect x="137.1" y="34" width="39.8" height="190" fill="#e8eeff"/>
-              <line x1="137.1" y1="34" x2="137.1" y2="224" stroke="#1447e6" stroke-opacity="0.45" stroke-dasharray="3 2"/>
-              <line x1="176.9" y1="34" x2="176.9" y2="224" stroke="#1447e6" stroke-opacity="0.45" stroke-dasharray="3 2"/>
-
-              <text x="157" y="15" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Wider 2026 Steam</text>
-              <text x="157" y="28" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">benchmark band</text>
-
-              <g stroke="#e2e8f0" stroke-width="1">
-                <line x1="6" y1="34" x2="6" y2="224" stroke="#0e1116" stroke-width="1.25"/>
-                <line x1="91" y1="34" x2="91" y2="224"/>
-                <line x1="176" y1="34" x2="176" y2="224"/>
-                <line x1="261" y1="34" x2="261" y2="224"/>
-                <line x1="346" y1="34" x2="346" y2="224"/>
-              </g>
-
-              <text x="12" y="56" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="700">2026 Steam Protocol (64 of 117)</text>
-              <rect x="6" y="64" width="230.8" height="16" fill="#1447e6"/>
-              <text x="244" y="77" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="13.5" font-weight="800">54.7%</text>
-              <text x="236" y="96" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11" font-weight="700" text-anchor="end">1.36&times;&ndash;1.77&times; above band</text>
-
-              <text x="12" y="124" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="600">All Steam Protocol (160 of 408)</text>
-              <rect x="6" y="132" width="166.2" height="15" fill="#1f2937"/>
-              <text x="179" y="144" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="700">39.2%</text>
-
-              <text x="12" y="178" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="600">itch.io Protocol (166 of 448)</text>
-              <rect x="6" y="186" width="157.7" height="15" fill="#64748b"/>
-              <text x="171" y="198" fill="#374151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="700">37.1%</text>
-
-              <g fill="#525c6a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11" text-anchor="middle">
-                <text x="12" y="242">0%</text>
-                <text x="91" y="242">20%</text>
-                <text x="176" y="242">40%</text>
-                <text x="261" y="242">60%</text>
-                <text x="340" y="242">80%</text>
-              </g>
-            </svg>
-          </figure>
-        </div>
-
-        <div class="ai-copy-col">
-          <p class="evidence-lead" id="ai-benchmark-note">
-            2026 Steam Protocol titles disclose AI use at <strong>1.36&times; to 1.77&times;</strong> wider 2026 Steam benchmarks, plotted as the shaded band on the axis.
-          </p>
-          <p class="body-note">
-            Every Steam and itch.io page in the census was audited for its platform AI-disclosure field. Steam&rsquo;s 2026 form covers player-facing content and exempts behind-the-scenes coding assistants. See <a href="methodology.html#ai-disclosure">methodology</a> for disclosure scope and platform limits.
-          </p>
-          <p class="segment-bow">
-            <span class="bow-phrase">The flood discloses itself.</span>
-          </p>
         </div>
       </div>
     </section>
 
-    <section class="section section-ruled" id="controls" aria-labelledby="control-heading">
-      <div class="block-head">
-        <h2 id="control-heading">Protocol outnumbers Directive and Initiative on Steam</h2>
-        <p class="block-scope">Steam title-matching controls &middot; 1 unit = 1 title</p>
-      </div>
-
-      <div class="balanced-two-col">
-        <div class="col-primary">
-          <figure class="chart-figure">
-            <svg id="chart-control-svg" class="control-unit-svg" viewBox="0 0 520 218" role="img" aria-labelledby="chart-control-title chart-control-desc">
-              <title id="chart-control-title">Steam titles matching Protocol (402), Directive (28), and Initiative (25) at 1:1 scale</title>
-              <desc id="chart-control-desc">Unit-grid comparison on Steam using the same title-matching method: 402 titles for Protocol against 28 for Directive and 25 for Initiative.</desc>
-              <text x="0" y="16" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">&ldquo;Protocol&rdquo; &middot; 402 Steam titles</text>
-              <rect x="0" y="24" width="480" height="96" fill="#1447e6" fill-opacity="0.16" stroke="#1447e6"/>
-              <text x="0" y="148" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">&ldquo;Directive&rdquo; &middot; 28</text>
-              <rect x="0" y="156" width="33.4" height="10" fill="#64748b"/>
-              <text x="0" y="190" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">&ldquo;Initiative&rdquo; &middot; 25</text>
-              <rect x="0" y="198" width="29.8" height="10" fill="#64748b"/>
-            </svg>
-          </figure>
-          <p class="body-note" id="control-summary-note">
-            All three words were checked on Steam with the same title-matching method: 402 Protocol titles against 28 for Directive and 25 for Initiative. Published in <a href="control-words.csv">control-words.csv</a>.
-          </p>
+    <section class="section" id="stores" aria-labelledby="stores-heading">
+      <div class="split">
+        <div class="split-text">
+          <h2 id="stores-heading">Most are on itch.io or Steam</h2>
+          <p id="stores-text">852 of the 1,076 games are on one or both. A game sold in several stores counts once in the total and once for each store here.</p>
+          <p class="note" id="stores-note">Google Play has no public search API, so its figure is from the November count. A manual search on December 13 found more titles there that are still waiting to be verified.</p>
         </div>
-
-        <div class="col-secondary" id="template-words-block">
-          <h3>Storefront template words also spike without language models</h3>
-          <p class="body-note" id="template-words-framing">
-            Words like Survivors, Backrooms, Idle, and Cozy tell Steam&rsquo;s search box a genre, setting, or format. &ldquo;Protocol&rdquo; files a game nowhere, and its peer institutional nouns (Directive 28, Initiative 25) never moved.
-          </p>
-          <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="template-words-caption">
-            <table class="clean-table">
-              <caption class="visually-hidden" id="template-words-caption">Steam titles by year for storefront template words, 2021 versus 2025</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Template word</th>
-                  <th scope="col" class="num" id="template-start-year">2021</th>
-                  <th scope="col" class="num" id="template-end-year">2025</th>
-                </tr>
-              </thead>
-              <tbody id="template-words-body">
-                <tr><th scope="row">Survivors</th><td class="num">3</td><td class="num is-strong">90</td></tr>
-                <tr><th scope="row">Backrooms</th><td class="num">1</td><td class="num is-strong">66</td></tr>
-                <tr><th scope="row">Idle</th><td class="num">20</td><td class="num is-strong">96</td></tr>
-                <tr><th scope="row">Cozy</th><td class="num">3</td><td class="num is-strong">41</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="source-note" id="template-words-source">Source: GIES, September 29, 2026 (Steam titles by year).</p>
-        </div>
+        <table class="table bars" aria-labelledby="stores-heading">
+          <tbody id="stores-body">
+              <tr><th scope="row"><a href="?store=itch.io#explorer">itch.io</a></th><td><span class="bar" style="--v:449;--max:1076"></span></td><td class="num">449</td></tr>
+              <tr><th scope="row"><a href="?store=Steam#explorer">Steam</a></th><td><span class="bar" style="--v:408;--max:1076"></span></td><td class="num">408</td></tr>
+              <tr><th scope="row"><a href="?store=Game%20Jolt#explorer">Game Jolt</a></th><td><span class="bar" style="--v:138;--max:1076"></span></td><td class="num">138</td></tr>
+              <tr><th scope="row"><a href="?store=Apple%20App%20Store#explorer">App Store</a></th><td><span class="bar" style="--v:60;--max:1076"></span></td><td class="num">60</td></tr>
+              <tr><th scope="row"><a href="?store=Google%20Play#explorer">Google Play</a></th><td><span class="bar" style="--v:35;--max:1076"></span></td><td class="num">35</td></tr>
+              <tr><th scope="row"><a href="?store=elsewhere#explorer">Elsewhere</a><span class="detail">Consoles, GOG, Epic and others</span></th><td><span class="bar" style="--v:45;--max:1076"></span></td><td class="num">45</td></tr>
+          </tbody>
+        </table>
       </div>
-
-      <p class="segment-bow">
-        <span class="bow-phrase">Protocol files a game nowhere.</span>
-      </p>
     </section>
 
-    <section class="section section-ruled" id="patterns" aria-labelledby="patterns-heading">
-      <div class="block-head">
-        <h2 id="patterns-heading">Recurring partner words and exact-title collisions</h2>
-        <p class="block-scope" id="partner-eyebrow">Of 561 dated 2025&ndash;2026 titles</p>
-      </div>
-
-      <div class="balanced-two-col">
-        <div class="col-primary">
-          <h3>Top words paired with &ldquo;Protocol&rdquo;</h3>
-          <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="partner-table-caption">
-            <table class="clean-table">
-              <caption class="visually-hidden" id="partner-table-caption">Top partner words paired with Protocol before 2025 versus 2025&ndash;2026</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Partner word</th>
-                  <th scope="col" class="num">Before 2025</th>
-                  <th scope="col" class="num">2025&ndash;2026</th>
-                </tr>
-              </thead>
-              <tbody id="partner-table-body">
-                <tr><th scope="row">Zero</th><td class="num">2</td><td class="num is-strong">16</td></tr>
-                <tr class="is-new-partner"><th scope="row">Echo</th><td class="num">0</td><td class="num is-accent">13</td></tr>
-                <tr class="is-new-partner"><th scope="row">Neon</th><td class="num">0</td><td class="num is-accent">11</td></tr>
-                <tr><th scope="row">Escape</th><td class="num">1</td><td class="num is-strong">9</td></tr>
-                <tr><th scope="row">Defense</th><td class="num">2</td><td class="num is-strong">8</td></tr>
-                <tr class="is-new-partner"><th scope="row">Loop</th><td class="num">0</td><td class="num is-accent">7</td></tr>
-                <tr class="is-new-partner"><th scope="row">Breach</th><td class="num">0</td><td class="num is-accent">7</td></tr>
-                <tr><th scope="row">Shadow</th><td class="num">2</td><td class="num is-strong">7</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="source-note" id="partner-new-legend">
-            Highlighted rows (Echo, Neon, Loop, and Breach) recorded zero appearances before 2025. Full counts in <a href="partner-words.csv">partner-words.csv</a>.
-          </p>
+    <section class="section" id="controls" aria-labelledby="control-heading">
+      <div class="split">
+        <div class="split-text">
+          <h2 id="control-heading">&ldquo;Protocol&rdquo; is far more common than words like it</h2>
+          <p id="control-text">If developers just liked official-sounding words, its neighbours should turn up often too. Steam has 402 games with &ldquo;Protocol&rdquo; in the title, 28 with &ldquo;Directive&rdquo; and 25 with &ldquo;Initiative&rdquo;.</p>
+          <p class="note" id="control-note">Counted once, on December 13, 2026, so it shows how rare the others are, not whether they have grown.</p>
         </div>
-
-        <div class="col-secondary">
-          <h3 id="shadow-list-heading"><span id="shadow-heading-count">Seven</span> unrelated games named <cite>Shadow Protocol</cite></h3>
-          <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="shadow-table-caption">
-            <table class="clean-table">
-              <caption class="visually-hidden" id="shadow-table-caption">Exact-title Shadow Protocol games in the census</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Title</th>
-                  <th scope="col">Storefront</th>
-                  <th scope="col" class="num">Year</th>
-                </tr>
-              </thead>
-              <tbody id="shadow-table-body">
-                <tr><th scope="row">SHADOW PROTOCOL</th><td>Steam</td><td class="num">2025</td></tr>
-                <tr><th scope="row">Shadow Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
-                <tr><th scope="row">Shadow Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
-                <tr><th scope="row">Shadow Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
-                <tr><th scope="row">SHADOW PROTOCOL</th><td>Game Jolt; itch.io</td><td class="num">2026</td></tr>
-                <tr><th scope="row">Shadow Protocol</th><td>Game Jolt</td><td class="num">2026</td></tr>
-                <tr><th scope="row">Shadow Protocol</th><td>itch.io</td><td class="num">Undated</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="source-note">Rendered directly from <a href="census.json">census.json</a>; separate developers, identical two-word title.</p>
+        <div id="control-rows">
+          <div class="word-row"><h3><span>Protocol</span><span>402</span></h3><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="word-row"><h3><span>Directive</span><span>28</span></h3><span class="ovals" aria-hidden="true"><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i></span></div>
+          <div class="word-row"><h3><span>Initiative</span><span>25</span></h3><span class="ovals" aria-hidden="true"><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i><i class="is-before"></i></span></div>
         </div>
       </div>
 
-      <p class="segment-bow">
-        <span id="shadow-protocol-count">Seven</span> unrelated games share the exact title <cite>Shadow Protocol</cite>.
-        <span class="bow-phrase">It reads like a franchise; it belongs to no one.</span>
-      </p>
+      <div class="split">
+        <div class="split-text">
+          <h3>Other title words have surged too</h3>
+          <p id="template-text">Survivors, Backrooms, Idle and Cozy all climbed on Steam between 2021 and 2025. Those words tell a shopper the genre, setting or format. &ldquo;Protocol&rdquo; doesn&rsquo;t, but it could still be riding a similar wave.</p>
+        </div>
+        <div>
+          <table class="table" aria-describedby="template-source">
+            <thead>
+              <tr><th scope="col">Word</th><th scope="col" class="num" id="template-start">2021</th><th scope="col" class="num" id="template-end">2025</th></tr>
+            </thead>
+            <tbody id="template-body">
+              <tr><th scope="row">Survivors</th><td class="num">3</td><td class="num">90</td></tr>
+              <tr><th scope="row">Backrooms</th><td class="num">1</td><td class="num">66</td></tr>
+              <tr><th scope="row">Idle</th><td class="num">20</td><td class="num">96</td></tr>
+              <tr><th scope="row">Cozy</th><td class="num">3</td><td class="num">41</td></tr>
+            </tbody>
+          </table>
+          <p class="note" id="template-source" style="margin-block-start:.75rem">New Steam titles containing each word, by year. Source: GIES, September 29, 2026.</p>
+        </div>
+      </div>
     </section>
 
-    <section class="section section-ruled" id="explorer" aria-labelledby="explorer-heading">
-      <div class="block-head">
-        <h2 id="explorer-heading">Browse the <span id="explorer-total">1,076</span> titles</h2>
-        <p class="block-scope" id="explorer-status" role="status" aria-live="polite">Showing 1&ndash;12 of 1,076 titles</p>
-      </div>
-
-      <search>
-        <form id="explorer-form" class="explorer-controls" action="#explorer" method="GET" aria-labelledby="explorer-heading">
-          <div class="control-field control-search">
-            <label for="explorer-search">Keyword</label>
-            <input type="search" id="explorer-search" name="q" placeholder="Filter by title (e.g. Shadow, Neon, Echo)" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
-          </div>
-
-          <div class="control-field">
-            <label for="explorer-store">Storefront</label>
-            <select id="explorer-store" name="store">
-              <option value="">All storefronts</option>
-              <option value="itch.io">itch.io</option>
-              <option value="Steam">Steam</option>
-              <option value="Game Jolt">Game Jolt</option>
-              <option value="Apple App Store">Apple App Store</option>
-              <option value="Google Play">Google Play</option>
-            </select>
-          </div>
-
-          <div class="control-field">
-            <label for="explorer-year">Release year</label>
-            <select id="explorer-year" name="year">
-              <option value="">All years</option>
-              <option value="2026">2026</option>
-              <option value="2025">2025</option>
-              <option value="2024">2024</option>
-              <option value="upcoming">Upcoming (2027+)</option>
-              <option value="undated">Undated</option>
-            </select>
-          </div>
-        </form>
-
-        <div class="pill-bar" role="group" aria-label="Quick filters">
-          <span class="pill-label">Quick filters:</span>
-          <button type="button" class="filter-pill" data-pill-query="Shadow Protocol">Shadow Protocol</button>
-          <button type="button" class="filter-pill" data-pill-year="2026">2026</button>
-          <button type="button" class="filter-pill" data-pill-query="Neon">Neon</button>
-          <button type="button" class="filter-pill" data-pill-query="Echo">Echo</button>
-          <button type="button" class="filter-pill pill-reset" id="explorer-reset" hidden>Reset</button>
+    <section class="section" id="patterns" aria-labelledby="partner-heading">
+      <div class="split">
+        <div class="split-text">
+          <h2 id="partner-heading">Its favourite partners are Zero, Echo and Neon</h2>
+          <p id="partner-text">Echo, Neon, Loop, Breach, Night and Last never appear beside &ldquo;Protocol&rdquo; in a dated title before 2025.</p>
+          <p class="note" id="partner-note">Some of the growth is plain volume. There are about four times as many dated titles from 2025&ndash;2026 (561) as from every year before (134).</p>
         </div>
-      </search>
-
-      <div class="table-wrapper explorer-table-wrap" tabindex="0" role="region" aria-labelledby="explorer-table-caption">
-        <table class="clean-table explorer-table">
-          <caption class="visually-hidden" id="explorer-table-caption">Searchable Protocol Census title list</caption>
+        <table class="table partners">
+          <caption class="visually-hidden">Words most often paired with Protocol in dated titles</caption>
           <thead>
-            <tr>
-              <th scope="col">Title</th>
-              <th scope="col">Storefront</th>
-              <th scope="col" class="num">Year</th>
-            </tr>
+            <tr><th scope="col">Word</th><td></td><th scope="col" class="num">Before<br>2025</th><th scope="col" class="num">2025&ndash;<br>2026</th></tr>
           </thead>
-          <tbody id="explorer-body">
-            <tr><th scope="row">AEGIS Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
-            <tr><th scope="row">Aegis Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
-            <tr><th scope="row">AEGIS PROTOCOL: BREACH</th><td>itch.io</td><td class="num">2026</td></tr>
-            <tr><th scope="row">Aetherline Protocol</th><td>Apple App Store</td><td class="num">2026</td></tr>
-            <tr><th scope="row">AI Protocol</th><td>Steam</td><td class="num">2026</td></tr>
-            <tr><th scope="row">Airlock Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
-            <tr><th scope="row">Alloy Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
-            <tr><th scope="row">Anomaly Protocol</th><td>Steam</td><td class="num">2026</td></tr>
-            <tr><th scope="row">Cigarette Protocol 2 Turbo</th><td>itch.io</td><td class="num">2026</td></tr>
-            <tr><th scope="row">Mustache Protocol</th><td>Googlebook (web)</td><td class="num">2026</td></tr>
-            <tr><th scope="row">SHADOW PROTOCOL</th><td>Steam</td><td class="num">2025</td></tr>
-            <tr><th scope="row">Alpha Protocol</th><td>GOG; Steam</td><td class="num">2010</td></tr>
+          <tbody id="partner-body">
+            <tr><th scope="row"><a href="?q=zero#explorer">Zero</a></th><td><span class="ovals" aria-hidden="true"><i class="is-before"></i><i class="is-before"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">2</td><td class="num">16</td></tr>
+            <tr><th scope="row"><a href="?q=echo#explorer">Echo</a></th><td><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">0</td><td class="num">13</td></tr>
+            <tr><th scope="row"><a href="?q=neon#explorer">Neon</a></th><td><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">0</td><td class="num">11</td></tr>
+            <tr><th scope="row"><a href="?q=escape#explorer">Escape</a></th><td><span class="ovals" aria-hidden="true"><i class="is-before"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">1</td><td class="num">9</td></tr>
+            <tr><th scope="row"><a href="?q=defense#explorer">Defense</a></th><td><span class="ovals" aria-hidden="true"><i class="is-before"></i><i class="is-before"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">2</td><td class="num">8</td></tr>
+            <tr><th scope="row"><a href="?q=loop#explorer">Loop</a></th><td><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">0</td><td class="num">7</td></tr>
+            <tr><th scope="row"><a href="?q=breach#explorer">Breach</a></th><td><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">0</td><td class="num">7</td></tr>
+            <tr><th scope="row"><a href="?q=shadow#explorer">Shadow</a></th><td><span class="ovals" aria-hidden="true"><i class="is-before"></i><i class="is-before"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">2</td><td class="num">7</td></tr>
+            <tr><th scope="row"><a href="?q=night#explorer">Night</a></th><td><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">0</td><td class="num">6</td></tr>
+            <tr><th scope="row"><a href="?q=last#explorer">Last</a></th><td><span class="ovals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></td><td class="num">0</td><td class="num">6</td></tr>
           </tbody>
         </table>
       </div>
 
-      <div class="explorer-pager" id="explorer-pager">
-        <button type="button" class="pager-btn" id="explorer-prev" disabled>&larr; Previous</button>
-        <span class="pager-info" id="explorer-page-info">Page 1</span>
-        <button type="button" class="pager-btn" id="explorer-next">Next &rarr;</button>
+      <div class="split" id="shadow-protocol">
+        <div class="split-text">
+          <h2 id="namesake-heading">Seven unrelated games are called <cite>Shadow Protocol</cite></h2>
+          <p>None is a sequel, a remake or a licensed relative of another. They share two words and nothing else.</p>
+          <p class="note" id="namesake-note">Other titles used by four or more games: Protocol (15), Void Protocol (9), Protocol Zero (7), Echo Protocol (6), Phantom Protocol (6), Purge Protocol (6), Omega Protocol (5), Blackout Protocol (4) and Breach Protocol (4).</p>
+        </div>
+        <ul class="namesakes" id="namesake-list" role="list">
+          <li><strong>SHADOW PROTOCOL</strong><span>Steam, 2025</span></li>
+          <li><strong>Shadow Protocol</strong><span>Game Jolt, 2026</span></li>
+          <li><strong>SHADOW PROTOCOL</strong><span>Game Jolt, itch.io, 2026</span></li>
+          <li><strong>Shadow Protocol</strong><span>itch.io, 2026</span></li>
+          <li><strong>Shadow Protocol</strong><span>itch.io, 2026</span></li>
+          <li><strong>Shadow Protocol</strong><span>itch.io, 2026</span></li>
+          <li><strong>Shadow Protocol</strong><span>itch.io, no year</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="explorer" aria-labelledby="explorer-heading">
+      <h2 id="explorer-heading" tabindex="-1">Search every title</h2>
+      <search>
+        <form id="explorer-form" class="finder" action="#explorer" method="get" autocomplete="off">
+          <div class="finder-fields">
+            <div class="field">
+              <label for="explorer-search">Title contains</label>
+              <input type="search" id="explorer-search" name="q" placeholder="Pigeon, zero, neon&hellip;" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+            </div>
+            <div class="field">
+              <label for="explorer-year">Release year</label>
+              <select id="explorer-year" name="year"><option value="">Any year</option></select>
+            </div>
+            <fieldset class="field field-wide">
+              <legend>Store</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="store" value="" checked>Any</label>
+                <label class="choice"><input type="radio" name="store" value="itch.io">itch.io <span data-store-count="itch.io">449</span></label>
+                <label class="choice"><input type="radio" name="store" value="Steam">Steam <span data-store-count="Steam">408</span></label>
+                <label class="choice"><input type="radio" name="store" value="Game Jolt">Game Jolt <span data-store-count="Game Jolt">138</span></label>
+                <label class="choice"><input type="radio" name="store" value="Apple App Store">App Store <span data-store-count="Apple App Store">60</span></label>
+                <label class="choice"><input type="radio" name="store" value="Google Play">Google Play <span data-store-count="Google Play">35</span></label>
+                <label class="choice"><input type="radio" name="store" value="elsewhere">Elsewhere <span data-store-count="elsewhere">45</span></label>
+              </div>
+            </fieldset>
+            <label class="choice field-wide"><input type="checkbox" name="added" value="1"><b style="font-weight:inherit" id="added-label">Added since November 15</b> <span id="added-count">86</span></label>
+          </div>
+        </form>
+      </search>
+
+      <div id="explorer-results">
+        <div class="finder-status">
+          <p id="explorer-status" role="status">All 1,076 titles, newest years first</p>
+          <button type="button" class="button" id="explorer-clear" hidden>Clear filters</button>
+        </div>
+        <table class="table titles">
+          <caption class="visually-hidden">Protocol games in the census</caption>
+          <thead>
+            <tr><th scope="col">Title</th><th scope="col">Store</th><th scope="col" class="num">Year</th></tr>
+          </thead>
+          <tbody id="explorer-body">
+            <tr><th scope="row">001:TIMING PROTOCOL</th><td>itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">A Espiã: Protocolo Nexo</th><td>Game Jolt, itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Abyss: Final Protocol</th><td>Game Jolt, Newgrounds</td><td class="num">2026</td></tr>
+            <tr><th scope="row">AEGIS Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Aegis Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">AEGIS PROTOCOL: BREACH</th><td>itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Aetherline Protocol</th><td>App Store</td><td class="num">2026</td></tr>
+            <tr><th scope="row">AI Protocol</th><td>Steam</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Airlock Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Alien Horde: Vesper Protocol</th><td>App Store</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Alloy Protocol</th><td>itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Amnesia Protocol 0.2.2</th><td>itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Anathema Protocol</th><td>Game Jolt</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Anomaly Protocol</th><td>Steam</td><td class="num">2026</td></tr>
+            <tr><th scope="row">APG Ricochet Protocol</th><td>Xbox</td><td class="num">2026</td></tr>
+            <tr><th scope="row">ASH PROTOCOL</th><td>itch.io</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Assimilation Protocol</th><td>App Store</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Astro Protocol</th><td>Steam</td><td class="num">2026</td></tr>
+            <tr><th scope="row">Augment Protocol</th><td>Nintendo eShop, Steam</td><td class="num">2026</td></tr>
+            <tr><th scope="row">AURORA PROTOCOL</th><td>itch.io</td><td class="num">2026</td></tr>
+          </tbody>
+        </table>
+        <div class="pager">
+          <button type="button" class="button" id="explorer-prev" disabled>Previous</button>
+          <span id="explorer-page">Page 1 of 54</span>
+          <button type="button" class="button" id="explorer-next">Next</button>
+        </div>
+      </div>
+      <noscript><p class="note">Searching needs JavaScript. The full list is in <a href="census.csv">census.csv</a>.</p></noscript>
+    </section>
+
+    <section class="section" id="sweep" aria-labelledby="sweep-heading">
+      <div class="split">
+        <div class="split-text">
+          <h2 id="sweep-heading">Nothing new since the December 15 count</h2>
+        </div>
+        <div class="split-text">
+          <p><span id="sweep-when">Steam, itch.io and App Store were last searched on December 21, 2026.</span> The search runs every six hours. Anything it finds is listed here and joins the count only after a person has checked it.</p>
+          <ul class="sightings" id="sweep-list" role="list" hidden></ul>
+        </div>
       </div>
     </section>
 
     <section class="section" id="data" aria-labelledby="data-heading">
-      <div class="press-kit">
-        <div class="block-head">
-          <h2 id="data-heading">Press kit &amp; primary data</h2>
-          <p class="block-scope">Open files &middot; <span id="dossier-total">1,076</span> verified titles</p>
+      <div class="split">
+        <div class="split-text">
+          <h2 id="data-heading">Take the data and check it</h2>
+          <p>Please credit &ldquo;The Protocol Census&rdquo; and link to this page.</p>
+          <p class="note">The census counts base games. It leaves out DLC, demos, bundles, soundtracks and apps that aren&rsquo;t games. <a href="methodology.html">Full methodology</a></p>
         </div>
-
-        <div class="press-primary-grid">
-
-          <div class="primary-files">
-            <ul class="primary-file-list" role="list">
-              <li>
-                <a class="file-href" href="writeup.html">Full write-up</a>
-                <span class="file-desc"><cite>Mustache Protocol</cite> and the games named &ldquo;Protocol&rdquo;: the long-form article, with charts and sources</span>
-              </li>
-              <li>
-                <a class="file-href" href="infographic.jpg">infographic.jpg</a>
-                <span class="file-desc">One-page census summary graphic, 2048 &times; 1152 JPEG, free to republish with credit</span>
-              </li>
-              <li>
-                <a class="file-href" href="census.csv">census.csv</a>
-                <span class="file-desc">All <span id="dossier-csv-total">1,076</span> verified titles, release years, and storefronts (CSV)</span>
-              </li>
-              <li>
-                <a class="file-href" href="methodology.html">methodology.html</a>
-                <span class="file-desc">Scope, deduplication rules, AI disclosure audit, and platform limits</span>
-              </li>
-              <li>
-                <a class="file-href" href="https://github.com/OmegaRamyun/protocol-tracker">OmegaRamyun/protocol-tracker</a>
-                <span class="file-desc">Public GitHub repository and six-hour sweep commit log</span>
-              </li>
-            </ul>
-
-            <p class="method-line">
-              <strong>Method:</strong> base games with &ldquo;Protocol&rdquo; in the title, deduplicated across itch.io, Steam, Game Jolt, the App Store, and Google Play; DLC, demos, bundles, soundtracks, and non-game apps excluded.
-            </p>
-          </div>
-        </div>
-
-        <div class="raw-files-row">
-          <span class="raw-files-label">Raw repo files:</span>
-          <a href="census.json">census.json</a>
-          <span aria-hidden="true">&middot;</span>
-          <a href="partner-words.csv">partner-words.csv</a>
-          <span aria-hidden="true">&middot;</span>
-          <a href="control-words.csv">control-words.csv</a>
-        </div>
-
-        <p class="segment-bow">
-          <span class="bow-phrase">No &lsquo;trust me, there was a census.&rsquo; Check it yourself.</span>
-        </p>
+        <ul class="files" role="list">
+          <li><strong>Every title</strong><span class="note">Title, year, stores and the date it was first counted</span><span class="get"><a href="census.csv" aria-label="Every title, CSV">CSV</a><a href="census.json" aria-label="Every title, JSON">JSON</a></span></li>
+          <li><strong>Partner words</strong><span class="note">Words paired with &ldquo;Protocol&rdquo;, before 2025 and since</span><span class="get"><a href="partner-words.csv" aria-label="Partner words, CSV">CSV</a></span></li>
+          <li><strong>Similar words</strong><span class="note">Steam counts for Protocol, Directive and Initiative</span><span class="get"><a href="control-words.csv" aria-label="Similar words, CSV">CSV</a></span></li>
+          <li><strong>AI audit and other figures</strong><span class="note">The numbers on this page that don&rsquo;t come from the title list</span><span class="get"><a href="stats.json" aria-label="AI audit and other figures, JSON">JSON</a></span></li>
+          <li><strong>Summary image</strong><span class="note">2048 &times; 1152, free to republish with credit</span><span class="get"><a href="infographic.jpg" aria-label="Summary image, JPG">JPG</a></span></li>
+          <li><strong>Source code and search history</strong><span class="note">Every six-hour search is a public commit</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker" aria-label="Source code and search history on GitHub">GitHub</a></span></li>
+        </ul>
       </div>
     </section>
-
-    <aside class="sweep-section" id="sweep" aria-label="Automated store sweep">
-      <div class="sweep-head">
-        <h2>Live store sweep: candidate sightings</h2>
-        <span class="pending-label">Pending census verification</span>
-      </div>
-      <p class="sweep-meta">
-        Last swept <strong id="swept">December 13, 2026</strong> <span id="ago"></span> &middot; Stores checked: <strong id="sweep-stores">Steam, itch.io, App Store</strong>
-      </p>
-      <ul class="sightings-list" id="cand" role="list">
-        <li>Loading sweep data&hellip;</li>
-      </ul>
-      <p class="sweep-note">
-        Sweeps run every six hours across Steam, itch.io, and the App Store. Candidates are pending census verification and join the count only after hand verification.
-      </p>
-    </aside>
   </main>
-
-  <footer class="site-footer">
-    <div class="footer-meta">
-      <p class="footer-source">
-        Source: Protocol Games Census (<span id="footer-date-range">November 15&ndash;December 15, 2026</span>) &middot; itch.io, Steam, Game Jolt, App Store, Google Play &middot; <a href="writeup.html">Write-up</a> &middot; <a href="methodology.html">Methodology</a> &middot; <a href="https://github.com/OmegaRamyun/protocol-tracker">GitHub</a>
-      </p>
-      <p class="footer-caveat">
-        This page was researched, written, and built with AI assistance, then checked line by line against the published dataset. The irony is noted. The numbers are checkable either way.
-      </p>
-    </div>
-    <span class="footer-tag">&gt;Protocol</span>
-  </footer>
 </div>
+
+<footer class="page">
+  <div class="site-footer">
+    <div>
+      <ul role="list">
+        <li><a href="writeup.html">Write-up</a></li>
+        <li><a href="methodology.html">Methodology</a></li>
+        <li><a href="./#data">Data</a></li>
+        <li><a href="https://github.com/OmegaRamyun/protocol-tracker">GitHub</a></li>
+      </ul>
+      <p>This page was researched, written, and built with AI assistance, then checked line by line against the published dataset. The irony is noted. The numbers are checkable either way.</p>
+    </div>
+    <span class="sign-off">&gt;Protocol</span>
+  </div>
+</footer>
 </body>
 </html>
