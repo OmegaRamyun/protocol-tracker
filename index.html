@@ -5,7 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Protocol Census: 1,076 Games Named "Protocol"</title>
 <meta name="description" content="Verified census of 1,076 video games named Protocol across five storefronts, with release timeline, AI disclosure rates, Steam control words, searchable title explorer, and open data.">
+<link rel="canonical" href="https://omegaramyun.github.io/protocol-tracker/">
+<meta name="theme-color" content="#1447e6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Protocol Census">
+<meta property="og:title" content="1,076 games named &ldquo;Protocol&rdquo;">
+<meta property="og:description" content="A verified, open-data census of 1,076 video games named Protocol across five storefronts, with AI disclosure rates and a live store sweep.">
+<meta property="og:url" content="https://omegaramyun.github.io/protocol-tracker/">
+<meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg">
+<meta property="og:image:width" content="2048">
+<meta property="og:image:height" content="1152">
+<meta property="og:image:alt" content="Infographic: games named Protocol by release year, surging in 2025 and 2026">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="1,076 games named &ldquo;Protocol&rdquo;">
+<meta name="twitter:description" content="A verified, open-data census of 1,076 video games named Protocol across five storefronts, with AI disclosure rates and a live store sweep.">
+<meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg">
 <link rel="stylesheet" href="styles.css">
+<link rel="preload" href="census.json" as="fetch" crossorigin>
 <script src="app.js" defer></script>
 </head>
 <body>
@@ -19,6 +36,7 @@
         <li><a href="#explorer">Explorer</a></li>
         <li><a href="#data">Data &amp; Press</a></li>
         <li><a href="methodology.html">Methodology</a></li>
+        <li><a class="nav-writeup" href="https://docs.google.com/document/d/1-pCFwvh0G_d-DeDt8cfiWnryCUuiveFBFTdkX5Bl7TQ/edit?usp=sharing">Write-up</a></li>
       </ul>
     </nav>
   </header>
@@ -28,7 +46,7 @@
     At runtime, app.js fetches census.json, stats.json, control-words.csv,
     partner-words.csv, and data.json and replaces every derived and curated value.
   -->
-  <main id="main" data-fallback-snapshot="2026-12-13">
+  <main id="main" data-fallback-snapshot="2026-12-15">
     <div id="data-notice" class="data-notice" role="status" aria-live="polite" hidden>
       <strong>Snapshot fallback</strong>
       <span id="data-notice-text">Live data files could not be loaded. Showing the built-in snapshot.</span>
@@ -36,15 +54,20 @@
 
     <section class="lead-band" aria-labelledby="main-heading">
       <div class="lead-copy">
-        <p class="lead-date" id="census-eyebrow-date">Verified census &middot; December 13, 2026</p>
+        <p class="lead-date" id="census-eyebrow-date">Verified census &middot; December 15, 2026</p>
         <h1 id="main-heading" tabindex="-1"><span id="hero-h1-count">1,076</span> games named &ldquo;Protocol&rdquo;</h1>
         <p class="thesis" id="lead-thesis">
           In 2025&ndash;2026, releases titled &ldquo;Protocol&rdquo; surged to 561 dated games (81% of all dated titles), and 54.7% of 2026 Steam entries disclose AI use. On November 11, 2026, Google launched Henry Cavill&rsquo;s <cite>Mustache Protocol</cite> straight into the middle of that flood.
         </p>
 
+        <p class="lead-cta">
+          <a class="cta-link" href="https://docs.google.com/document/d/1-pCFwvh0G_d-DeDt8cfiWnryCUuiveFBFTdkX5Bl7TQ/edit?usp=sharing">Read the full write-up<span aria-hidden="true"> &rarr;</span></a>
+          <span class="cta-note">The story behind the census, with sources (Google Docs)</span>
+        </p>
+
         <div class="accounting-bar">
           <p class="accounting-line">
-            <span id="deck-accounting">695 dated, 332 undated, and 49 upcoming titles across five storefronts (+85 in 28 days from the 990 November 15 baseline).</span>
+            <span id="deck-accounting">695 dated, 332 undated, and 49 upcoming titles across five storefronts (+86 in 30 days from the 990 November 15 baseline).</span>
             <span class="bow-inline">A floor, not a total.</span>
           </p>
           <p class="platforms-inline" id="platforms-inline">
@@ -110,7 +133,7 @@
               <text x="586" y="207">29</text>
               <text x="711" y="200">44</text>
               <text x="836" y="162" fill="#1447e6" font-size="14" font-weight="700">129</text>
-              <text x="961" y="25" fill="#1447e6" font-size="15.5" font-weight="800">431</text>
+              <text x="961" y="25" fill="#1447e6" font-size="15.5" font-weight="800">432</text>
             </g>
 
             <g>
@@ -174,7 +197,7 @@
             <g fill="#374151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
               <text x="247" y="164">44</text>
               <text x="286" y="133" fill="#1447e6">129</text>
-              <text x="325" y="23" fill="#1447e6" font-size="12.5">431</text>
+              <text x="325" y="23" fill="#1447e6" font-size="12.5">432</text>
             </g>
 
             <text x="295" y="64" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" text-anchor="end">Mustache Protocol</text>
@@ -212,13 +235,13 @@
               <tr><th scope="row">2023</th><td>29</td></tr>
               <tr><th scope="row">2024</th><td>44</td></tr>
               <tr><th scope="row">2025</th><td>129</td></tr>
-              <tr><th scope="row">2026</th><td>431</td></tr>
+              <tr><th scope="row">2026</th><td>432</td></tr>
             </tbody>
           </table>
         </figure>
 
         <p class="segment-bow" id="timeline-bow">
-          <span id="timeline-delta-note">Up +85 in 28 days from the 990 baseline on November 15, 2026.</span>
+          <span id="timeline-delta-note">Up +86 in 30 days from the 990 baseline on November 15, 2026.</span>
           <span class="bow-phrase" id="timeline-bow-phrase">Roughly three a day, and counting.</span>
         </p>
       </div>
@@ -237,18 +260,14 @@
             </div>
           </div>
           <p class="star-facts" id="star-facts">
-            Henry Cavill built it with Gemini in Antigravity on a Googlebook for Movember. Live November 11, 2026, with $11 per play going to Movember from November 11&ndash;30, up to $500,000.
+            Henry Cavill built it with Google, using Antigravity and other AI tools on a Googlebook, for Movember. Live November 11, 2026, with $11 per play going to Movember from November 11&ndash;30, up to $500,000.
           </p>
         </div>
 
-        <figure class="star-quote-figure">
-          <blockquote class="star-quote">
-            <p id="star-quote-text">&ldquo;You&rsquo;re the star of a phenomenon nobody saw coming.&rdquo;</p>
-          </blockquote>
-          <figcaption class="star-quote-attr" id="star-quote-attr">
-            Mustache Protocol: the star of a trend nobody saw coming.
-          </figcaption>
-        </figure>
+        <div class="star-quote-figure">
+          <p class="star-quote" id="star-quote-text">The star of a phenomenon nobody saw coming.</p>
+          <p class="star-quote-attr" id="star-quote-attr">The Protocol Census</p>
+        </div>
       </div>
       <p class="segment-bow">
         <span class="bow-phrase">Who named Mustache Protocol &mdash; the man, the team, or the model?</span>
@@ -288,7 +307,7 @@
 
               <!-- 1.36x to 1.77x gap callout -->
               <path d="M369 52 L432 52" fill="none" stroke="#1447e6" stroke-width="1.4"/>
-              <text x="401" y="46" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">1.35&times;&ndash;1.76&times;</text>
+              <text x="401" y="46" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">1.36&times;&ndash;1.77&times;</text>
 
               <!-- Row 1: 2026 Steam (54.7% -> 244.35px -> x=432.4) -->
               <text x="178" y="70" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="end">2026 Steam Protocol</text>
@@ -341,7 +360,7 @@
               <text x="12" y="56" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12.5" font-weight="700">2026 Steam Protocol (64 of 117)</text>
               <rect x="6" y="64" width="230.8" height="16" fill="#1447e6"/>
               <text x="244" y="77" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="13.5" font-weight="800">54.7%</text>
-              <text x="236" y="96" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11" font-weight="700" text-anchor="end">1.35&times;&ndash;1.76&times; above band</text>
+              <text x="236" y="96" fill="#1447e6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="11" font-weight="700" text-anchor="end">1.36&times;&ndash;1.77&times; above band</text>
 
               <text x="12" y="124" fill="#0e1116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif" font-size="12" font-weight="600">All Steam Protocol (160 of 408)</text>
               <rect x="6" y="132" width="166.2" height="15" fill="#1f2937"/>
@@ -364,7 +383,7 @@
 
         <div class="ai-copy-col">
           <p class="evidence-lead" id="ai-benchmark-note">
-            2026 Steam Protocol titles disclose AI use at <strong>1.35&times; to 1.76&times;</strong> wider 2026 Steam benchmarks, plotted as the shaded band on the axis.
+            2026 Steam Protocol titles disclose AI use at <strong>1.36&times; to 1.77&times;</strong> wider 2026 Steam benchmarks, plotted as the shaded band on the axis.
           </p>
           <p class="body-note">
             Every Steam and itch.io page in the census was audited for its platform AI-disclosure field. Steam&rsquo;s 2026 form covers player-facing content and exempts behind-the-scenes coding assistants. See <a href="methodology.html#ai-disclosure">methodology</a> for disclosure scope and platform limits.
@@ -596,6 +615,10 @@
           <div class="primary-files">
             <ul class="primary-file-list" role="list">
               <li>
+                <a class="file-href" href="https://docs.google.com/document/d/1-pCFwvh0G_d-DeDt8cfiWnryCUuiveFBFTdkX5Bl7TQ/edit?usp=sharing">Full write-up</a>
+                <span class="file-desc"><cite>Mustache Protocol</cite> and the games named &ldquo;Protocol&rdquo;: the long-form story, with sources (Google Docs)</span>
+              </li>
+              <li>
                 <a class="file-href" href="infographic.jpg">infographic.jpg</a>
                 <span class="file-desc">One-page census summary graphic, 2048 &times; 1152 JPEG, free to republish with credit</span>
               </li>
@@ -654,7 +677,7 @@
   <footer class="site-footer">
     <div class="footer-meta">
       <p class="footer-source">
-        Source: Protocol Games Census (<span id="footer-date-range">November 15&ndash;December 13, 2026</span>) &middot; itch.io, Steam, Game Jolt, App Store, Google Play &middot; <a href="methodology.html">Methodology</a> &middot; <a href="https://github.com/OmegaRamyun/protocol-tracker">GitHub</a>
+        Source: Protocol Games Census (<span id="footer-date-range">November 15&ndash;December 15, 2026</span>) &middot; itch.io, Steam, Game Jolt, App Store, Google Play &middot; <a href="https://docs.google.com/document/d/1-pCFwvh0G_d-DeDt8cfiWnryCUuiveFBFTdkX5Bl7TQ/edit?usp=sharing">Write-up</a> &middot; <a href="methodology.html">Methodology</a> &middot; <a href="https://github.com/OmegaRamyun/protocol-tracker">GitHub</a>
       </p>
       <p class="footer-caveat">
         This page was researched, written, and built with AI assistance, then checked line by line against the published dataset. The irony is noted. The numbers are checkable either way.

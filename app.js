@@ -1706,8 +1706,8 @@
           `from ${campaignRange}, up to ${usdFmt.format(mp.donation_cap_usd)}.`,
       );
 
-      setText('star-quote-text', `\u201c${mp.hook_line}\u201d`);
-      setText('star-quote-attr', 'Mustache Protocol: the star of a trend nobody saw coming.');
+      setText('star-quote-text', mp.hook_line);
+      setText('star-quote-attr', 'The Protocol Census');
     }
 
     if (censusMetrics) {

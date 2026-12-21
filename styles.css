@@ -455,6 +455,47 @@
     }
   }
 
+  /* Write-up call to action in the lead band */
+  .lead-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 0.9rem;
+    margin-block-start: 1rem;
+  }
+
+  .cta-link {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    padding: 0.55rem 1.05rem;
+    background: var(--accent);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border-radius: 0.4rem;
+  }
+
+  .cta-link:hover {
+    background: var(--accent-hover);
+    color: #ffffff;
+  }
+
+  .cta-link:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 2px;
+  }
+
+  .cta-note {
+    font-size: 0.86rem;
+    color: var(--ink-muted);
+  }
+
+  .primary-nav .nav-writeup {
+    color: var(--accent);
+  }
+
   /* Mustache Protocol cultural anchor band */
   .star-band {
     background: var(--surface-subtle);
@@ -1115,6 +1156,10 @@
   }
 
   @media (forced-colors: active) {
+    .cta-link {
+      border: 2px solid ButtonText;
+    }
+
     .star-band,
     .press-kit,
     .explorer-controls,

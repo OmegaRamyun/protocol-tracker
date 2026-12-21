@@ -58,13 +58,13 @@
   "mustache_protocol": {
     "title": "Mustache Protocol",
     "star": "Henry Cavill",
-    "built_with": "Gemini in Antigravity on a Googlebook",
+    "built_with": "Google, using Antigravity and other AI tools on a Googlebook",
     "cause": "Movember",
     "live_date": "2026-11-11",
     "donation_per_play_usd": 11,
     "campaign_start": "2026-11-11",
     "campaign_end": "2026-11-30",
     "donation_cap_usd": 500000,
-    "hook_line": "You're the star of a phenomenon nobody saw coming."
+    "hook_line": "The star of a phenomenon nobody saw coming."
   }
 }
