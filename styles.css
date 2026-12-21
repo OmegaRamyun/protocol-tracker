@@ -467,6 +467,7 @@
   .cta-link {
     display: inline-flex;
     align-items: center;
+    gap: 0.4rem;
     min-block-size: 2.75rem;
     padding: 0.55rem 1.05rem;
     background: var(--accent);
