@@ -3,14 +3,13 @@
  "candidate_sightings": 0,
  "census_baseline": 1076,
  "census_date": "2026-12-15",
- "last_swept": "2026-12-20T20:12:12.470939+00:00",
+ "last_swept": "2026-12-21T02:12:14.049898+00:00",
  "new_this_sweep": [],
  "sightings": [],
- "errors": {
-  "itch.io": "HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "stores_checked": [
   "Steam",
+  "itch.io",
   "App Store"
  ]
 }
