@@ -34,6 +34,8 @@ A static site served by GitHub Pages from `main`. `index.html` holds a no-JavaSc
 
 The charts are plain HTML, drawn by `styles.css`. One oval is always one game: filled if its release year is known, empty if it isn't out yet or no year was found. Fonts are self-hosted in `fonts/` (Archivo and Source Serif 4, both under the SIL Open Font License).
 
+When `infographic.jpg` changes, also change the `?v=` date on the `og:image` and `twitter:image` tags in `index.html` and `methodology.html`. Apps save link previews by image address, so an unchanged address keeps showing the old picture.
+
 Searches can be linked: `?q=neon&store=Steam&year=2026#explorer`.
 
 ## Citing
