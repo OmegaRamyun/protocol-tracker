@@ -23,7 +23,7 @@ As of 13 December 2026, a deduplicated census across major storefronts finds 1,0
 ## 2\. The Census: 1,075 Games and Counting
 This started as a joke I couldn't leave alone. Four days after *Mustache Protocol* launched, I saw another game named Protocol, then another, then a dozen more.
 
-I researched it. On 15 November 2026, I sat down to count how many games were actually named "Protocol," expecting a few dozen. The first sweep across Steam, itch.io, Game Jolt, the App Store, and Google Play came back with 990 distinct titles, and the joke stopped being a joke. Four weeks later, I counted again. Full disclosure: I have released a Protocol game myself, *Cigarette Protocol 2 Turbo* on itch.io, a joke game made during the research, and it is in the count like everyone else's.
+I researched it. On 15 November 2026, I sat down to count how many games were actually named "Protocol," expecting a few dozen. The first sweep across Steam, itch.io, Game Jolt, the App Store, and Google Play came back with 990 distinct titles, and the joke stopped being a joke. Four weeks later, I counted again. Full disclosure: I have released a Protocol game myself, *Cigarette Protocol 2 Turbo* on itch.io, a joke game made during the research, and it is in the count like everyone else's. I also made three more, *Signal*, *Shadow* and *Cigarette*, to blow off steam during the research. Their titles leave the word out, so they aren't in the count.
 
 The census counts base games with "Protocol" in the title, deduplicated across storefronts; identical titles from different authors count separately, and DLC, demos, and non-game apps are excluded. The full dataset and method are published with the live tracker (Census, 2026; Census refresh, 2026).
 
