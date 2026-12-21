@@ -3,7 +3,7 @@
 **1,076 distinct video games with "Protocol" in the title** as of December 15, 2026, up 86 since November 15. 695 have a verified release year, and 81% of those came out in 2025–2026.
 
 - **Live page:** https://omegaramyun.github.io/protocol-tracker/
-- **Full write-up:** [*Mustache Protocol* and the Games Named "Protocol"](https://docs.google.com/document/d/1-pCFwvh0G_d-DeDt8cfiWnryCUuiveFBFTdkX5Bl7TQ/edit?usp=sharing) (Google Docs)
+- **Full write-up:** [*Mustache Protocol* and the Games Named "Protocol"](https://omegaramyun.github.io/protocol-tracker/writeup.html) (also as [`writeup.md`](writeup.md))
 - **Methodology:** https://omegaramyun.github.io/protocol-tracker/methodology.html
 
 Google's *Mustache Protocol*, made with Henry Cavill for Movember, is the most visible Protocol game of 2026. The census asks how crowded that shelf already was.

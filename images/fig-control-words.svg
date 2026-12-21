@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, &#x27;Helvetica Neue&#x27;, &#x27;Noto Sans&#x27;, Arial, sans-serif">
+<title id="t">Steam titles matching Protocol, Directive and Initiative</title>
+<desc id="d">Horizontal bars: Protocol 402 Steam titles, Directive 28, Initiative 25.</desc>
+<rect width="960" height="250" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="18" fill="#0e1116" text-anchor="start" font-weight="800">Steam titles containing each word, same title-matching method</text>
+<text x="24.0" y="50.0" font-size="13" fill="#525c6a" text-anchor="start" font-weight="400">Checked 13 December 2026. &quot;Protocol&quot; is not riding a wave of official-sounding nouns.</text>
+<text x="108.0" y="101.0" font-size="15" fill="#0e1116" text-anchor="end" font-weight="700">Protocol</text>
+<rect x="120" y="80" width="717.9" height="30" fill="#1447e6"/><text x="845.9" y="101.0" font-size="16" fill="#1447e6" text-anchor="start" font-weight="800">402</text>
+<text x="108.0" y="149.0" font-size="15" fill="#0e1116" text-anchor="end" font-weight="700">Directive</text>
+<rect x="120" y="128" width="50.0" height="30" fill="#334155"/><text x="178.0" y="149.0" font-size="16" fill="#334155" text-anchor="start" font-weight="800">28</text>
+<text x="108.0" y="197.0" font-size="15" fill="#0e1116" text-anchor="end" font-weight="700">Initiative</text>
+<rect x="120" y="176" width="44.6" height="30" fill="#334155"/><text x="172.6" y="197.0" font-size="16" fill="#334155" text-anchor="start" font-weight="800">25</text>
+<text x="936.0" y="236.0" font-size="11.5" fill="#525c6a" text-anchor="end" font-weight="400">Source: control-words.csv (The Protocol Census).</text>
+</svg>
