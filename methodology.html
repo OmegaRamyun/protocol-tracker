@@ -13,14 +13,14 @@
 <meta property="og:title" content="Methodology: The Protocol Census">
 <meta property="og:description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
 <meta property="og:url" content="https://omegaramyun.github.io/protocol-tracker/methodology.html">
-<meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21">
+<meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21-2">
 <meta property="og:image:width" content="2048">
 <meta property="og:image:height" content="1152">
-<meta property="og:image:alt" content="1,076 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 129 in 2025 and 436 in 2026.">
+<meta property="og:image:alt" content="1,076 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 155 in 2025 and 520 in 2026.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Methodology: The Protocol Census">
 <meta name="twitter:description" content="How the 1,076-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
-<meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21">
+<meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21-2">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -73,6 +73,20 @@
         </div>
       </div>
     </section>
+    <section class="method" id="years" aria-labelledby="years-h">
+      <div class="split">
+        <h2 id="years-h">How the missing years were found</h2>
+        <div class="answer">
+          <p>On December 21, 2026, 332 titles had no release year. 284 of them have since been settled.</p>
+          <ul>
+            <li>Steam: every page was read again. Most of these games turned out to be listed as &ldquo;Coming soon&rdquo; or &ldquo;To be announced,&rdquo; so they are counted as not out yet.</li>
+            <li>Google Play: 18 years come from the release date on the app&rsquo;s own page. The year for <cite>Core Protocol:Tetri-Defense</cite> comes from IndieTower, an app tracker. <cite>Conflict Protocol TCG</cite> is still in open testing, so it is counted as not out yet.</li>
+            <li>itch.io: 109 years were worked out from the site&rsquo;s own list of pages, which runs in the order the pages were made. Christmas games pile up in it once a year, which shows where each New Year falls. On games whose year was already known, this gave 168 answers and 166 were right. Both misses were pages made in late 2025 for games released in 2026. These years are marked in the <a href="census.csv">census file</a>.</li>
+          </ul>
+          <p>The 48 still without a year are mostly itch.io games whose title matches several pages, or none, or whose page was made too close to New Year to call.</p>
+        </div>
+      </div>
+    </section>
     <section class="method" id="limits" aria-labelledby="limits-h">
       <div class="split">
         <h2 id="limits-h">Known limits</h2>
@@ -80,7 +94,7 @@
           <p>1,076 is a floor, not a total.</p>
           <ul>
             <li>itch.io search returns at most 54 results with no further pages. The scan of its newest games covers about 2,160.</li>
-            <li>177 titles have no release year that could be found. Another 200 are not out yet: 52 have an announced year and 148 don&rsquo;t.</li>
+            <li>48 titles have no release year that could be found. Another 201 are not out yet: 52 have an announced year and 149 don&rsquo;t.</li>
             <li>Steam release years were checked again on December 21, 2026. A game that has slipped moves to its new year, unless it already came out in another store.</li>
             <li>A dozen possible duplicate pairs remain from the first count.</li>
             <li>One free Steam prologue, <cite>Mycelium Protocol: Prologue</cite>, is listed by its store as a full game and counted as one.</li>
