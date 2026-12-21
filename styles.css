@@ -800,6 +800,10 @@
     font-weight: 600;
   }
 
+  .table thead .num {
+    white-space: normal;
+  }
+
   .table .num {
     font-variant-numeric: tabular-nums;
     text-align: end;
@@ -911,6 +915,56 @@
     gap: 1rem;
     margin-block-end: 0.5rem;
     font-variant-numeric: tabular-nums;
+  }
+
+  /* The race: two lanes a year, Protocol above fifteen similar words */
+  .race {
+    margin-block-start: 0.75rem;
+  }
+
+  .race .ovals {
+    --px: 9px;
+    --py: 8px;
+  }
+
+  .race .ovals + .ovals {
+    margin-block-start: 3px;
+  }
+
+  .race tbody td:not(.num) {
+    inline-size: 100%;
+  }
+
+  .race tbody td:nth-of-type(2),
+  .fads .is-lead > * {
+    color: var(--pen);
+    font-weight: 700;
+  }
+
+  @media (max-width: 560px) {
+    .race .ovals {
+      --px: 7px;
+      --py: 7px;
+    }
+
+    .race th,
+    .race td {
+      padding-inline-end: 0.75rem;
+    }
+
+    .fads th,
+    .fads td {
+      padding-inline-end: 0.4rem;
+      font-size: 0.9375rem;
+    }
+  }
+
+  @media (max-width: 359.98px) {
+    .fads th,
+    .fads td {
+      padding-inline-end: 0.3rem;
+      font-size: 0.8125rem;
+    }
   }
 
   /* Partner words */

@@ -8,9 +8,9 @@
 | :--- | :--- | :--- |
 | `census.json` | Census refresh script | Total, verified census date (`generated`), the stacks of ovals by release year (`year <= censusYear`, then later years, then `null`), counts from `surge_start_year` on, store counts (split on `;`), games counted since the baseline (`first_counted`), games titled exactly *Shadow Protocol*, other repeated titles, and the searchable title list. |
 | `partner-words.csv` | Census refresh script | Top 10 partner words by `in_2025_2026` descending, as ovals before 2025 and since, and the list of words with `before_2025 === 0`. |
-| `control-words.csv` | Control-word audit script | Counts for Protocol, Directive and Initiative (`word`, `steam_titles_containing_word`, `checked`), one oval per title. |
+| `similar-words.csv` | One-time count, December 21, 2026 | Steam games by release year for each `word`, with its `group` (`protocol`, `official`, `thriller`, `genre`). The race chart compares `protocol` with `any official`, where a title with two official words counts once. The fads table lists `genre` words beside `protocol`. |
 | `data.json` | 6-hour sweep cron | `last_swept`, `stores_checked`, and `sightings` (`title`, `platform`, `first_seen`, optional `url`). |
-| `stats.json` | Census refresh / editorial cron | Curated figures that can't be derived: baseline, surge start year, AI-disclosure audit and its Steam-wide benchmarks, template-word counts, store coverage note, and *Mustache Protocol* facts. |
+| `stats.json` | Census refresh / editorial cron | Curated figures that can't be derived: baseline, surge start year, AI-disclosure audit and its Steam-wide benchmarks, template-word counts (write-up only), store coverage note, and *Mustache Protocol* facts. |
 
 ## `stats.json` Schema (v1)
 
@@ -127,7 +127,7 @@ All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` reads and p
   - `benchmark_multiplier_min` / `benchmark_multiplier_max` (`number`): `percent` divided by the highest and lowest year-to-date benchmark. Only shown if `benchmarks` is missing. Recompute both whenever `percent` changes.
 - `ai_disclosure.benchmarks` (`array`, optional): Disclosure rates for all of Steam, listed in the chart in this order. Each has `kind`, `period`, `percent`, `source` and `url`. The text compares Protocol games with the `year_to_date` and `latest_month` entries, and says so when the gap to the latest month is within chance (one-sample z test, 95%).
 - `ai_disclosure.steam_all` / `ai_disclosure.itch_all` (`object`, required): Same `{ disclosed, total, percent? }` shape.
-- `template_words` (`object`, optional): Counts for other title words that surged on Steam, shown as a table under the similar-words section:
+- `template_words` (`object`, optional): Published counts for other title words that surged on Steam. Used for a figure in the write-up; the page itself reads `similar-words.csv`:
   - `source` (`string`): Attribution string (e.g. `GIES, September 29, 2026`).
   - `scope` (`string`): Series scope (e.g. `Steam titles by year`).
   - `start_year` / `end_year` (`integer`): Comparison years for the table columns.
@@ -137,7 +137,7 @@ All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` reads and p
 
 ## Fallback Behaviour
 
-`index.html` ships a complete static fallback snapshot in its markup so the page remains readable without JavaScript or if a fetch fails. Each source (`census.json`, `partner-words.csv`, `control-words.csv`, `stats.json`, `data.json`) is fetched independently with a 10-second timeout. If any file fails to load or fails basic shape validation:
+`index.html` ships a complete static fallback snapshot in its markup so the page remains readable without JavaScript or if a fetch fails. Each source (`census.json`, `partner-words.csv`, `similar-words.csv`, `stats.json`, `data.json`) is fetched independently with a 10-second timeout. If any file fails to load or fails basic shape validation:
 
 1. The fallback markup for that file's sections stays intact (no blank sections, no `NaN`).
 2. A visible notice at the top of `<main>` names the file(s) that could not be loaded.

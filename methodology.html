@@ -123,8 +123,25 @@
       <div class="split">
         <h2 id="control-words-h">How similar words were counted</h2>
         <div class="answer">
-          <p>On December 13, 2026, the same title-matching method on Steam found 402 titles with &ldquo;Protocol,&rdquo; 28 with &ldquo;Directive&rdquo; and 25 with &ldquo;Initiative.&rdquo; This is a single day&rsquo;s count, so it can&rsquo;t show whether the other words have grown.</p>
-          <p>Live search shows six fewer Protocol titles than the census&rsquo;s 408, which includes delisted and region-locked pages.</p>
+          <p>On December 13, 2026, the same title-matching method on Steam found 402 titles with &ldquo;Protocol,&rdquo; 28 with &ldquo;Directive&rdquo; and 25 with &ldquo;Initiative.&rdquo; That was a <a href="control-words.csv">single day&rsquo;s count</a>, so it couldn&rsquo;t show whether the other words had grown.</p>
+          <p>On December 21, 2026, Steam search was read again for 34 words, this time with each game&rsquo;s release date. Twenty-nine were chosen before any yearly count was seen:</p>
+          <ul>
+            <li>Fifteen official words: contract, directive, covenant, initiative, mandate, doctrine, accord, decree, procedure, charter, clause, treaty, agreement, policy and regulation.</li>
+            <li>Fourteen thriller words: project, operation, signal, system, experiment, syndrome, program, conspiracy, sequence, override, algorithm, paradigm, contingency and hypothesis.</li>
+          </ul>
+          <p>The four fad words, idle, survivors, cozy and backrooms, come from a list published by <a href="https://giesweekly.substack.com/p/monthly-takeaway-the-name-of-the">GIES</a>. For 2021 this count matches that one exactly.</p>
+          <p>A game counts if its title has the word on its own or as a plural, and it was released by that day. A title with two official words counts once in the combined figure. Steam ranks title matches first, so each search stopped after 400 results in a row without one.</p>
+          <table class="table">
+            <thead><tr><th scope="col">Released on Steam</th><th scope="col" class="num">Before 2025</th><th scope="col" class="num">Since 2025</th><th scope="col" class="num">Share since</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Protocol</th><td class="num">36</td><td class="num">150</td><td class="num">81%</td></tr>
+              <tr><th scope="row">Fifteen official words</th><td class="num">50</td><td class="num">75</td><td class="num">60%</td></tr>
+              <tr><th scope="row">Directive alone</th><td class="num">4</td><td class="num">16</td><td class="num">80%</td></tr>
+              <tr><th scope="row">Fourteen thriller words</th><td class="num">670</td><td class="num">381</td><td class="num">36%</td></tr>
+            </tbody>
+          </table>
+          <p>The share since 2025 is higher for Protocol than for either group, by more than chance would explain (Fisher&rsquo;s exact test, p &lt; 0.001 for both). It is no higher than for &ldquo;Directive&rdquo; alone, which has far fewer games. The <a href="similar-words.csv">full table</a> has every word by year.</p>
+          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly: it shows 108 Protocol games for 2026, against the census&rsquo;s 118.</p>
         </div>
       </div>
     </section>

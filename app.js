@@ -11,6 +11,7 @@
   const FETCH_TIMEOUT_MS = 10_000;
   const PARTNER_ROWS = 10;
   const PAGE_SIZE = 20;
+  const SURGE_START = 2025; // the similar-words count compares games from this year on
   const STACK_WIDTH = 6; // ovals per row in the desktop chart; matches styles.css
   const PINNED_TITLE = 'mustache protocol';
   const NAMESAKE_TITLE = 'shadow protocol';
@@ -487,53 +488,68 @@
   // Words
 
   function renderSimilarWords(csv) {
-    const words = parseCsv(csv)
-      .map((r) => ({ word: wordLabel(r.word), count: Number.parseInt(r.steam_titles_containing_word, 10), checked: r.checked }))
-      .filter((r) => r.word && Number.isFinite(r.count))
-      .sort((a, b) => b.count - a.count);
-    if (words.length < 2) throw new Error('control-words.csv has too few rows');
+    const rows = parseCsv(csv);
+    const find = (word) => {
+      const row = rows.find((r) => r.word === word);
+      if (!row) throw new Error(`similar-words.csv has no row for ${word}`);
+      return row;
+    };
+    const count = (row, year) => Number.parseInt(row[year], 10) || 0;
+    const sum = (row, list) => list.reduce((n, year) => n + count(row, year), 0);
 
-    const [lead, ...others] = words;
-    setText('control-heading', `\u201c${lead.word}\u201d is far more common than words like it`);
+    const lead = find('protocol');
+    const official = find('any official');
+    const directive = find('directive');
+    const years = Object.keys(lead).filter((key) => /^\d{4}$/.test(key)).sort();
+    const before = years.filter((y) => Number(y) < SURGE_START);
+    const since = years.filter((y) => Number(y) >= SURGE_START);
+    if (before.length === 0 || since.length === 0) throw new Error('similar-words.csv has no yearly counts');
+
     setText(
       'control-text',
-      `If developers just liked official-sounding words, its neighbours should turn up often too. ` +
-        `Steam has ${fmtInt(lead.count)} games with \u201c${lead.word}\u201d in the title, ` +
-        `${listWords(others.map((o) => `${fmtInt(o.count)} with \u201c${o.word}\u201d`))}.`,
+      `From ${before[0]} to ${before.at(-1)}, Steam released ${fmtInt(sum(lead, before))} \u201cProtocol\u201d games and ` +
+        `${fmtInt(sum(official, before))} with any of fifteen other official words, such as \u201cDirective\u201d, ` +
+        `\u201cMandate\u201d and \u201cContract\u201d. ` +
+        `Since ${since[0]} the score is ${fmtInt(sum(lead, since))} to ${fmtInt(sum(official, since))}.`,
     );
-    if (parseDate(lead.checked)) {
-      setText(
-        'control-note',
-        `Counted once, on ${fmtDate(lead.checked)}, so it shows how rare the others are, not whether they have grown.`,
-      );
-    }
-    setContent('control-rows', ...words.map((w, i) => el(
-      'div',
-      { class: 'word-row' },
-      el('h3', {}, el('span', {}, w.word), el('span', {}, fmtInt(w.count))),
-      ovals([[w.count, i === 0 ? undefined : 'is-before']]),
-    )));
-  }
-
-  function renderTemplateWords(stats) {
-    const data = stats?.template_words;
-    const words = (data?.words ?? []).filter((w) => w?.word && Number.isFinite(w.start) && Number.isFinite(w.end));
-    if (words.length === 0) return;
-    setText('template-start', data.start_year);
-    setText('template-end', data.end_year);
-    setText(
-      'template-text',
-      `${listWords(words.map((w) => w.word))} all climbed on Steam between ${data.start_year} and ${data.end_year}. ` +
-        'Those words tell a shopper the genre, setting or format. \u201cProtocol\u201d doesn\u2019t, but it could still be riding a similar wave.',
-    );
-    setContent('template-body', ...words.map((w) => el(
+    setContent('race-body', ...years.map((year) => el(
       'tr',
       {},
-      el('th', { scope: 'row' }, w.word),
-      el('td', { class: 'num' }, fmtInt(w.start)),
-      el('td', { class: 'num' }, fmtInt(w.end)),
+      el('th', { scope: 'row' }, year),
+      el('td', {}, ovals([[count(lead, year)]]), ovals([[count(official, year), 'is-before']])),
+      el('td', { class: 'num' }, fmtInt(count(lead, year))),
+      el('td', { class: 'num' }, fmtInt(count(official, year))),
     )));
-    if (data.source) setText('template-source', `New Steam titles containing each word, by year. Source: ${data.source}.`);
+
+    const note = byId('control-note');
+    const link = note?.querySelector('a');
+    if (link && parseDate(lead.counted)) {
+      note.replaceChildren(
+        `\u201cDirective\u201d shows the same surge in miniature, from ` +
+          `${fmtInt(count(directive, 'before_2019') + sum(directive, before))} games before ${since[0]} to ${fmtInt(sum(directive, since))} since. ` +
+          `Counted on ${fmtDate(lead.counted)}. Steam search hides delisted games, so these run a little below the census. `,
+        link,
+      );
+    }
+
+    // The fads: words that also surged, but that tell a shopper what the game is
+    const shown = years.slice(-6);
+    const last = years.at(-1);
+    const fads = rows
+      .filter((r) => r.group === 'genre' || r === lead)
+      .sort((a, b) => count(b, last) - count(a, last));
+    setContent('fad-head', el(
+      'tr',
+      {},
+      el('th', { scope: 'col' }, 'Word'),
+      ...shown.map((year) => el('th', { scope: 'col', class: 'num' }, year)),
+    ));
+    setContent('fad-body', ...fads.map((r) => el(
+      'tr',
+      { class: r === lead ? 'is-lead' : undefined },
+      el('th', { scope: 'row' }, wordLabel(r.word)),
+      ...shown.map((year) => el('td', { class: 'num' }, fmtInt(count(r, year)))),
+    )));
   }
 
   function renderPartners(csv, census) {
@@ -793,13 +809,13 @@
     const sources = [
       ['census.json', 'json'],
       ['stats.json', 'json'],
-      ['control-words.csv', 'text'],
+      ['similar-words.csv', 'text'],
       ['partner-words.csv', 'text'],
       ['data.json', 'json'],
     ];
     const results = await Promise.allSettled(sources.map(([url, type]) => load(url, type)));
     const failed = new Set(sources.filter((_, i) => results[i].status === 'rejected').map(([url]) => url));
-    const [censusRaw, stats, controlCsv, partnerCsv, sweep] = results.map((r) => (r.status === 'fulfilled' ? r.value : null));
+    const [censusRaw, stats, similarCsv, partnerCsv, sweep] = results.map((r) => (r.status === 'fulfilled' ? r.value : null));
 
     const attempt = (file, value, render) => {
       if (value === null) return null;
@@ -825,10 +841,9 @@
     attempt('stats.json', stats, (s) => {
       renderMustache(s);
       renderAi(s);
-      renderTemplateWords(s);
       if (s.platforms_note) setText('stores-note', s.platforms_note);
     });
-    attempt('control-words.csv', controlCsv, renderSimilarWords);
+    attempt('similar-words.csv', similarCsv, renderSimilarWords);
     attempt('partner-words.csv', partnerCsv, (csv) => renderPartners(csv, census));
     attempt('data.json', sweep, (d) => renderSweep(d, census));
     showNotice([...failed]);

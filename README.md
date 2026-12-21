@@ -20,7 +20,8 @@ Google's *Mustache Protocol*, made with Henry Cavill for Movember, is the most v
 | :--- | :--- |
 | `census.csv` / `census.json` | The full verified census: every title with year, platforms, and date first counted |
 | `partner-words.csv` | Words paired with "Protocol" in census titles, before 2025 vs 2025–2026 (re-derivable from `census.csv`) |
-| `control-words.csv` | Steam title-match counts for Protocol, Directive, and Initiative |
+| `similar-words.csv` | Steam games by release year for Protocol and 33 other title words, counted December 21, 2026 |
+| `control-words.csv` | The earlier one-day count for Protocol, Directive, and Initiative (December 13), used in the write-up |
 | `stats.json` | Curated figures that can't be derived from the census (AI-disclosure audit, baseline, *Mustache Protocol* facts); schema in `stats.schema.md` |
 | `data.json` | Latest sweep output (last swept, candidate sightings) |
 | `infographic.jpg` | One-page summary graphic (December 15 snapshot), free to republish with credit. The write-up uses the December 13 version in `images/` |
