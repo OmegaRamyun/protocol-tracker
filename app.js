@@ -12,9 +12,11 @@
   const PARTNER_ROWS = 10;
   const PAGE_SIZE = 20;
   const SURGE_START = 2025; // the similar-words count compares games from this year on
-  const STACK_WIDTH = 6; // ovals per row in the desktop chart; matches styles.css
+  const STACK_WIDTH = 9; // ovals per row in the desktop chart; matches styles.css
   const PINNED_TITLE = 'mustache protocol';
-  const NAMESAKE_TITLE = 'shadow protocol';
+  const NAMESAKES_SHOWN = 12;
+  const NAMESAKES_MIN = 8; // other repeated titles are named from this many games up
+  const FRESH_MIN = 10; // partner words new since the surge are named from this many titles up
 
   const STORES = [
     { key: 'itch.io', label: 'itch.io' },
@@ -347,7 +349,7 @@
     setText('hero-count', total);
     setText(
       'lede',
-      `A verified count, as of ${fmtDate(census.date)}, of video games with \u201cProtocol\u201d in the title. ` +
+      `A count, as of ${fmtDate(census.date)}, of video games with \u201cProtocol\u201d in the title. ` +
         `Of the ${fmtInt(census.dated.length)} with a known release year, ${fmtInt(census.surge.length)} are from ${census.surgeWords}.`,
     );
     setText('search-link', `Search all ${total} titles`);
@@ -360,6 +362,18 @@
 
   function renderGrowth(census, stats) {
     const base = stats?.baseline;
+    const recount = stats?.recount;
+    if (Number.isFinite(base?.count) && Number.isFinite(recount?.found) && recount.date === census.date) {
+      setContent(
+        'growth-note',
+        `The first count, on ${fmtMonthDay(base.date)}, found ${fmtInt(base.count)}. ` +
+          `By ${fmtMonthDay(recount.previous_date)} it was ${fmtInt(recount.previous_total)}. ` +
+          `Then a search of itch.io\u2019s full page list on ${fmtMonthDay(recount.date)} found ${fmtInt(recount.found)} more, ` +
+          'most of them there all along. ',
+        el('a', { href: 'recount.html' }, 'What the recount found'),
+      );
+      return;
+    }
     const days = daysBetween(base?.date, census.date);
     if (!Number.isFinite(base?.count) || !days || days <= 0) return;
     const perDay = Math.round((census.total - base.count) / days);
@@ -559,7 +573,7 @@
   }
 
   function renderPartners(csv, census) {
-    const words = parseCsv(csv)
+    const all = parseCsv(csv)
       .map((r) => ({
         key: r.partner_word,
         word: wordLabel(r.partner_word),
@@ -567,14 +581,17 @@
         recent: Number.parseInt(r.in_2025_2026, 10),
       }))
       .filter((r) => r.word && Number.isFinite(r.before) && Number.isFinite(r.recent) && r.recent > 0)
-      .sort((a, b) => b.recent - a.recent)
-      .slice(0, PARTNER_ROWS);
+      .sort((a, b) => b.recent - a.recent);
+    const words = all.slice(0, PARTNER_ROWS);
     if (words.length === 0) throw new Error('partner-words.csv has no usable rows');
 
     setText('partner-heading', `Its favourite partners are ${listWords(words.slice(0, 3).map((w) => w.word))}`);
-    const fresh = words.filter((w) => w.before === 0).map((w) => w.word);
-    if (fresh.length > 0) {
-      setText('partner-text', `${listWords(fresh)} never appear beside \u201cProtocol\u201d in a dated title before 2025.`);
+    const fresh = all.filter((w) => w.before === 0 && w.recent >= FRESH_MIN).map((w) => w.word);
+    if (fresh.length > 1) {
+      setText(
+        'partner-text',
+        `${listWords(fresh)} have each turned up at least ${numberWord(FRESH_MIN)} times since 2025, and never in a dated title before.`,
+      );
     }
     if (census) {
       const ratio = Math.round(census.surge.length / census.before.length);
@@ -595,11 +612,19 @@
   }
 
   function renderNamesakes(census) {
+    const keyOf = (game) => game.title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    const nameOf = (key) => key.split(' ').map(wordLabel).join(' ');
+    const counts = new Map();
+    for (const game of census.games) counts.set(keyOf(game), (counts.get(keyOf(game)) ?? 0) + 1);
+    const repeats = [...counts].filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1] || collator.compare(a[0], b[0]));
+    if (repeats.length === 0) return;
+
+    const [[top, count], ...rest] = repeats;
     const same = census.games
-      .filter((g) => g.title.toLowerCase() === NAMESAKE_TITLE)
-      .sort((a, b) => (a.year ?? Infinity) - (b.year ?? Infinity) || collator.compare(a.storeText, b.storeText));
-    if (same.length === 0) return;
-    setContent('namesake-heading', `${numberWord(same.length, true)} unrelated games are called `, el('cite', {}, 'Shadow Protocol'));
+      .filter((g) => keyOf(g) === top)
+      .sort((a, b) => (a.year ?? Infinity) - (b.year ?? Infinity) || collator.compare(a.storeText, b.storeText))
+      .slice(0, NAMESAKES_SHOWN);
+    setContent('namesake-heading', `${numberWord(count, true)} unrelated games are called `, el('cite', {}, nameOf(top)));
     setContent('namesake-list', ...same.map((g) => el(
       'li',
       {},
@@ -607,16 +632,8 @@
       el('span', {}, `${g.storeText}, ${yearText(g).replace(/^N/, 'n')}`),
     )));
 
-    const counts = new Map();
-    for (const game of census.games) {
-      const key = game.title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-      counts.set(key, (counts.get(key) ?? 0) + 1);
-    }
-    const repeats = [...counts]
-      .filter(([key, n]) => n >= 4 && key !== NAMESAKE_TITLE)
-      .sort((a, b) => b[1] - a[1] || collator.compare(a[0], b[0]))
-      .map(([key, n]) => `${key.split(' ').map(wordLabel).join(' ')} (${n})`);
-    if (repeats.length > 0) setText('namesake-note', `Other titles used by four or more games: ${listWords(repeats)}.`);
+    const others = rest.filter(([, n]) => n >= NAMESAKES_MIN).map(([key, n]) => `${nameOf(key)} (${n})`);
+    if (others.length > 0) setText('namesake-note', `Other titles used by ${numberWord(NAMESAKES_MIN)} or more games: ${listWords(others)}.`);
   }
 
   // Search
@@ -629,7 +646,10 @@
     const clear = byId('explorer-clear');
     const prev = byId('explorer-prev');
     const next = byId('explorer-next');
+    // The checkbox shows the latest recount, or everything since the first count
     const baseDate = stats?.baseline?.date;
+    const recountDate = stats?.recount?.date;
+    const addedText = recountDate ? `added in the ${fmtMonthDay(recountDate)} recount` : `added since ${fmtMonthDay(baseDate)}`;
     let page = 1;
 
     // Counts beside each choice come from the census, not the markup.
@@ -650,9 +670,9 @@
         `${s.filter === 'later' ? 'Not out yet' : 'No year found'} (${fmtInt(s.games.length)})`,
       )),
     );
-    const isNew = (g) => Boolean(baseDate) && g.added > baseDate;
+    const isNew = (g) => (recountDate ? g.added === recountDate : Boolean(baseDate) && g.added > baseDate);
     setText('added-count', fmtInt(census.games.filter(isNew).length));
-    if (baseDate) setText('added-label', `Added since ${fmtMonthDay(baseDate)}`);
+    if (recountDate || baseDate) setText('added-label', addedText[0].toUpperCase() + addedText.slice(1));
 
     // Newest years first, then announced games, then games with no year
     const rank = { dated: 0, later: 1, unknown: 2 };
@@ -671,7 +691,7 @@
       if (f.year === 'unknown') parts.push('with no release year');
       else if (f.year === 'later') parts.push('not out yet');
       else if (f.year) parts.push(`from ${f.year}`);
-      if (f.added && baseDate) parts.push(`added since ${fmtMonthDay(baseDate)}`);
+      if (f.added && (recountDate || baseDate)) parts.push(addedText);
       return parts.join(' ');
     }
 

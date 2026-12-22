@@ -4,28 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Methodology: The Protocol Census</title>
-<meta name="description" content="How the 1,079-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
+<meta name="description" content="How the 2,184-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
 <link rel="canonical" href="https://omegaramyun.github.io/protocol-tracker/methodology.html">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Protocol Census">
 <meta property="og:title" content="Methodology: The Protocol Census">
-<meta property="og:description" content="How the 1,079-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
+<meta property="og:description" content="How the 2,184-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
 <meta property="og:url" content="https://omegaramyun.github.io/protocol-tracker/methodology.html">
-<meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21-3">
+<meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-22-1">
 <meta property="og:image:width" content="2048">
 <meta property="og:image:height" content="1152">
-<meta property="og:image:alt" content="1,079 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 155 in 2025 and 523 in 2026.">
+<meta property="og:image:alt" content="2,184 games named Protocol, one oval each, stacked by release year: a few a year until 2020, then 447 in 2025 and 1148 in 2026.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Methodology: The Protocol Census">
-<meta name="twitter:description" content="How the 1,079-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
-<meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-21-3">
+<meta name="twitter:description" content="How the 2,184-game Protocol Census was built, deduplicated, and audited for AI disclosure and Steam control words.">
+<meta name="twitter:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-22-1">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+<aside class="promo" aria-label="Announcement">
+  <a class="page" href="recount.html">
+    <svg viewBox="0 0 170 42" aria-hidden="true"><path d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="currentColor"/></svg>
+    <span class="promo-text"><strong>Census Protocol 2: The Recount</strong> <span>The sequel nobody asked for, starring 1,118 games we missed the first time.</span></span>
+    <span class="promo-go">See what we missed</span>
+  </a>
+</aside>
 
 <div class="page">
   <header class="masthead">
@@ -43,7 +51,7 @@
   <main id="main">
     <header class="doc-head">
       <h1 id="main-heading" tabindex="-1">Methodology</h1>
-      <p class="lede">How the 1,079-game census was built, so anyone can check it. Last updated December 21, 2026.</p>
+      <p class="lede">How the 2,184-game census was built, so anyone can check it. Last updated December 22, 2026.</p>
       <p>Every file is <a href="./#data">free to download</a>, starting with the full list as <a href="census.csv">CSV</a> or <a href="census.json">JSON</a>.</p>
     </header>
 
@@ -66,12 +74,32 @@
             <dt>December 13, 2026</dt>
             <dd>The searchable PC stores and the App Store were searched again, which added 85 titles for a total of 1,075.</dd>
             <dt>December 15, 2026</dt>
-            <dd><cite>Code Brown: Protocol</cite> (Steam, full release December 7, 2026) turned up in a store search, was verified by hand and brought the total to 1,076.</dd>
+            <dd><cite>Code Brown: Protocol</cite> (Steam) turned up in a store search and brought the total to 1,076. It later proved to be a new name for <cite>XENOCIDE PROTOCOL</cite>, which was already counted, so the two are now one.</dd>
             <dt>December 21, 2026</dt>
             <dd>Three of the <a href="#disclosure">author&rsquo;s own games</a> on itch.io were added, which brought the total to 1,079.</dd>
+            <dt>December 22, 2026</dt>
+            <dd>A <a href="recount.html">recount</a> of itch.io&rsquo;s full page list added 1,113 games, and five more were found on Steam. Thirteen pairs turned out to be the same game and were merged, one book was removed, and one entry that joined two games was split. The total is now 2,184.</dd>
           </dl>
           <p>Google Play has no public search API. It was searched manually on December 13, and the titles found there are still waiting to be verified.</p>
-          <p>Store searches run every six hours. Anything they find joins the count only after a person has checked it.</p>
+          <p>Store searches run every six hours. Anything they find joins the count only after it has been checked.</p>
+        </div>
+      </div>
+    </section>
+    <section class="method" id="recount" aria-labelledby="recount-h">
+      <div class="split">
+        <h2 id="recount-h">How the recount was done</h2>
+        <div class="answer">
+          <p>itch.io publishes a list of its pages for search engines. On December 21, 2026 it held 2.55 million, and 1,946 had &ldquo;Protocol&rdquo;, &ldquo;Protocolo&rdquo; or &ldquo;Protocole&rdquo; in the address. An AI assistant sorted all of them. No person has checked every page.</p>
+          <ul>
+            <li>1,318 pages were opened and read. itch.io then began blocking automated visits, and no attempt was made to get around that.</li>
+            <li>Of the 628 that weren&rsquo;t opened, 280 have addresses that match games already counted and are treated as those games. Some of them may be different games with the same name.</li>
+            <li>Another 19 have addresses that name a demo, an asset pack or music. The last 329 were looked up one by one in a web search limited to each maker&rsquo;s own pages, and 196 were confirmed as new games.</li>
+          </ul>
+          <p>A page counts if itch.io files it as a game and the title has the word. That includes titles that run it together with another, like <cite>EchoProtocol</cite>.</p>
+          <p>349 pages shared a title or a maker with a game already counted, and were compared by title, spelling, date, maker and description. 81 of them share a title with counted games whose maker was never recorded, so they can&rsquo;t be told apart. For each of those titles, only the difference between the number of pages and the number of games already counted was added, 42 in all. Eight more pages could go either way and were left out.</p>
+          <p>A game sold in several stores gets the earliest year. Years for pages without a date come from their place in the list, which agreed with the page&rsquo;s own date on all 160 pages that show one.</p>
+          <p>Two tests of the sorting: of 100 random games whose pages had been read, 99 held up and one was a demo, which was removed along with another found by checking the rest. On 40 pages with known answers (20 games and 20 other things), web search found 35 and was right about 34. The miss is a page filed under physical games that reads like a video game.</p>
+          <p><a href="itch-recount.csv">itch-recount.csv</a> lists all 1,946 pages with the outcome and the reason.</p>
         </div>
       </div>
     </section>
@@ -79,13 +107,13 @@
       <div class="split">
         <h2 id="years-h">How the missing years were found</h2>
         <div class="answer">
-          <p>On December 21, 2026, 332 titles had no release year. 284 of them have since been settled.</p>
+          <p>On December 21, 2026, 332 titles had no release year. All but 39 of them have since been settled.</p>
           <ul>
             <li>Steam: every page was read again. Most of these games turned out to be listed as &ldquo;Coming soon&rdquo; or &ldquo;To be announced,&rdquo; so they are counted as not out yet.</li>
             <li>Google Play: 18 years come from the release date on the app&rsquo;s own page. The year for <cite>Core Protocol:Tetri-Defense</cite> comes from IndieTower, an app tracker. <cite>Conflict Protocol TCG</cite> is still in open testing, so it is counted as not out yet.</li>
-            <li>itch.io: 109 years were worked out from the site&rsquo;s own list of pages, which runs in the order the pages were made. Christmas games pile up in it once a year, which shows where each New Year falls. On games whose year was already known, this gave 168 answers and 166 were right. Both misses were pages made in late 2025 for games released in 2026. These years are marked in the <a href="census.csv">census file</a>.</li>
+            <li>itch.io: 113 years were worked out from the site&rsquo;s own list of pages, which runs in the order the pages were made. Christmas games pile up in it once a year, which shows where each New Year falls. On games whose year was already known, this gave 168 answers and 166 were right. Both misses were pages made in late 2025 for games released in 2026. These years are marked in the <a href="census.csv">census file</a>.</li>
           </ul>
-          <p>The 48 still without a year are mostly itch.io games whose title matches several pages, or none, or whose page was made too close to New Year to call.</p>
+          <p>The recount added 9 more games with no year. Most of the 48 without one are itch.io games whose title matches several pages, or none, or whose page was made too close to New Year to call.</p>
         </div>
       </div>
     </section>
@@ -93,12 +121,14 @@
       <div class="split">
         <h2 id="limits-h">Known limits</h2>
         <div class="answer">
-          <p>1,079 is a floor, not a total.</p>
+          <p>2,184 is a floor, not a total.</p>
           <ul>
-            <li>itch.io search returns at most 54 results with no further pages. The scan of its newest games covers about 2,160.</li>
+            <li>The recount found itch.io games by the word in their address. Of the 451 itch.io games counted before it, 46 don&rsquo;t have it there, which suggests about 125 more are out there (95% range 75 to 180). Another 62 pages couldn&rsquo;t be confirmed.</li>
+            <li>196 games were confirmed by web search instead of by opening the page. They are marked in the <a href="census.csv">census file</a>.</li>
+            <li>The other stores can only be searched, not listed in full, so the recount says nothing about what is missing from them.</li>
             <li>48 titles have no release year that could be found. Another 201 are not out yet: 52 have an announced year and 149 don&rsquo;t.</li>
             <li>Steam release years were checked again on December 21, 2026. A game that has slipped moves to its new year, unless it already came out in another store.</li>
-            <li>A dozen possible duplicate pairs remain from the first count.</li>
+            <li>One possible duplicate pair remains from the first count, two Game Jolt pages for <cite>Midnight Protocol</cite>.</li>
             <li>One free Steam prologue, <cite>Mycelium Protocol: Prologue</cite>, is listed by its store as a full game and counted as one.</li>
           </ul>
         </div>
@@ -121,7 +151,7 @@
               <tr><th scope="row">itch.io, pages that filled in the field</th><td class="num">166</td><td class="num">335</td><td class="num">49.6%</td></tr>
             </tbody>
           </table>
-          <p>The 2026 row was read again on December 21, 2026, one page at a time. It leaves out <cite>XENOCIDE PROTOCOL</cite>, which Steam no longer lists. The other rows are from December 13 to 15. The 95% interval (Wilson) for the 2026 Steam share is 47.3% to 64.7%.</p>
+          <p>The 2026 row was read again on December 21, 2026, one page at a time. The other rows are from December 13 to 15. None of them includes games added by the recount. The 95% interval (Wilson) for the 2026 Steam share is 47.3% to 64.7%.</p>
           <p>Disclosure is self-reported, and a missing declaration proves nothing. In January 2026 Steam narrowed its form to content players see, exempting development tools including coding assistants, so code assistance does not show up in the 2026 Steam numbers.</p>
           <p>Of the 160 Steam apps that disclose, 4 describe live generation during play, 37 describe pre-generated material, 1 is mixed and 118 don&rsquo;t say.</p>
         </div>
@@ -158,7 +188,7 @@
             </tbody>
           </table>
           <p>The share since 2025 is higher for Protocol than for either group, by more than chance would explain (Fisher&rsquo;s exact test, p &lt; 0.001 for both). It is no higher than for &ldquo;Directive&rdquo; alone, which has far fewer games. The <a href="similar-words.csv">full table</a> has every word by year.</p>
-          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly: it shows 108 Protocol games for 2026, against the census&rsquo;s 122.</p>
+          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly: it shows 108 Protocol games for 2026, against the census&rsquo;s 124.</p>
         </div>
       </div>
     </section>
@@ -167,9 +197,11 @@
         <h2 id="itch-words-h">How words on itch.io were counted</h2>
         <div class="answer">
           <p>itch.io publishes a list of its pages for search engines. On December 21, 2026 it held 2.55 million, in the order they were made. The list has no dates, but Christmas pages pile up in it once a year, which shows where each New Year falls.</p>
-          <p>For each of the same words, this counts the accounts that used it in a page address, then divides by all accounts that made a page in the same period. Counting accounts instead of pages stops one busy publisher from swaying the result. The periods are 2019 to 2024 (508,095 accounts) and 2025 to 2026 (526,151).</p>
-          <p>The 95% intervals for the rise are 4.4 to 5.7 times for Protocol, 4.1 to 5.2 for Signal and 5.0 to 6.2 for Cozy, so the order of the three could be chance. &ldquo;Doctrine&rdquo; also rose 4.8 times, but from 3 accounts to 15.</p>
-          <p>The list leaves out deleted and hidden pages. It includes asset packs, tools and other things that aren&rsquo;t games, so it can&rsquo;t be compared with the census count. The <a href="itch-words.csv">full table</a> has every word.</p>
+          <p>For each word, this counts the accounts that used it in a page address, then divides by all accounts that made a page in the same period. Counting accounts instead of pages stops one busy publisher from swaying the result. The periods are 2019 to 2024 (508,095 accounts) and 2025 to 2026 (526,151).</p>
+          <p>The first version, on December 21, covered only the words chosen for the Steam count. The 95% intervals for the rise are 4.4 to 5.7 times for Protocol, 4.1 to 5.2 for Signal and 5.0 to 6.2 for Cozy, so the order of the three could be chance.</p>
+          <p>The second, on December 22, covers every word that at least 100 accounts used in the first period: 3,025 of them. A word is three or more letters from A to Z between hyphens, with a plural &ldquo;s&rdquo; folded in. Those rules were set before the results were seen. Protocol came 6th with a rise of 5.0 times, and the median word came in at 0.87. Redrawing every count at random 4,000 times put Protocol between 3rd and 12th in 95% of them.</p>
+          <p>The result doesn&rsquo;t hang on those rules. Protocol is 10th of 5,071 words if 50 accounts are enough, 4th of 1,724 if it takes 200, and 12th of 3,025 if pages are counted instead of accounts. It is less striking within the surge: from 2025 to 2026 alone, it ranks 650th.</p>
+          <p>The list leaves out deleted and hidden pages. It includes asset packs, tools and other things that aren&rsquo;t games, so it can&rsquo;t be compared with the census count. The tables are <a href="itch-words.csv">itch-words.csv</a> and <a href="itch-all-words.csv">itch-all-words.csv</a>.</p>
         </div>
       </div>
     </section>

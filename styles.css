@@ -246,6 +246,87 @@
     color: var(--paper);
   }
 
+  /* The recount, sold like a sequel */
+  .promo {
+    background: var(--pen);
+    font-size: 0.9875rem;
+    line-height: 1.35;
+  }
+
+  .promo a {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem 1.25rem;
+    padding-block: 0.7rem;
+    color: var(--paper);
+    text-decoration: none;
+  }
+
+  .promo svg {
+    flex: none;
+    inline-size: 3.5rem;
+  }
+
+  .promo strong {
+    font-family: var(--wide);
+    font-stretch: 116%;
+    font-weight: 700;
+  }
+
+  .promo-text {
+    flex: 1;
+  }
+
+  .promo-text > * {
+    margin-inline-end: 0.5rem;
+  }
+
+  .promo-go {
+    flex: none;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+
+  .promo a:hover .promo-go {
+    text-decoration-thickness: 2px;
+  }
+
+  .promo a:focus-visible {
+    outline-color: var(--paper);
+    outline-offset: -4px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .promo a:hover svg {
+      animation: twitch 0.5s;
+    }
+  }
+
+  @keyframes twitch {
+    25% { rotate: -9deg; }
+    60% { rotate: 7deg; }
+  }
+
+  @media (max-width: 640px) {
+    .promo a {
+      flex-wrap: wrap;
+    }
+
+    .promo svg {
+      inline-size: 2.75rem;
+    }
+
+    .promo-text strong {
+      display: block;
+    }
+
+    .promo-go {
+      margin-inline-start: 4rem;
+    }
+  }
+
   .brand {
     display: inline-flex;
     align-items: center;
@@ -540,8 +621,8 @@
 
   @container (min-width: 820px) {
     .years {
-      --px: round(down, calc(100cqi / var(--cols) / 7), 1px);
-      --py: round(down, calc(var(--px) * 0.8), 1px);
+      --px: round(down, calc(100cqi / var(--cols) / 10), 1px);
+      --py: round(down, calc(var(--px) * 0.84), 1px);
       display: flex;
       align-items: end;
       justify-content: space-between;
@@ -550,7 +631,7 @@
     .year {
       display: flex;
       flex-direction: column;
-      inline-size: calc(var(--px) * 6);
+      inline-size: calc(var(--px) * 9);
     }
 
     .year .n {
@@ -577,7 +658,7 @@
     }
 
     .year.is-later {
-      margin-inline-start: calc(var(--px) * 2);
+      margin-inline-start: calc(var(--px) * 3);
     }
   }
 
@@ -698,8 +779,8 @@
 
   @supports not (width: round(down, 1.5px, 1px)) {
     .years {
-      --px: 8px !important;
-      --py: 6px !important;
+      --px: 5px !important;
+      --py: 4px !important;
     }
   }
 
@@ -988,9 +1069,43 @@
 
   @media (max-width: 359.98px) {
     .partners .ovals {
-      --px: 7px;
-      --py: 7px;
+      --px: 6px;
+      --py: 6px;
     }
+  }
+
+  /* The recount */
+  .sum .is-total > * {
+    border-block: 2px solid var(--ink);
+    font-size: 1.125rem;
+    font-weight: 700;
+  }
+
+  .findings dt {
+    font-family: var(--wide);
+    font-size: 1.125rem;
+    font-stretch: 108%;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .findings dd {
+    max-inline-size: 62ch;
+    margin-block-start: 0.3rem;
+  }
+
+  .findings dd + dt {
+    margin-block-start: 1.5rem;
+  }
+
+  .author-slot {
+    margin-block-end: var(--section);
+    padding: 1.25rem 1.5rem;
+    border: 2px dashed var(--form);
+  }
+
+  .author-slot p {
+    max-inline-size: 66ch;
   }
 
   /* Same name, different game */

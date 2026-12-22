@@ -9,7 +9,7 @@ source: "Exported from the Google Doc on 2026-12-21"
 
 *A census of video games titled "Protocol," 2010 to December 2026*
 
-> **About these figures.** This article reports the census as of 13 December 2026 (1,075 games). The [live tracker](./) keeps counting; it stood at 1,076 on 15 December. The yearly word counts in section 7 were added on 21 December.
+> **About these figures.** This article reports the census as of 13 December 2026 (1,075 games). The [live tracker](./) keeps counting; it stood at 1,076 on 15 December. The yearly word counts in section 7 were added on 21 December. On 22 December, a full search of itch.io took the count to 2,184. It also found games from before 2025 with "Echo," "Neon," "Breach" and "Ghost" in the title, so where this article says those words were new in 2025, only "Loop" still holds. [See the recount](https://omegaramyun.github.io/protocol-tracker/recount.html).
 
 ![The Protocol Census at a glance, 13 December 2026.](images/infographic-2026-12-13.jpg)
 

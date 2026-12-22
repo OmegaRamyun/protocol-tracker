@@ -6,10 +6,12 @@
 
 | File | Owned by | What `app.js` derives or renders |
 | :--- | :--- | :--- |
-| `census.json` | Census refresh script | Total, verified census date (`generated`), the stacks of ovals by release year (`year <= censusYear`, then games not out yet, then games with no year found; a game is not out yet if its `year` is later or its `status` is `unreleased`; `year_from` marks a year worked out from the order of itch.io's page list instead of a store's release date, and the page doesn't read it), counts from `surge_start_year` on, store counts (split on `;`), games counted since the baseline (`first_counted`), games titled exactly *Shadow Protocol*, other repeated titles, and the searchable title list. |
-| `partner-words.csv` | Census refresh script | Top 10 partner words by `in_2025_2026` descending, as ovals before 2025 and since, and the list of words with `before_2025 === 0`. |
+| `census.json` | Census refresh script | Total, verified census date (`generated`), the stacks of ovals by release year (`year <= censusYear`, then games not out yet, then games with no year found; a game is not out yet if its `year` is later or its `status` is `unreleased`; `year_from` marks a year worked out from the order of itch.io's page list instead of a store's release date, and the page doesn't read it), counts from `surge_start_year` on, store counts (split on `;`), games added in the recount (`first_counted` equal to `recount.date`), the most repeated title and other titles used by eight or more games, and the searchable title list. `checked` marks games confirmed by web search instead of by opening the page, and the page doesn't read it. |
+| `partner-words.csv` | Census refresh script | Top 10 partner words by `in_2025_2026` descending, as ovals before 2025 and since, and the list of words with `before_2025 === 0` and at least ten titles since. |
 | `similar-words.csv` | One-time count, December 21, 2026 | Steam games by release year for each `word`, with its `group` (`protocol`, `official`, `thriller`, `genre`). The race chart compares `protocol` with `any official`, where a title with two official words counts once. The fads table lists `genre` words beside `protocol`. |
-| `itch-words.csv` | One-time count, December 21, 2026 | itch.io pages and accounts with each `word` in a page address, and the rate per 10,000 accounts that made a page. The page doesn't read it: the itch.io table is static. |
+| `itch-words.csv` | One-time count, December 21, 2026 | itch.io pages and accounts with each `word` in a page address, and the rate per 10,000 accounts that made a page. The page doesn't read it. |
+| `itch-all-words.csv` | One-time count, December 22, 2026 | The same rate for every word used by at least 100 accounts in 2019–2024, ranked by `times`. The page doesn't read it: the itch.io table is static. |
+| `itch-recount.csv` | One-time count, December 22, 2026 | Every itch.io page with "Protocol" in its address, with its `outcome` and `why`. The page doesn't read it. |
 | `data.json` | 6-hour sweep cron | `last_swept`, `stores_checked`, and `sightings` (`title`, `platform`, `first_seen`, optional `url`). |
 | `stats.json` | Census refresh / editorial cron | Curated figures that can't be derived: baseline, surge start year, AI-disclosure audit and its Steam-wide benchmarks, template-word counts (write-up only), store coverage note, and *Mustache Protocol* facts. |
 
@@ -20,10 +22,16 @@ All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` reads and p
 ```json
 {
   "schema_version": 1,
-  "census_date": "2026-12-15",
+  "census_date": "2026-12-22",
   "baseline": {
     "count": 990,
     "date": "2026-11-15"
+  },
+  "recount": {
+    "date": "2026-12-22",
+    "found": 1118,
+    "previous_total": 1079,
+    "previous_date": "2026-12-21"
   },
   "surge_start_year": 2025,
   "ai_disclosure": {
@@ -119,6 +127,7 @@ All date fields use ISO 8601 calendar dates (`YYYY-MM-DD`). `app.js` reads and p
 - `census_date` (`string`, `YYYY-MM-DD`, required): Curated verified census date. Used as fallback if `census.json` omits `generated`, and for baseline-to-census day-span calculation alongside `census.json.generated`.
 - `baseline.count` (`integer`, required): Previous verified census total used to compute `+delta` against `census.json.games.length`.
 - `baseline.date` (`string`, `YYYY-MM-DD`, required): Date of the previous verified census. Elapsed days (`census_date - baseline.date`) and approximate daily rate (`Math.round(delta / days)`) are derived at runtime.
+- `recount` (`object`, optional): The latest full recount: its `date`, how many games it `found`, and the total (`previous_total`) and date (`previous_date`) before it. While `date` matches the census date, the note under the chart describes the recount instead of a daily rate. The search checkbox lists the games it added.
 - `surge_start_year` (`integer`, required): First year of the highlighted surge window (inclusive through `censusYear`).
 - `ai_disclosure.steam_2026` (`object`, required):
   - `year` (`integer`): Audit cohort year.
