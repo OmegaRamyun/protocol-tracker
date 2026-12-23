@@ -40,6 +40,8 @@ The charts are plain HTML, drawn by `styles.css`. One oval is always one game: f
 
 When `infographic.jpg` changes, also change the `?v=` date on the `og:image` and `twitter:image` tags in `index.html`, `methodology.html` and `recount.html`. Apps save link previews by image address, so an unchanged address keeps showing the old picture.
 
+When `styles.css` or `app.js` changes, change its `?v=` in every HTML file too. Browsers keep saved copies for ten minutes, and a new page with an old stylesheet looks broken.
+
 Searches can be linked: `?q=neon&store=Steam&year=2026#explorer`.
 
 ## Citing

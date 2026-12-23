@@ -146,7 +146,8 @@
   // Loading
 
   async function load(url, type) {
-    const response = await fetch(url, { signal: AbortSignal.timeout?.(FETCH_TIMEOUT_MS) });
+    // no-cache: ask the server whether a saved copy is still current before using it
+    const response = await fetch(url, { cache: 'no-cache', signal: AbortSignal.timeout?.(FETCH_TIMEOUT_MS) });
     if (!response.ok) throw new Error(`HTTP ${response.status} loading ${url}`);
     return type === 'json' ? response.json() : response.text();
   }
