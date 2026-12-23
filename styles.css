@@ -1098,16 +1098,6 @@
     margin-block-start: 1.5rem;
   }
 
-  .author-slot {
-    margin-block-end: var(--section);
-    padding: 1.25rem 1.5rem;
-    border: 2px dashed var(--form);
-  }
-
-  .author-slot p {
-    max-inline-size: 66ch;
-  }
-
   /* Same name, different game */
   .namesakes {
     list-style: none;
