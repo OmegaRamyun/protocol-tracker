@@ -1,11 +1,25 @@
 {
  "verified_count": 2184,
- "candidate_sightings": 0,
+ "candidate_sightings": 1,
  "census_baseline": 2184,
  "census_date": "2026-12-22",
- "last_swept": "2026-12-27T20:12:35.331454+00:00",
- "new_this_sweep": [],
- "sightings": [],
+ "last_swept": "2026-12-28T02:12:13.894794+00:00",
+ "new_this_sweep": [
+  {
+   "title": "Echo Protocol: Time Loop",
+   "platform": "App Store",
+   "url": "https://apps.apple.com/us/app/echo-protocol-time-loop/id6828985723?uo=4",
+   "first_seen": "2026-12-28T02:12:13.894794+00:00"
+  }
+ ],
+ "sightings": [
+  {
+   "title": "Echo Protocol: Time Loop",
+   "platform": "App Store",
+   "url": "https://apps.apple.com/us/app/echo-protocol-time-loop/id6828985723?uo=4",
+   "first_seen": "2026-12-28T02:12:13.894794+00:00"
+  }
+ ],
  "errors": {},
  "stores_checked": [
   "Steam",
