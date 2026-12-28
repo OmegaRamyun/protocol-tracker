@@ -3,14 +3,13 @@
  "candidate_sightings": 0,
  "census_baseline": 2185,
  "census_date": "2026-12-27",
- "last_swept": "2026-12-28T02:14:28.088185+00:00",
+ "last_swept": "2026-12-28T08:12:30.956849+00:00",
  "new_this_sweep": [],
  "sightings": [],
- "errors": {
-  "itch.io": "Remote end closed connection without response"
- },
+ "errors": {},
  "stores_checked": [
   "Steam",
+  "itch.io",
   "App Store"
  ]
 }
