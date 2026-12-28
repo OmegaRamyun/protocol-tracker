@@ -1,16 +1,1 @@
-{
- "verified_count": 2185,
- "candidate_sightings": 0,
- "census_baseline": 2185,
- "census_date": "2026-12-27",
- "last_swept": "2026-12-28T14:12:14.880391+00:00",
- "new_this_sweep": [],
- "sightings": [],
- "errors": {
-  "itch.io": "HTTP Error 403: Forbidden"
- },
- "stores_checked": [
-  "Steam",
-  "App Store"
- ]
-}
+{"verified_count":2192,"candidate_sightings":1,"census_baseline":2192,"census_date":"2026-12-28","last_swept":"2026-12-28T18:21:53+00:00","new_this_sweep":[{"title":"A Protocol for the Unknown — Free PDF &amp; EPUB in 6 Languages","platform":"itch.io","url":"https://eudgenebrenev.itch.io/protocols-for-exploring-the-unknown","first_seen":"2026-12-28T18:21:53+00:00"}],"sightings":[{"title":"A Protocol for the Unknown — Free PDF &amp; EPUB in 6 Languages","platform":"itch.io","url":"https://eudgenebrenev.itch.io/protocols-for-exploring-the-unknown","first_seen":"2026-12-28T18:21:53+00:00"}],"errors":{},"stores_checked":["Steam","itch.io","App Store"]}
