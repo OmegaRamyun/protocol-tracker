@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-28",
  "years_checked": "2026-12-21",
- "count": 2192,
+ "count": 2193,
  "games": [
   {
    "title": "Alpha Protocol",
@@ -14595,6 +14595,12 @@
   },
   {
    "title": "PROTOCOL ZERO: CONTAINMENT BREACH",
+   "year": 2026,
+   "platforms": "itch.io",
+   "first_counted": "2026-12-28"
+  },
+  {
+   "title": "Protocol Gridlock",
    "year": 2026,
    "platforms": "itch.io",
    "first_counted": "2026-12-28"
