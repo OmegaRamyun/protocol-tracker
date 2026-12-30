@@ -14,6 +14,7 @@ pub struct Data {
     versions: std.json.Value, // site/versions.json
     similar: Table,
     itch: Table,
+    rows: Table,              // docs/per-game-rows.csv
 }
 
 // A value inside a JSON file by its path: "statistics > disclosure > steam > total".
@@ -159,6 +160,16 @@ pub fn forward_page(from: str, to: str, title: str, about: str) -> str {
 
 // ---- figures ----
 
+pub const SWEPT: [str; 3] = ["Steam", "itch.io", "App Store"]
+
+pub fn sweep_line(stores: Vec<str>, missed: Vec<str>, when: str) -> str {
+    if stores.len() == 0 { return "The last search, on $when, couldn&rsquo;t read any store." }
+    let found = "${list_words(stores).replace("App Store", "the App Store")} ${if stores.len() == 1 { "was" } else { "were" }} last searched on $when."
+    if missed.len() == 0 { return found }
+    "$found ${capital(list_words(missed).replace("App Store", "the App Store"))} couldn&rsquo;t be read that time, so nothing new from there would show here."
+}
+
+// The only figures that come from data.json. Everything else on the site comes from the census and version 3 files.
 pub fn sweep_parts(d: Data, mut vars: Map<str, str>) fails { Missing } {
     let list = at(d.sweep, "sightings")?
     let items = ""
@@ -179,12 +190,15 @@ pub fn sweep_parts(d: Data, mut vars: Map<str, str>) fails { Missing } {
     }
     let since = month_day(d.census.date)
     let unit = if n == 1 { "game" } else { "games" }
-    vars.insert("sweep.heading", if n == 0 { "Nothing new since the $since count" } else { "${capital(number_word(n))} possible new $unit since the $since count" })
+    vars.insert("sweep.heading", if n == 0 { "Nothing new found since the $since count" } else { "${capital(number_word(n))} possible new $unit since the $since count" })
     vars.insert("sweep.list", if n == 0 { "" } else { "<ul class=\"sightings\" role=\"list\">\n$items          </ul>" })
     let stores = Vec.new<str>()
     let checked = at(d.sweep, "stores_checked")?
     for i in 0..checked.len() { stores.push(text_at(checked, "$i")?) }
-    vars.insert("sweep.when", "${list_words(stores)} were last searched on ${sweep_time(text_at(d.sweep, "last_swept")?)}.")
+    let missed = Vec.new<str>()
+    for s in SWEPT { if !stores.contains(s) { missed.push(s.clone()) } }
+    let when = sweep_time(text_at(d.sweep, "last_swept")?)
+    vars.insert("sweep.when", sweep_line(stores, missed, when))
 }
 
 pub const COHORTS: [str; 6] = ["<=2021", "2022", "2023", "2024", "2025", "2026"]
@@ -248,8 +262,8 @@ pub fn protest_rows(d: Data) -> str fails { Missing } {
     move out
 }
 
-pub fn verdict(category: std.json.Value, name: str) -> u64 {
-    let .Some(all) = category.get_view("verdicts") else { return 0 }
+pub fn estimate(category: std.json.Value, name: str) -> u64 {
+    let .Some(all) = category.get_view("estimates") else { return 0 }
     let .Some(n) = all.get_view(name) else { return 0 }
     n.as_u64() ?? 0
 }
@@ -264,9 +278,54 @@ pub fn judged_rows(d: Data) -> str fails { Missing } {
         ("disclosed_reads_human_text", "Declares AI, text reads human"),
     ] {
         let v = at(d.judge, "by_category > $key")?
-        out.push("                <tr><th scope=\"row\">$label</th><td class=\"num\">${n_at(v, "n")?}</td><td class=\"num\">${verdict(v, "machine")}</td><td class=\"num\">${verdict(v, "unsure")}</td><td class=\"num\">${verdict(v, "human")}</td></tr>\n")
+        out.push("                <tr><th scope=\"row\">$label</th><td class=\"num\">${n_at(v, "n")?}</td><td class=\"num\">${estimate(v, "looks_machine_made")}</td><td class=\"num\">${estimate(v, "unsure")}</td><td class=\"num\">${estimate(v, "looks_human_made")}</td></tr>\n")
     }
     move out
+}
+
+pub struct RowsCheck { all: u64, yes: u64, looked: u64, eye: u64, low: f64, high: f64 }
+
+// What the itch.io rows give if the games nobody looked at are like the ones somebody did.
+// Games are grouped by what the page says and by whether the text and cover score 0.5 or more.
+// Each group's share of "looks machine-made" is applied to the rest of that group; a group nobody looked at adds nothing.
+// low counts "unsure" as not machine-made, high counts it as machine-made.
+pub fn rows_check(t: Table) -> RowsCheck fails { Missing } {
+    let store = t.column("store")?
+    let says = t.column("page_says")?
+    let text = t.column("mesmer_text_score")?
+    let cover = t.column("mesmer_cover_score")?
+    let eye = t.column("estimate_by_eye")?
+    let out = RowsCheck { all: 0, yes: 0, looked: 0, eye: 0, low: 0.0, high: 0.0 }
+    let rest = [0u64; 18]
+    let looked = [0u64; 18]
+    let machine = [0u64; 18]
+    let unsure = [0u64; 18]
+    for r in t.rows {
+        if r[store] != "itch.io" { continue }
+        out.all += 1
+        if r[says] == "declares AI" { out.yes += 1; continue }
+        let g = (if r[says] == "declares No AI" { 0 } else { 9 }) + band(r[text]) * 3 + band(r[cover])
+        if r[eye].is_empty() { rest[g] += 1; continue }
+        out.looked += 1
+        looked[g] += 1
+        if r[eye] == "looks machine-made" { machine[g] += 1; out.eye += 1 }
+        if r[eye] == "unsure" { unsure[g] += 1 }
+    }
+    out.low = (out.yes + out.eye).to_f64()
+    out.high = out.low
+    for g in 0..18u64 {
+        out.high += unsure[g].to_f64()
+        if looked[g] == 0 { continue }
+        let each = rest[g].to_f64() / looked[g].to_f64()
+        out.low += machine[g].to_f64() * each
+        out.high += (machine[g] + unsure[g]).to_f64() * each
+    }
+    move out
+}
+
+pub fn band(score: str) -> u64 {
+    if score.is_empty() { return 0 }
+    if (std.num.parse_f64(score) ?? 0.0) >= 0.5 { 2 } else { 1 }
 }
 
 pub fn benchmark_bars(d: Data, mut rows: Vec<Bar>) fails { Missing } {
@@ -358,8 +417,8 @@ pub fn score_bar(d: Data, label: str, key: str, tone: str) -> Bar fails { Missin
     Bar { label: label.clone(), detail: "${n_at(v, "n")?} descriptions", value: median, max: 1.0, text: fixed(median, 3), tone: tone.clone() }
 }
 
-pub fn verdict_marks(d: Data, path: str) -> str fails { Missing } {
-    "${marks(n_at(d.judge, "$path > machine")?, "is-form")}${marks(n_at(d.judge, "$path > unsure")?, "is-empty")}${marks(n_at(d.judge, "$path > human")?, "is-before")}"
+pub fn estimate_marks(d: Data, path: str) -> str fails { Missing } {
+    "${marks(n_at(d.judge, "$path > looks_machine_made")?, "is-form")}${marks(n_at(d.judge, "$path > unsure")?, "is-empty")}${marks(n_at(d.judge, "$path > looks_human_made")?, "is-before")}"
 }
 
 pub fn put(mut vars: Map<str, str>, key: str, move value: str) { vars.insert(key.clone(), move value) }
@@ -454,12 +513,12 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     let s_all = n_at(d.v3, "statistics > disclosure > steam > total")?
     let i_yes = n_at(d.v3, "statistics > disclosure > itch > disclosed")?
     let i_all = n_at(d.v3, "statistics > disclosure > itch > total")?
-    let s_eye = n_at(d.judge, "steam_silent > machine")?
+    let s_eye = n_at(d.judge, "steam_silent > looks_machine_made")?
     let s_unsure = n_at(d.judge, "steam_silent > unsure")?
-    let s_human = n_at(d.judge, "steam_silent > human")?
-    // Games on itch.io that a person judged machine-made and that don't already declare AI.
+    let s_human = n_at(d.judge, "steam_silent > looks_human_made")?
+    // Games on itch.io that look machine-made to a person and that don't already declare AI.
     let own = n_at(d.judge, "by_category > disclosed_reads_human_text > n")?
-    let i_eye = n_at(d.judge, "verdicts > machine")? - n_at(d.judge, "by_category > disclosed_reads_human_text > verdicts > machine")?
+    let i_eye = n_at(d.judge, "estimates > looks_machine_made")? - n_at(d.judge, "by_category > disclosed_reads_human_text > estimates > looks_machine_made")?
     let low = n_at(d.v3, "statistics > estimate_band > itch_machine_involved_pct > 0")?
     let high = n_at(d.v3, "statistics > estimate_band > itch_machine_involved_pct > 1")?
     put(mut vars, "declared", thousands(s_yes + i_yes))
@@ -481,13 +540,20 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "itch.high", "$high")
     put(mut vars, "steam.ovals", "${marks(s_yes, "")}${marks(s_eye, "is-form")}${marks(s_unsure + s_human, "is-empty")}")
     let looked = n_at(d.judge, "itch_queue_rows")? - own
+    let check = rows_check(d.rows)?
+    if check.all != i_all || check.yes != i_yes || check.looked != looked || check.eye != i_eye {
+        fail Missing { what: "match between docs/per-game-rows.csv and the published itch.io totals" }
+    }
+    put(mut vars, "rows.low", fixed(check.low * 100.0 / i_all.to_f64(), 0))
+    put(mut vars, "rows.high", fixed(check.high * 100.0 / i_all.to_f64(), 0))
+    put(mut vars, "rows.all", thousands(d.rows.rows.len()))
     put(mut vars, "itch.looked", "$looked")
     put(mut vars, "floor.bars", bars([
         Bar { label: "Steam, declared", detail: "$s_yes of $s_all", value: s_yes.to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes, s_all)}%", tone: "is-pen" },
-        Bar { label: "Steam, declared or judged by eye", detail: "${s_yes + s_eye} of $s_all", value: (s_yes + s_eye).to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes + s_eye, s_all)}%", tone: "is-form" },
+        Bar { label: "Steam, declared or looks machine-made", detail: "${s_yes + s_eye} of $s_all", value: (s_yes + s_eye).to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes + s_eye, s_all)}%", tone: "is-form" },
         Bar { label: "itch.io, declared", detail: "$i_yes of ${thousands(i_all)}", value: i_yes.to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes, i_all)}%", tone: "is-pen" },
-        Bar { label: "itch.io, declared or judged by eye", detail: "${i_yes + i_eye} of ${thousands(i_all)}, with only $looked of the rest looked at", value: (i_yes + i_eye).to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes + i_eye, i_all)}%", tone: "is-form" },
-        Bar { label: "itch.io, estimate", detail: "Some machine involvement", value: low.to_f64(), upto: high.to_f64(), text: "$low&ndash;$high%", tone: "is-form" },
+        Bar { label: "itch.io, declared or looks machine-made", detail: "${i_yes + i_eye} of ${thousands(i_all)}, with only $looked of the rest looked at", value: (i_yes + i_eye).to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes + i_eye, i_all)}%", tone: "is-form" },
+        Bar { label: "itch.io, our estimate", detail: "Judged by eye, not measured", value: low.to_f64(), upto: high.to_f64(), text: "$low&ndash;$high%", tone: "is-form" },
     ].to_vec()))
 
     // The latest year the AI audit covers, against all of Steam
@@ -558,8 +624,8 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
         covers.push(Bar { label: label.clone(), detail: "${n_at(v, "n")?} covers", value: share, text: "${fixed(share, 1)}%", tone: tone.clone() })
     }
     put(mut vars, "covers.bars", bars(covers))
-    put(mut vars, "judged.itch", verdict_marks(d, "verdicts")?)
-    put(mut vars, "judged.steam", verdict_marks(d, "steam_silent")?)
+    put(mut vars, "judged.itch", estimate_marks(d, "estimates")?)
+    put(mut vars, "judged.steam", estimate_marks(d, "steam_silent")?)
     put(mut vars, "judged.total", "${n_at(d.judge, "itch_queue_rows")? + n_at(d.judge, "steam_silent > n")?}")
     put(mut vars, "judged.rows", judged_rows(d)?)
 

@@ -14,6 +14,11 @@ Scores are evidence, never verdicts. No per-game authorship claims.*
 - **The lady doth protest too much:** itch copy medians by declaration —
   disclosed **0.999**, "no AI" **0.865**, silent **0.144**. Protest reads machine;
   silence reads human. Covers do not protest: no-AI and silent track together.
+  Age explains much of it: 159 of the 290 silent games are from before 2025. Within
+  2025 (no-AI 0.273, silent 0.996) and 2026 (0.987, 0.997) silent games score higher.
+- **Estimates by eye:** adding the games that look machine-made to one person gives
+  **51.7%** on Steam (202/391) and **45.0%** on itch (694/1,543, most never looked at).
+  The itch band of **55–65%** is judged by eye. It is not measured.
 
 ## Methods
 
@@ -114,8 +119,8 @@ contact sheets (top 12 per category) in `census-v3-sheets/`:
 | disclosed_reads_human_text | 34 | Declared AI, copy ≤0.1 — disclosure covers assets, not copy? |
 | noai_all_high | 34 | No-AI declared, text+image ≥0.99 — hardest convergence |
 
-Manual judging protocol: eyeball cover + description + page, record verdict
-in CSV, then recompute splits excluding judged false positives. The
+Estimating by eye: look at cover + description + page, record the estimate
+in CSV, then recompute splits excluding likely false positives. The
 all-high 34 are the first sheet to judge; if they read human-made, the
 instruments share an aesthetic blind spot and every split above weakens.
 

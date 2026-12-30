@@ -35,9 +35,9 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split">
         <div class="split-text">
           <h2 id="ai-heading" tabindex="-1">Disclosed is the floor</h2>
-          <p>We read {{steam.all}} Protocol games on Steam, and {{steam.yes}} declare AI. Then a person looked at each of the {{steam.silent}} that don&rsquo;t, and {{steam.eye}} more looked machine-made.</p>
-          <p>On itch.io, {{itch.yes}} of {{itch.all}} pages declare it. Counting the ones that only look it, our estimate is {{itch.low}}% to {{itch.high}}%.</p>
-          <p class="aside">Detector scores and judgements by eye are evidence, not verdicts. Nothing here says how any one game was made.</p>
+          <p>We read {{steam.all}} Protocol games on Steam, and {{steam.yes}} declare AI. Then a person looked at each of the {{steam.silent}} that don&rsquo;t, and thought {{steam.eye}} more looked machine-made.</p>
+          <p>On itch.io, {{itch.yes}} of {{itch.all}} pages declare it. Adding the {{itch.eye}} others that looked machine-made to a person brings it to {{itch.eye.pct}}%. Most were never looked at, so we put the real share at {{itch.low}}% to {{itch.high}}%. That range is judged by eye, not measured.</p>
+          <p class="aside">A detector score or an estimate by eye is evidence, not a verdict. Neither one shows how a game was made.</p>
           <p class="note"><a href="methodology.html#estimates">How the estimates were built</a></p>
         </div>
         <div>
@@ -139,9 +139,9 @@ description: A count of {{total}} video games with Protocol in the title. See wh
 
       <div class="split" id="judged">
         <div class="split-text">
-          <h3>{{judged.total}} games judged by eye</h3>
-          <p>One person looked at {{judge: itch_queue_rows}} itch.io games where the detectors disagreed or gave extreme scores, and at every Steam game that doesn&rsquo;t declare AI. No Steam game from before 2023 was judged machine-made.</p>
-          <p class="note">The itch.io games were picked because they were hard to call, so their shares don&rsquo;t apply to itch.io as a whole. <a href="methodology.html#judging">How the judging worked</a></p>
+          <h3>{{judged.total}} games estimated by eye</h3>
+          <p>One person looked at {{judge: itch_queue_rows}} itch.io games where the detectors disagreed or gave extreme scores, and at every Steam game that doesn&rsquo;t declare AI. These are that person&rsquo;s estimates, not findings about any game. No Steam game from before 2023 looked machine-made to them.</p>
+          <p class="note">The itch.io games were picked because they were hard to call, so their shares don&rsquo;t apply to itch.io as a whole. <a href="methodology.html#judging">How the estimates were made</a></p>
         </div>
         <div>
           <div class="legend">
@@ -149,15 +149,15 @@ description: A count of {{total}} video games with Protocol in the title. See wh
             <span class="key"><span class="ovals is-empty" aria-hidden="true"><i></i></span>Unsure</span>
             <span class="key"><span class="ovals" aria-hidden="true"><i class="is-before"></i></span>Looks human-made</span>
           </div>
-          <h3 class="chart-title">itch.io: {{judge: verdicts > machine}} machine, {{judge: verdicts > unsure}} unsure, {{judge: verdicts > human}} human</h3>
+          <h3 class="chart-title">itch.io: {{judge: estimates > looks_machine_made}} look machine-made, {{judge: estimates > unsure}} unsure, {{judge: estimates > looks_human_made}} look human-made</h3>
           <div class="ovals ovals-large" aria-hidden="true">{{judged.itch}}</div>
-          <h3 class="chart-title">Steam: {{judge: steam_silent > machine}} machine, {{judge: steam_silent > unsure}} unsure, none human</h3>
+          <h3 class="chart-title">Steam: {{judge: steam_silent > looks_machine_made}} look machine-made, {{judge: steam_silent > unsure}} unsure</h3>
           <div class="ovals ovals-large" aria-hidden="true">{{judged.steam}}</div>
           <details class="more">
             <summary>Why each itch.io game was picked</summary>
             <div class="table-scroll">
               <table>
-                <thead><tr><th scope="col">The page</th><th scope="col" class="num">Games</th><th scope="col" class="num">Machine</th><th scope="col" class="num">Unsure</th><th scope="col" class="num">Human</th></tr></thead>
+                <thead><tr><th scope="col">The page</th><th scope="col" class="num">Games</th><th scope="col" class="num">Looks machine</th><th scope="col" class="num">Unsure</th><th scope="col" class="num">Looks human</th></tr></thead>
                 <tbody>
 {{judged.rows}}                </tbody>
               </table>
@@ -278,7 +278,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split">
         <div class="split-text">
           <h2 id="growth-heading">From a naming joke to a flood</h2>
-          <p>The first counts relied on store search, and itch.io&rsquo;s stops at 54 results. For version 2 we went through its full list of 2.55 million pages, which doubled the count. Version 3 adds {{added.word}} more.</p>
+          <p>The first counts relied on store search, and itch.io&rsquo;s stops at 54 results. For version 2 we went through its full list of 2.55 million pages, which doubled the count by adding {{v3: statistics > census > added_in_v2_recount_itch | int}} on itch.io and {{v3: statistics > census > added_in_v2_recount_steam}} on Steam. Version 3 adds {{added.word}} more.</p>
           <p>The surge was still there after that check, but it&rsquo;s slowing. Dated games grew {{grew.first}} times from 2024 to 2025, then {{grew.second}} times from 2025 to 2026.</p>
           <p>Games that declare AI don&rsquo;t explain all of it. Without them, itch.io still goes from {{without.2024}} games in 2024 to {{without.2025}} in 2025 and {{without.2026}} in 2026.</p>
           <p class="note">That last count covers itch.io pages with a cover image. <a href="{{root}}v2/recount.html">What the recount found, in version 2</a></p>
@@ -380,10 +380,11 @@ description: A count of {{total}} video games with Protocol in the title. See wh
         <div>
           <h3 class="chart-title">The AI research</h3>
           <ul class="files" role="list">
-            <li><strong>Research tables</strong><span class="note">Every detector score, cover score and judging total, by year and by what the page declares</span><span class="get"><a href="research.html" aria-label="Open the research tables">Open</a></span></li>
+            <li><strong>Research tables</strong><span class="note">Every detector average and estimate by eye, by year and by what the page declares</span><span class="get"><a href="research.html" aria-label="Open the research tables">Open</a></span></li>
             <li><strong>Version 3 results</strong><span class="note">All the figures and methods in one file</span><span class="get"><a href="census-v3.json" aria-label="Version 3 results, JSON">JSON</a></span></li>
-            <li><strong>Detector scores</strong><span class="note">Totals for text and covers, by group. Scores for single games aren&rsquo;t published</span><span class="get"><a href="{{root}}docs/detector-aggregates.json" aria-label="Detector scores, JSON">JSON</a></span></li>
-            <li><strong>Judging totals</strong><span class="note">{{judged.total}} games judged by eye</span><span class="get"><a href="{{root}}docs/judging-summary.json" aria-label="Judging totals, JSON">JSON</a></span></li>
+            <li><strong>Detector scores</strong><span class="note">Totals for text and covers, by group</span><span class="get"><a href="{{root}}docs/detector-aggregates.json" aria-label="Detector scores, JSON">JSON</a></span></li>
+            <li><strong>Estimates by eye</strong><span class="note">Totals for the {{judged.total}} games a person looked at</span><span class="get"><a href="{{root}}docs/judging-summary.json" aria-label="Estimates by eye, JSON">JSON</a></span></li>
+            <li><strong>Game by game</strong><span class="note">What each detector scored {{rows.all}} games, and the {{judge: itch_queue_rows}} itch.io estimates by eye, with titles and links. A score or an estimate doesn&rsquo;t show how a game was made, and both can be wrong</span><span class="get"><a href="{{root}}docs/per-game-rows.csv" aria-label="Scores and estimates game by game, CSV">CSV</a><a href="{{root}}docs/per-game-rows.json" aria-label="Scores and estimates game by game, JSON">JSON</a></span></li>
           </ul>
           <h3 class="chart-title">The census</h3>
           <ul class="files" role="list">

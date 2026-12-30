@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Methodology: The Protocol Census</title>
-<meta name="description" content="How the 2,193-game Protocol Census was built, how AI disclosure was read, and how the detectors and the judging by eye worked.">
+<meta name="description" content="How the 2,193-game Protocol Census was built, how AI disclosure was read, and how the detectors and the estimates by eye worked.">
 <link rel="canonical" href="https://omegaramyun.github.io/protocol-tracker/methodology.html">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Protocol Census">
 <meta property="og:title" content="Methodology: The Protocol Census">
-<meta property="og:description" content="How the 2,193-game Protocol Census was built, how AI disclosure was read, and how the detectors and the judging by eye worked.">
+<meta property="og:description" content="How the 2,193-game Protocol Census was built, how AI disclosure was read, and how the detectors and the estimates by eye worked.">
 <meta property="og:url" content="https://omegaramyun.github.io/protocol-tracker/methodology.html">
 <meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-28">
 <meta property="og:image:width" content="2048">
@@ -134,14 +134,15 @@
     </section>
     <section class="method" id="judging" aria-labelledby="judging-h">
       <div class="split">
-        <h2 id="judging-h">How games were judged by eye</h2>
+        <h2 id="judging-h">How games were estimated by eye</h2>
         <div class="answer">
-          <p>One person looked at each cover with its scores and store link, and chose machine, unsure or human.</p>
+          <p>One person looked at each cover with its scores and store link, and chose &ldquo;looks machine-made&rdquo;, &ldquo;unsure&rdquo; or &ldquo;looks human-made&rdquo;. That is their estimate, and it can be wrong. It doesn&rsquo;t show how a game was made.</p>
           <ul>
-            <li>Steam: all 240 games that don&rsquo;t declare AI, starting with the highest scores. 51 were judged machine-made and 189 unsure.</li>
-            <li>itch.io: 280 games where the detectors disagreed or gave extreme scores. 169 were judged machine-made, 105 unsure and 6 human. They were picked for being hard to call, so their shares don&rsquo;t apply to itch.io as a whole.</li>
+            <li>Steam: all 240 games that don&rsquo;t declare AI, starting with the highest scores. 51 looked machine-made and 189 were unsure.</li>
+            <li>itch.io: 280 games where the detectors disagreed or gave extreme scores. 169 looked machine-made, 105 were unsure and 6 looked human-made. They were picked for being hard to call, so their shares don&rsquo;t apply to itch.io as a whole.</li>
           </ul>
-          <p>As a check, no Steam game from before 2023 was judged machine-made. Nine itch.io games from before 2023 were, and they stand, because covers there are often replaced after release.</p>
+          <p>As a check, no Steam game from before 2023 looked machine-made. Nine itch.io games from before 2023 did, and they stand, because covers there are often replaced after release.</p>
+          <p>What the detectors scored is a separate thing. The <a href="docs/per-game-rows.csv">game by game file</a> keeps the two in their own columns, each named for the detector or the person it came from. Steam&rsquo;s estimates and text scores are only published as totals.</p>
         </div>
       </div>
     </section>
@@ -149,9 +150,10 @@
       <div class="split">
         <h2 id="estimates-h">How the estimates were built</h2>
         <div class="answer">
-          <p>The Steam figure is a sum. The 151 games that declare AI and the 51 judged machine-made make 202 of 391, or 51.7%. The 189 unsure ones count as not machine-made.</p>
+          <p>The Steam figure is a sum. The 151 games that declare AI and the 51 that look machine-made add up to 202 of 391, or 51.7%. The 189 unsure ones count as not machine-made.</p>
           <p>The same sum for itch.io gives 559 plus 135, or 694 of 1,543 (45.0%). It runs low, because only 246 of the games that don&rsquo;t declare AI were looked at.</p>
-          <p>The 55% to 65% figure for itch.io is a judgement, not a measurement. It starts from the games that declare AI and adds the ones with machine-looking text or covers, at about the rates the judging confirmed: 32 of 34 where every detector agreed, and 74 of 109 for flagged games that say nothing. It&rsquo;s a range because the judged games weren&rsquo;t a random sample.</p>
+          <p>The 55% to 65% range for itch.io is judged by eye. It isn&rsquo;t measured, and it can&rsquo;t be worked out from the published numbers. It starts from the games that declare AI and adds the ones with machine-looking text or covers, at about the rates seen by eye: 32 of 34 where every detector agreed, and 74 of 109 for flagged games that say nothing. It&rsquo;s a range because the judged games weren&rsquo;t a random sample.</p>
+          <p>The game by game file allows a rough check. Suppose the games nobody looked at are like the ones somebody did, with the same declaration and the same detector results. Then itch.io comes to about 51% if every &ldquo;unsure&rdquo; is counted as not machine-made, and 62% if every one is counted as machine-made. The bottom of our range fits inside that. The top is a little above it.</p>
         </div>
       </div>
     </section>

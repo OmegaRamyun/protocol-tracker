@@ -4,6 +4,7 @@ namespace census_gen
 //
 //   census-gen                 build the current version into the repository root
 //   census-gen --archive v3    freeze the current version into v3/
+//   census-gen --check sweeps  make sure a failed sweep can't change a census or version 3 figure
 //
 // It reads the data files and the templates in site/, and writes finished pages.
 // A figure that a template asks for and the data doesn't have stops the build.
@@ -21,6 +22,7 @@ pub fn load(root: str) -> Data needs { std.sys.Fs } fails { std.sys.IoError, std
         versions: std.json.Value.parse(std.sys.Fs.read_text("$root/site/versions.json")?)?,
         similar: Table.parse(std.sys.Fs.read_text("$root/similar-words.csv")?),
         itch: Table.parse(std.sys.Fs.read_text("$root/itch-all-words.csv")?),
+        rows: Table.parse(std.sys.Fs.read_text("$root/docs/per-game-rows.csv")?),
     }
 }
 
@@ -62,7 +64,10 @@ pub fn frame(page: Page, shell: str, vars: Map<str, str>, d: Data, archive: str)
 }
 
 pub fn build(root: str, archive: str) -> Vec<Built> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad, Missing } {
-    let d = load(root)?
+    pages_from(load(root)?, root, archive)?
+}
+
+pub fn pages_from(d: Data, root: str, archive: str) -> Vec<Built> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad, Missing } {
     let vars = figures(d)?
     vars.insert("raiw", research_notes(std.sys.Fs.read_text("$root/docs/raiw-summary.md")?))
     let styles = std.sys.Fs.read_text("$root/styles.css")?
@@ -126,18 +131,57 @@ pub fn research_notes(text: str) -> str {
         .replace("<table>", "<div class=\"table-scroll\"><table>").replace("</table>", "</table></div>")
 }
 
+// Sweeps that have gone wrong before, or could.
+pub const BAD_SWEEPS: [(str, str); 5] = [
+    ("itch.io refused the search", r#"{"verified_count":2185,"census_baseline":2185,"census_date":"2026-12-27","last_swept":"2026-12-28T14:12:14+00:00","new_this_sweep":[],"sightings":[],"errors":{"itch.io":"HTTP Error 403: Forbidden"},"stores_checked":["Steam","App Store"]}"#),
+    ("an old count", r#"{"verified_count":2184,"census_baseline":2184,"census_date":"2026-12-22","last_swept":"2026-12-26T08:12:16+00:00","new_this_sweep":[],"sightings":[],"errors":{},"stores_checked":["Steam","itch.io","App Store"]}"#),
+    ("itch.io came back empty", r#"{"verified_count":650,"census_baseline":650,"census_date":"2026-12-28","last_swept":"2026-12-30T02:12:00+00:00","new_this_sweep":[],"sightings":[],"errors":{},"stores_checked":["Steam","itch.io","App Store"]}"#),
+    ("no store answered", r#"{"verified_count":0,"census_baseline":0,"census_date":"2026-12-28","last_swept":"2026-12-30T02:12:00+00:00","new_this_sweep":[],"sightings":[],"errors":{"Steam":"x","itch.io":"x","App Store":"x"},"stores_checked":[]}"#),
+    ("a wrong sighting", r#"{"verified_count":9999,"census_baseline":9999,"census_date":"2026-12-28","last_swept":"2026-12-30T02:12:00+00:00","new_this_sweep":[],"sightings":[{"title":"Test Protocol","platform":"itch.io","url":"https://example.itch.io/test","first_seen":"2026-12-30T02:12:00+00:00"}],"errors":{},"stores_checked":["itch.io"]}"#),
+]
+
+// A page without its sweep section, which is the only part a sweep may change.
+pub fn without_sweep(html: str) -> str {
+    let from = html.find("<section class=\"section\" id=\"sweep\"") ?? return html.clone()
+    let to = html.find_from("</section>", from) ?? return html.clone()
+    "${html[0..from]}${html[to..html.len()]}"
+}
+
+// Builds the site once for each bad sweep and names every file that differs outside the sweep section.
+pub fn check_sweeps(root: str) -> Vec<str> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad, Missing } {
+    let good = build(root, "")?
+    let wrong = Vec.new<str>()
+    for (name, sweep) in BAD_SWEEPS {
+        let d = load(root)?
+        d.sweep = std.json.Value.parse(sweep)?
+        let pages = pages_from(d, root, "")?
+        for i in 0..good.len() {
+            if without_sweep(good[i].text) != without_sweep(pages[i].text) { wrong.push("${good[i].file} changed with: $name") }
+        }
+    }
+    move wrong
+}
+
 pub fn main() -> u8 {
     provide { std.sys.Host } {
         let args = std.os.args()
         let root = "."
         let archive = ""
+        let check = ""
         let i: u64 = 0
         while i + 1 < args.len() {
             if args[i] == "--root" { root = args[i + 1].clone() }
             if args[i] == "--archive" { archive = args[i + 1].clone() }
+            if args[i] == "--check" { check = args[i + 1].clone() }
             i += 2
         }
         try {
+            if check == "sweeps" {
+                let wrong = check_sweeps(root)?
+                for w in wrong { std.sys.Stdio.eprintln(w) }
+                std.sys.Stdio.write_out("${BAD_SWEEPS.len()} bad sweeps tried, ${wrong.len()} changes outside the sweep section.\n")?
+                return if wrong.len() == 0 { 0 } else { 1 }
+            }
             let pages = build(root, archive)?
             if !archive.is_empty() {
                 std.sys.Fs.make_dir_all("$root/$archive")?

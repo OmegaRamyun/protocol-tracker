@@ -92,3 +92,28 @@ test "only the space between the marks changes in an archived page" {
     let html = "<body><!-- versions -->old<!-- /versions --><p>1,076</p>"
     assert refresh_strip(html, "new")? == "<body><!-- versions -->new<!-- /versions --><p>1,076</p>"
 }
+
+const FEW_ROWS: str = "store,page_says,mesmer_text_score,mesmer_cover_score,estimate_by_eye\nitch.io,declares AI,0.9,0.9,\nitch.io,says nothing,0.9,0.9,looks machine-made\nitch.io,says nothing,0.9,0.9,unsure\nitch.io,says nothing,0.8,0.7,\nitch.io,says nothing,0.8,0.7,\nitch.io,says nothing,0.1,,\nSteam,says nothing,,0.9,\n"
+
+test "games nobody looked at follow the ones in their group" {
+    let c = rows_check(Table.parse(FEW_ROWS))?
+    assert c.all == 6
+    assert c.yes == 1
+    assert c.looked == 2
+    assert c.eye == 1
+    // One declared, one that looks it, and half of the two like them. The low-scoring one adds nothing.
+    assert fixed(c.low, 1) == "3.0"
+    assert fixed(c.high, 1) == "5.0"
+}
+
+test "a store that wasn't read is named" {
+    let when = "December 28, 2026 at 2:12 p.m. UTC"
+    assert sweep_line(["Steam", "itch.io", "App Store"].to_vec(), Vec.new<str>(), when) == "Steam, itch.io and the App Store were last searched on $when."
+    assert sweep_line(["Steam", "App Store"].to_vec(), ["itch.io"].to_vec(), when).contains("tch.io couldn&rsquo;t be read that time")
+    assert sweep_line(Vec.new<str>(), SWEPT.to_vec(), when) == "The last search, on $when, couldn&rsquo;t read any store."
+}
+
+test "only the sweep section is left out of the comparison" {
+    let page = "<p>2,193</p><section class=\"section\" id=\"sweep\" x>new</section><p>end</p>"
+    assert without_sweep(page) == "<p>2,193</p></section><p>end</p>"
+}

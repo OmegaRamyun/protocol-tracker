@@ -4,7 +4,7 @@
   "date": "2026-12-29",
   "title": "Census Protocol 3: Disclosed Is the Floor",
   "canonical_url": "https://omegaramyun.github.io/protocol-tracker/v3.html",
-  "summary": "2,193 games with Protocol in the title. V1 1,076; V2 2,184 after itch recount found 1,118 missed; V3 adds disclosure floors, detector evidence, manual judging, and estimate bands.",
+  "summary": "2,193 games with Protocol in the title. V1 1,076; V2 2,184 after a recount added 1,118 (1,113 on itch.io, 5 on Steam); V3 adds disclosure floors, detector scores, estimates by eye, and an estimate band judged by eye.",
   "headline": {
     "census_total": 2193,
     "steam_disclosed_pct": 38.6,
@@ -13,14 +13,16 @@
       55,
       65
     ],
-    "steam_floor_plus_judged_machine_pct": 51.7
+    "steam_disclosed_or_looks_machine_made_pct": 51.7
   },
   "statistics": {
     "census": {
       "total": 2193,
       "v2_total": 2184,
       "v1_total": 1076,
-      "itch_recount_found": 1118,
+      "added_in_v2_recount": 1118,
+      "added_in_v2_recount_itch": 1113,
+      "added_in_v2_recount_steam": 5,
       "date": "2026-12-29"
     },
     "disclosure": {
@@ -87,32 +89,33 @@
     "manual_judging": {
       "itch_borderline": {
         "n": 280,
-        "machine": 169,
+        "looks_machine_made": 169,
         "unsure": 105,
-        "human": 6
+        "looks_human_made": 6
       },
       "steam_silent_all": {
         "n": 240,
-        "machine": 51,
+        "looks_machine_made": 51,
         "unsure": 189,
-        "human": 0,
-        "pre2023_machine_calls": 0
+        "looks_human_made": 0,
+        "pre2023_looks_machine_made": 0
       }
     },
     "estimate_band": {
+      "itch_basis": "judged by eye",
       "itch_machine_involved_pct": [
         55,
         65
       ],
       "steam_disclosed_floor_pct": 38.6,
-      "steam_floor_plus_judged_machine_pct": 51.7
+      "steam_disclosed_or_looks_machine_made_pct": 51.7
     },
     "caveats": [
-      "Scores are evidence, not verdicts",
+      "Scores and estimates by eye are evidence, not verdicts",
       "Mesmer image ~38% artwork FPR",
       "Store assets editable post-release",
       "Denominators differ per lane",
-      "itch pre-2023 machine calls stand; Steam pre-2023 controls protected, 0 machine calls"
+      "Nine itch.io games from before 2023 were estimated by eye to look machine-made; no Steam game from before 2023 was"
     ]
   },
   "cohort_cliff_median_p_flag": {
@@ -242,16 +245,16 @@
       "noai_all_high": 34
     },
     "itch_outcomes": {
-      "noai_all_high_machine": "32/34",
-      "silent_flagged_machine": "74/109",
-      "disclosed_reads_human_machine": "34/34"
+      "noai_all_high_looks_machine_made": "32/34",
+      "silent_flagged_looks_machine_made": "74/109",
+      "disclosed_reads_human_looks_machine_made": "34/34"
     },
     "steam_silent_all": {
       "n": 240,
-      "machine": 51,
+      "looks_machine_made": 51,
       "unsure": 189,
-      "human": 0,
-      "pre2023_machine_calls": 0
+      "looks_human_made": 0,
+      "pre2023_looks_machine_made": 0
     }
   },
   "methods": {
@@ -266,16 +269,16 @@
       "raiw": "wiltodelta/raiw-source-classify 0.13.2 Apache-2.0 local CPU ONNX weights v12; itch 1266/1354 usable, 88 below 256px gate unscored; Steam capsules 2x Lanczos upscaled (caveat)",
       "mesmer_image": "mesmertech/mesmer-ai-image-detector CC-BY-NC-SA GPU; itch 1354/1354, Steam 391/391; ~38% artwork FPR, comparative splits only"
     },
-    "judging_protocol": "One human judge, cover+scores+link, machine/unsure/human. itch 280 borderline calibration sample (34 all-high,99 text-high/img-low,4 text-low/img-high,109 silent flagged,34 disclosed-reads-human), rates not extrapolated. Steam full silent population 240. Steam pre-2023 machine calls 0 (control); itch pre-2023 9 stand (covers replaceable).",
-    "estimate_band_construction": "Steam arithmetic: (151 disclosed+51 judged machine)/391=51.7%, unsure counted not-machine. itch judgement range 55-65%: disclosed 36.2% plus flagged silent/no-AI at judging-confirmed rates; range because sample borderline-selected.",
+    "judging_protocol": "One person's estimate from cover+scores+link: looks machine-made / unsure / looks human-made. itch 280 borderline calibration sample (34 all-high,99 text-high/img-low,4 text-low/img-high,109 silent flagged,34 disclosed-reads-human), rates not extrapolated. Steam full silent population 240. Steam pre-2023 machine calls 0 (control); itch pre-2023 9 stand (covers replaceable).",
+    "estimate_band_construction": "Steam arithmetic: (151 disclosed+51 that look machine-made by eye)/391=51.7%, unsure counted not-machine. itch 55-65% is judged by eye, not measured: disclosed 36.2% plus flagged silent/no-AI at judging-confirmed rates; range because sample borderline-selected.",
     "reproducibility": "census.csv/json plus per-lane result files and judging queues retained; open instruments named; store pages editable so replication decays."
   },
   "caveats": [
-    "Scores are evidence, not verdicts",
+    "Scores and estimates by eye are evidence, not verdicts",
     "Mesmer image ~38% artwork FPR",
     "Store assets editable post-release",
     "Denominators differ per lane",
-    "itch pre-2023 machine calls stand; Steam pre-2023 controls protected, 0 machine calls",
+    "Nine itch.io games from before 2023 were estimated by eye to look machine-made; no Steam game from before 2023 was",
     "Short/non-English copy excluded; ESL false positives known.",
     "Humanizers beat open detectors; no flag is not proof of human origin.",
     "~200 Game Jolt/App Store/Google Play/GOG/eShop rows excluded from disclosure rates (no verified field).",
@@ -290,11 +293,11 @@
     ],
     "poster_subjects": [
       "The count",
-      "The estimate band",
+      "The estimate band, judged by eye",
       "The copy cliff + judging",
       "The lady doth Protocol too much"
     ],
-    "poster_presentation": "download links at bottom of v3.html, not inline",
+    "poster_presentation": "download links at the bottom of the front page, not inline",
     "poster_sizes_kb": [
       611,
       273,
@@ -311,7 +314,8 @@
     "Mesmer text results (itch results5, Steam detector run)",
     "Mesmer image results (itch results6, Steam results7)",
     "RAIW result files and summaries",
-    "Manual judging queues (itch 280 borderline, Steam 240 silent)"
+    "Estimates by eye (itch 280 borderline, Steam 240 silent)",
+    "docs/per-game-rows.csv and .json (what each detector scored each game, and the 280 itch estimates by eye; no covers or descriptions)"
   ],
-  "redesign_notes": "All numbers on v3.html come from this file. Keep evidence-not-verdicts caveat with any detector figure. Pink/black poster palette; site form aesthetic is rose ink on white with blue pen."
+  "redesign_notes": "The site is built from this file by generator/. Keep evidence-not-verdicts caveat with any detector figure. Pink/black poster palette; site form aesthetic is rose ink on white with blue pen."
 }

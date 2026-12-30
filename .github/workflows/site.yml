@@ -41,6 +41,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # A failed sweep may only change the sweep section. If it could change anything else, stop here.
+          ./generator/census-gen --check sweeps
           # If main moves while this runs, start again from the new main.
           for attempt in 1 2 3; do
             ./generator/census-gen
