@@ -153,7 +153,7 @@
     const link = document.createElement('a');
     link.href = `?q=${encodeURIComponent(word)}#explorer`;
     if (same) {
-      link.textContent = near === 1 ? 'See it' : `See all ${fmt.format(near)} with “${word}”`;
+      link.textContent = near === 1 ? 'See it' : near === same ? 'See them' : `See all ${fmt.format(near)} with “${word}”`;
       answer.replaceChildren(same === 1 ? `Taken. ${name} already exists. ` : `Taken. There are ${fmt.format(same)} games called ${name}. `, link);
     } else if (near) {
       link.textContent = near === 1 ? 'See the one that’s close' : `See ${fmt.format(near)} that are close`;
