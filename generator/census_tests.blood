@@ -89,7 +89,7 @@ test "only the space between the marks changes in an archived page" {
 const FEW_ROWS: str = "store,year,page_says,mesmer_text_score,mesmer_cover_score,estimate_by_eye\nitch.io,2026,declares AI,0.9,0.9,\nitch.io,2025,says nothing,0.9,0.9,looks machine-made\nitch.io,2026,says nothing,0.9,0.9,unsure\nitch.io,2026,says nothing,0.8,0.7,\nitch.io,2025,says nothing,0.8,0.7,\nitch.io,2026,says nothing,0.1,,\nSteam,2026,says nothing,,0.9,\n"
 
 test "games nobody looked at follow the ones in their group" {
-    let c = rows_check(Table.parse(FEW_ROWS), "2026")?
+    let c = rows_check(Table.parse(FEW_ROWS), "2026", "")?
     assert c.all == 6
     assert c.yes == 1
     assert c.looked == 2
@@ -102,6 +102,24 @@ test "games nobody looked at follow the ones in their group" {
     assert c.year.yes == 1
     assert fixed(c.year.low, 1) == "1.5"
     assert fixed(c.year.high, 1) == "3.0"
+    // Two games took their group's share, and the low-scoring one had nobody to follow.
+    assert c.applied == 2
+    assert c.untouched == 1
+}
+
+const FLAGGED_ROWS: str = "store,year,page_says,mesmer_text_score,mesmer_cover_score,estimate_by_eye,raiw_cover_flagged\nitch.io,2026,says nothing,0.9,0.9,looks machine-made,True\nitch.io,2026,says nothing,0.9,0.9,unsure,False\nitch.io,2026,says nothing,0.9,0.9,,False\n"
+
+test "a third detector can sort the groups further" {
+    let t = Table.parse(FLAGGED_ROWS)
+    assert fixed(rows_check(t, "2026", "")?.low, 1) == "1.5"
+    // The game nobody looked at now follows only the unflagged one.
+    assert fixed(rows_check(t, "2026", "raiw_cover_flagged")?.low, 1) == "1.0"
+}
+
+test "a share counts only the games that have a score" {
+    let s = high_share(Table.parse(FEW_ROWS), "mesmer_cover_score", "says nothing", 2026, 2026)?
+    assert s.yes == 2
+    assert s.all == 2
 }
 
 test "days are counted from January 1" {

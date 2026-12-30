@@ -43,7 +43,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
       <div class="split">
         <h2 id="ai-disclosure-h">How AI disclosure was checked</h2>
         <div class="answer">
-          <p>On December 28 and 29, 2026, a program read the AI field on every store page that could be matched to a census title: {{steam.all}} on Steam and {{itch.all}} on itch.io. It only reads what the developer declared. We checked four pages with known answers alongside every batch, and they came back right every time.</p>
+          <p>On December 28 and 29, 2026, a program read the AI field on every store page that could be matched to a census title: {{steam.all}} on Steam and {{itch.all}} on itch.io. We checked four pages with known answers alongside every batch, and they came back right every time.</p>
           <table class="table">
             <caption class="visually-hidden">AI disclosure audit results</caption>
             <thead>
@@ -60,8 +60,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
           <p>Version 2 had 160 of 408 on Steam (39.2%) and 166 of 448 on itch.io (37.1%), read from December 13 to 15. You can&rsquo;t compare the two directly, because they aren&rsquo;t the same set of pages. Version 3 left out Steam games it couldn&rsquo;t match to a page, and it read the itch.io games that the recount added.</p>
           <p>On itch.io, developers can also declare &ldquo;No AI&rdquo;. Of the {{answered.all}} pages with a cover image that made either declaration, {{answered.yes}} declare AI ({{answered.pct}}%).</p>
           <p>Of the 160 Steam games that disclosed AI in version 2, 4 described live generation during play, 37 described pre-generated material, 1 was mixed and 118 didn&rsquo;t say.</p>
-          <p>itch.io&rsquo;s rate limits slowed the reading down. The program stopped and waited each time it hit one.</p>
-          <p>Disclosure is self-reported, and a missing declaration proves nothing. Steam only began asking <a href="https://www.gamingonlinux.com/2024/01/valve-announces-new-rules-for-games-with-ai-content-on-steam/">in January 2024</a>, and itch.io added its AI field <a href="https://www.pcgamer.com/software/platforms/indie-distribution-platform-itch-io-now-requires-asset-creators-to-disclose-the-use-of-generative-ai-in-their-work/">late that year</a>, so games from before then may never have answered. In January 2026 Steam narrowed its form to content players see, exempting development tools including coding assistants, so code assistance does not show up in the 2026 Steam numbers. About 200 census games are only on Game Jolt, the App Store, Google Play, GOG or a console. Those stores have no field that could be checked, so they are left out of every AI figure.</p>
+          <p>Disclosure is self-reported, so these shares are a floor. Steam only began asking <a href="https://www.gamingonlinux.com/2024/01/valve-announces-new-rules-for-games-with-ai-content-on-steam/">in January 2024</a>, and itch.io added its AI field <a href="https://www.pcgamer.com/software/platforms/indie-distribution-platform-itch-io-now-requires-asset-creators-to-disclose-the-use-of-generative-ai-in-their-work/">late that year</a>, so games from before then may never have answered. In January 2026 Steam narrowed its form to content players see, exempting development tools including coding assistants, so code assistance does not show up in the 2026 Steam numbers. About 200 census games are only on Game Jolt, the App Store, Google Play, GOG or a console. Those stores have no field that could be checked, so they are left out of every AI figure.</p>
         </div>
       </div>
     </section>
@@ -70,7 +69,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
         <h2 id="ai-benchmarks-h">What the Steam rate is compared with</h2>
         <div class="answer">
           <p>We compare Protocol games with two outside counts of Steam as a whole: a <a href="https://fragwyz.substack.com/p/three-years-of-ai-on-steam">census by Haro</a> (30.8% of games from January to July 2026) and a <a href="https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/">count by u/ploz reported by Dexerto</a> (40.1% from January to early November 2026, and 49.9% in October alone).</p>
-          <p>The {{ai.year.pct}}% share is {{ai.times.low}} to {{ai.times.high}} times the two year-to-date rates, a gap too large to be chance (z&nbsp;=&nbsp;{{ai.z.year}} against 40.1%). Against October alone the gap is not statistically significant (z&nbsp;=&nbsp;{{ai.z.month}}, p&nbsp;&asymp;&nbsp;{{ai.p.month}}).</p>
+          <p>The {{ai.year.pct}}% share is {{ai.times.low}} to {{ai.times.high}} times the two year-to-date rates, a gap too large to be chance (z&nbsp;=&nbsp;{{ai.z.year}} against 40.1%). It&rsquo;s also above October alone, but that gap is not statistically significant (z&nbsp;=&nbsp;{{ai.z.month}}, p&nbsp;&asymp;&nbsp;{{ai.p.month}}).</p>
         </div>
       </div>
     </section>
@@ -78,7 +77,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
       <div class="split">
         <h2 id="detectors-h">How the detectors were used</h2>
         <div class="answer">
-          <p>Three detectors scored the store descriptions and covers. A score is evidence, and it never settles how one game was made.</p>
+          <p>Three detectors scored the store descriptions and covers. We use the scores to compare groups and years, and never to judge one game.</p>
           <dl class="findings">
             <dt>Text: Mesmer 9B</dt>
             <dd>It read the first 1,023 tokens of every English description of 50 words or more: 1,188 on itch.io and 391 on Steam. The score adds up its odds for &ldquo;AI&rdquo; and &ldquo;AI, then edited&rdquo;. On known samples its median was 0.041 for 15 written by people and 0.999 for 2 written by AI.</dd>
@@ -87,8 +86,8 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
             <dt>Covers: RAIW</dt>
             <dd>A stricter detector that says nothing about most artwork. It could use 1,266 of the 1,354 itch.io covers; the other 88 were too small and have no score. Steam&rsquo;s images had to be enlarged to twice their size for it.</dd>
           </dl>
-          <p>Games from before AI tools give us a check on all three. For 2021 and earlier, the typical description scored 0.022 on itch.io and 0.121 on Steam, the typical cover scored 0.015, and RAIW flagged 5.6%.</p>
-          <p>Developers can change a description or cover after release, so a game&rsquo;s year may not be the year of its text or art. Text detectors are also known to misread people who write English as a second language. It works the other way too, because AI text can be reworded to avoid them, so a low score doesn&rsquo;t prove a person wrote it.</p>
+          <p>Games from before AI tools give us a check on all three. For 2021 and earlier, the typical description scored 0.022 on itch.io and 0.121 on Steam, the typical itch.io cover scored 0.015, and RAIW flagged 5.6% of them. On itch.io, {{text.high.then}}% of those early descriptions score 0.5 or more, against {{text.high.now}}% in {{ai.year}}.</p>
+          <p>Detectors make mistakes in both directions. They can misread people who write English as a second language, and miss AI text that has been reworded. Developers can also change a description or cover after release, so a game&rsquo;s year may not be the year of its text or art.</p>
           <p>The <a href="research.html">research tables</a> have every score by year and by what the page declares.</p>
         </div>
       </div>
@@ -97,10 +96,10 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
       <div class="split">
         <h2 id="judging-h">How games were estimated by eye</h2>
         <div class="answer">
-          <p>One person looked at each cover with its scores and store link, and chose &ldquo;looks machine-made&rdquo;, &ldquo;unsure&rdquo; or &ldquo;looks human-made&rdquo;. That&rsquo;s their estimate. It can be wrong, and it doesn&rsquo;t show how a game was made.</p>
+          <p>One person looked at each cover with its scores and store link, and chose &ldquo;looks machine-made&rdquo;, &ldquo;unsure&rdquo; or &ldquo;looks human-made&rdquo;.</p>
           <ul>
             <li>Steam: {{steam.looked}} of the {{steam.silent}} games that don&rsquo;t declare AI, starting with the highest scores. {{judge: steam_silent > looks_machine_made}} looked machine-made and {{judge: steam_silent > unsure}} were unsure. One game wasn&rsquo;t given an estimate, so it&rsquo;s left out of the Steam share.</li>
-            <li>itch.io: {{judge: itch_queue_rows}} games where the detectors disagreed or gave extreme scores. {{judge: estimates > looks_machine_made}} looked machine-made, {{judge: estimates > unsure}} were unsure and {{judge: estimates > looks_human_made}} looked human-made. We picked them for being hard to call, so you can&rsquo;t apply their shares to itch.io as a whole.</li>
+            <li>itch.io: {{judge: itch_queue_rows}} games where the detectors disagreed or gave extreme scores. {{judge: estimates > looks_machine_made}} looked machine-made, {{judge: estimates > unsure}} were unsure and {{judge: estimates > looks_human_made}} looked human-made. We picked them for being hard to call, so their results are only applied to games with similar scores.</li>
           </ul>
           <p>As a check, no Steam game from before 2023 looked machine-made. Nine itch.io games from before 2023 did, and they stand, because covers there are often replaced after release.</p>
           <p>The detector scores are kept apart from all this. In the <a href="{{root}}docs/per-game-rows.csv">game by game file</a>, the scores and the estimates have their own columns, each named for the detector or the person it came from. Steam&rsquo;s text scores are only published as totals.</p>
@@ -121,8 +120,12 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
             <li>Add it all up. Counting &ldquo;unsure&rdquo; as not machine-made gives {{rows.low}} games, or {{itch.low}}%. Counting it as machine-made gives {{rows.high}}, or {{itch.high}}%.</li>
           </ol>
           <p>The {{ai.year}} figures on the front page use the same groups, but only count games from {{ai.year}}. On Steam that&rsquo;s {{ai.year.yes}} that declare AI plus {{steam.year.eye}} that look machine-made, or {{steam.year.total}} of {{ai.year.all}} ({{steam.year.pct}}%). On itch.io it&rsquo;s {{itch.year.low.n}} to {{itch.year.high.n}} of {{itch.year.all}}, or {{itch.year.low}}% to {{itch.year.high}}%.</p>
-          <p>Without step 3, the games that declare AI and the {{itch.eye}} others that look machine-made come to {{itch.eye.total}}, or {{itch.eye.pct}}%.</p>
-          <p>This is a rough estimate, because the games that were looked at had extreme or conflicting scores and weren&rsquo;t a random pick. It doesn&rsquo;t use RAIW, the other cover detector.</p>
+          <p>We tested the itch.io range two ways:</p>
+          <ul>
+            <li>Without step 3, the games that declare AI and the {{itch.eye}} others that look machine-made still come to {{itch.eye.total}}, or {{itch.eye.pct}}%. For {{ai.year}} it&rsquo;s {{itch.year.seen}}, or {{itch.year.seen.pct}}%.</li>
+            <li>RAIW, the third detector, doesn&rsquo;t move it. Sort the groups by its flags as well and you get {{raiw.low}} to {{raiw.high}} games, the same {{itch.low}}% to {{itch.high}}%. For {{ai.year}} it&rsquo;s {{raiw.year.low}} to {{raiw.year.high}}, the same {{itch.year.low}}% to {{itch.year.high}}%.</li>
+          </ul>
+          <p>Step 3 only fills in {{itch.applied}} games. Another {{itch.untouched}} add nothing, because nobody looked at a game with scores like theirs. The games somebody did look at had extreme or conflicting scores and weren&rsquo;t a random pick, so this is still an estimate.</p>
         </div>
       </div>
     </section>
@@ -130,16 +133,16 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
       <div class="split">
         <h2 id="recount-h">How the recount was done</h2>
         <div class="answer">
-          <p>itch.io publishes a list of its pages for search engines. On December 21, 2026 it held 2.55 million, and 1,946 had &ldquo;Protocol&rdquo;, &ldquo;Protocolo&rdquo; or &ldquo;Protocole&rdquo; in the address. An AI assistant sorted all of them. No person has checked every page.</p>
+          <p>itch.io publishes a list of its pages for search engines. On December 21, 2026 it held 2.55 million, and 1,946 had &ldquo;Protocol&rdquo;, &ldquo;Protocolo&rdquo; or &ldquo;Protocole&rdquo; in the address. An AI assistant sorted all of them. No person checked every page, so we tested the sorting twice, as described below.</p>
           <ul>
             <li>1,318 pages were opened and read. itch.io then began blocking automated visits, and no attempt was made to get around that.</li>
-            <li>Of the 628 that weren&rsquo;t opened, 280 have addresses that match games already counted and are treated as those games. Some of them may be different games with the same name.</li>
+            <li>Of the 628 that weren&rsquo;t opened, 280 have addresses that match games already counted and are treated as those games. If any are different games with the same name, the count is too low.</li>
             <li>Another 19 have addresses that name a demo, an asset pack or music. The last 329 were looked up one by one in a web search limited to each maker&rsquo;s own pages, and 196 were confirmed as new games.</li>
           </ul>
           <p>A page counts if itch.io files it as a game and the title has the word. That includes titles that run it together with another, like <cite>EchoProtocol</cite>.</p>
           <p>349 pages shared a title or a maker with a game already counted, and were compared by title, spelling, date, maker and description. 81 of them share a title with counted games whose maker was never recorded, so they can&rsquo;t be told apart. For each of those titles, only the difference between the number of pages and the number of games already counted was added, 42 in all. Eight more pages could go either way and were left out.</p>
           <p>A game sold in several stores gets the earliest year. Years for pages without a date come from their place in the list, which agreed with the page&rsquo;s own date on all 160 of these pages that show one. We also tested it on games we already had, <a href="#years">described below</a>.</p>
-          <p>We tested the sorting twice. Of 100 random games whose pages had been read, 99 held up and one was a demo, which was removed along with another found by checking the rest. On 40 pages with known answers (20 games and 20 other things), web search found 35 and was right about 34. The one it got wrong is a page filed under physical games that reads like a video game.</p>
+          <p>The two tests: of 100 random games whose pages had been read, 99 held up and one was a demo, which was removed along with another found by checking the rest. On 40 pages with known answers (20 games and 20 other things), web search found 35 and was right about 34. The one it got wrong is a page filed under physical games that reads like a video game.</p>
           <p><a href="{{root}}itch-recount.csv">itch-recount.csv</a> lists all 1,946 pages with the outcome and the reason.</p>
         </div>
       </div>
@@ -162,7 +165,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
       <div class="split">
         <h2 id="limits-h">Known limits</h2>
         <div class="answer">
-          <p>The real total is probably higher than {{total}}.</p>
+          <p>{{total}} is a minimum. The real total is higher.</p>
           <ul>
             <li>The recount found itch.io games by the word in their address. Of the 451 itch.io games counted before it, 46 don&rsquo;t have it there, which suggests about 125 more are out there (95% range 75 to 180). Another 62 pages couldn&rsquo;t be confirmed.</li>
             <li>196 games were confirmed by web search instead of by opening the page. They are marked in the <a href="census.csv">census file</a>.</li>

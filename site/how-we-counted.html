@@ -35,7 +35,7 @@ type: article
 <h2 id="start">1. It started with a mustache</h2>
 <p>On {{stats: mustache_protocol > live_date | date}}, Google released <cite>{{stats: mustache_protocol > title}}</cite>, a retro side-scroller starring {{stats: mustache_protocol > star}}. A rogue CGI agent is erasing every mustache on the planet, and you chase it. Google built the game with {{stats: mustache_protocol > built_with}}. Until November 30, every play gave ${{stats: mustache_protocol > donation_per_play_usd}} to {{stats: mustache_protocol > cause}}, up to ${{stats: mustache_protocol > donation_cap_usd | int}}.</p>
 <p>The name looked familiar. There seemed to be a lot of games called Something Protocol, so four days later we counted them. We expected a few dozen and found {{stats: baseline > count | int}}.</p>
-<p>We haven&rsquo;t found anyone saying who picked the name <cite>{{stats: mustache_protocol > title}}</cite>. It could have been Cavill, Google&rsquo;s team or an AI tool. This census can&rsquo;t answer that. It can show how crowded the shelf was when the game arrived.</p>
+<p>We found no record of who picked the name, whether that was Cavill, Google&rsquo;s team or an AI tool. What we can show is how crowded the shelf was when the game arrived.</p>
 
 <h2 id="rules">2. What counts</h2>
 <p>A game counts if it&rsquo;s a base game with &ldquo;Protocol&rdquo; in the title, in any capitalization. &ldquo;Protocolo&rdquo; and &ldquo;Protocole&rdquo; count too. So do titles that run the word into another, like <cite>EchoProtocol</cite>.</p>
@@ -49,15 +49,14 @@ type: article
 
 <h2 id="recount">4. The recount</h2>
 <p>The first count missed a lot. itch.io&rsquo;s search stops at 54 results, however many games match.</p>
-<p>itch.io also publishes a list of its pages for search engines. On December 21 it held 2.55 million pages, and 1,946 of them had the word in their address. An AI assistant sorted all 1,946. No person has checked every one.</p>
+<p>itch.io also publishes a list of its pages for search engines. On December 21 it held 2.55 million pages, and 1,946 of them had the word in their address. An AI assistant sorted all 1,946. No person checked every one, so we tested its work on 100 random games whose pages had been read. Ninety-nine held up. The other was a demo, so we removed it and checked the rest for more, which turned up one other.</p>
 <ul>
 <li>We opened and read 1,318 pages. Then itch.io began blocking automated visits, and we didn&rsquo;t try to get around that.</li>
-<li>Of the 628 left, 280 had addresses that matched games we&rsquo;d already counted, so we treated them as those games. A few may be different games with the same name.</li>
+<li>Of the 628 left, 280 had addresses that matched games we&rsquo;d already counted, so we treated them as those games. If any are different games with the same name, our count is too low.</li>
 <li>Another 19 had addresses that named a demo, an asset pack or music.</li>
 <li>We looked up the last 329 one at a time with a web search limited to each maker&rsquo;s own pages. That confirmed 196 new games.</li>
 </ul>
 <p>The recount added {{v3: statistics > census > added_in_v2_recount_itch | int}} games on itch.io and {{v3: statistics > census > added_in_v2_recount_steam}} on Steam. We merged 13 pairs that turned out to be one game, removed a book and split one entry that had joined two games. The total became 2,184.</p>
-<p>We tested the sorting on 100 random games whose pages had been read. Ninety-nine held up. The other was a demo, so we removed it and checked the rest for more, which turned up one other.</p>
 <p>By December 28, store searches had found nine more. That makes {{total}}. The count doubled because we looked harder, and most of what we added was already online in November.</p>
 
 <h2 id="years">5. Finding the years</h2>
@@ -68,7 +67,7 @@ type: article
 
 <h2 id="flood">6. Checking the flood</h2>
 <p>From 2010 to 2020, {{flood.old}} Protocol games came out. In {{ai.year}} it was {{flood.now}}, or about {{flood.pace}} a day.</p>
-<p>That could just mean more games of every kind. So we took itch.io&rsquo;s page list and worked out how many of every 10,000 new pages had the word in their address each year. If the word were only growing along with the site, that number would stay flat. It went from {{rate.before}} in 2024 to {{rate.now}} in 2026.</p>
+<p>That could just mean more games of every kind. So we took itch.io&rsquo;s page list and worked out how many of every 10,000 new pages had the word in their address each year. If the word were only growing along with the site, that number would stay flat. It went from {{rate.before}} in 2024 to {{rate.now}} in 2026, {{rate.times}} times as many.</p>
 <figure>
 <table class="table bars by-year is-scaleless">
 <caption class="visually-hidden">&ldquo;Protocol&rdquo; pages per 10,000 new itch.io pages</caption>
@@ -80,30 +79,30 @@ type: article
 
 <h2 id="labels">7. Reading the AI labels</h2>
 <p>Steam and itch.io both let developers say whether they used AI. On December 28 and 29, a program read that field on every page we could match to a game in the census: {{steam.all}} on Steam and {{itch.all}} on itch.io. With each batch it also read four pages whose answers we knew, and it got them right every time.</p>
-<p>In {{ai.year}}, {{ai.year.yes}} of the {{ai.year.all}} Steam games declare AI ({{ai.year.pct}}%), and so do {{itch.year.yes}} of the {{itch.year.all}} itch.io pages ({{itch.year.pct}}%). Across every year it&rsquo;s {{steam.pct}}% and {{itch.pct}}%. Those totals are lower because they include years before AI tools were common, games with no release year and games that aren&rsquo;t out yet.</p>
-<p>The label is the developer&rsquo;s own word, and a page without one proves nothing. Steam only began asking in January 2024 and itch.io late that year, so older games may never have answered. In January 2026 Steam also stopped asking about development tools such as coding assistants.</p>
+<p>In {{ai.year}}, {{ai.year.yes}} of the {{ai.year.all}} Steam games declare AI ({{ai.year.pct}}%), and so do {{itch.year.yes}} of the {{itch.year.all}} itch.io pages ({{itch.year.pct}}%). Across every year it&rsquo;s {{steam.pct}}% and {{itch.pct}}%. Those totals are lower because they mix in older, undated and unreleased games.</p>
+<p>The label is the developer&rsquo;s own word, so we treat these shares as a floor. In January 2026 Steam stopped asking about development tools such as coding assistants, so a 2026 game that only used those doesn&rsquo;t show up at all. Steam only began asking in January 2024 and itch.io late that year, so older games may never have answered.</p>
 <p>About 200 games are only on stores with no AI field we could check. They&rsquo;re left out of every AI figure.</p>
 
 <h2 id="detectors">8. Running the detectors</h2>
-<p>Next we wanted to know about the games that don&rsquo;t declare AI. We used three detectors. Each gives a score, and a score never settles how one game was made.</p>
+<p>Next we wanted to know about the games that don&rsquo;t declare AI. We used three detectors.</p>
 <ul>
 <li>Mesmer 9B read the store descriptions: 1,188 on itch.io and 391 on Steam, all in English and at least 50 words long.</li>
 <li>Mesmer image scored 1,354 itch.io covers and 391 from Steam. It&rsquo;s known to flag about 38% of human paintings, so we only compare groups with each other.</li>
-<li>RAIW, a stricter cover detector, could use 1,266 of the itch.io covers. The other 88 were too small. Its scores aren&rsquo;t used in the estimates below.</li>
+<li>RAIW, a stricter cover detector, could use 1,266 of the itch.io covers. The other 88 were too small.</li>
 </ul>
-<p>Games from before AI tools give us a check. If the text detector called everything AI, it would call those AI too. The typical description from 2021 or earlier scored 0.022 on itch.io and 0.121 on Steam, where 1 reads as machine-written. In 2026 the typical score is 0.999 on both.</p>
-<p>Detectors still get things wrong. They can misread people who write English as a second language, and they can miss AI text that has been reworded. Developers can also rewrite a description years after release.</p>
+<p>Games from before AI tools give us a check. If the text detector called everything AI, it would call those AI too. It doesn&rsquo;t. The typical description from 2021 or earlier scored 0.022 on itch.io and 0.121 on Steam, where 1 reads as machine-written. In 2026 the typical score is 0.999 on both. The covers moved the same way: Mesmer gave {{cover.high.then}}% of the early itch.io ones a score of 0.5 or more, and {{cover.high.now}}% of the ones from {{ai.year}}.</p>
+<p>Detectors make mistakes in both directions. They can misread people who write English as a second language, and they can miss AI text that has been reworded. {{text.high.then}}% of the itch.io descriptions from 2021 or earlier score 0.5 or more, against {{text.high.now}}% in {{ai.year}}. So we use scores to compare groups and years, and never to judge one game.</p>
 
 <h2 id="by-eye">9. Looking by eye</h2>
-<p>One person then looked at covers, with the detector scores and the store link beside each one. They chose &ldquo;looks machine-made&rdquo;, &ldquo;unsure&rdquo; or &ldquo;looks human-made&rdquo;. That&rsquo;s an estimate, and it can be wrong.</p>
+<p>One person then looked at covers, with the detector scores and the store link beside each one. They chose &ldquo;looks machine-made&rdquo;, &ldquo;unsure&rdquo; or &ldquo;looks human-made&rdquo;.</p>
 <p>On Steam they looked at {{steam.looked}} of the {{steam.silent}} games that don&rsquo;t declare AI. {{judge: steam_silent > looks_machine_made}} looked machine-made and {{judge: steam_silent > unsure}} were unsure. One game wasn&rsquo;t given an estimate, so it&rsquo;s left out of the Steam share.</p>
-<p>On itch.io they looked at {{judge: itch_queue_rows}} games where the detectors disagreed or gave extreme scores. {{judge: estimates > looks_machine_made}} looked machine-made, {{judge: estimates > unsure}} were unsure and {{judge: estimates > looks_human_made}} looked human-made. We picked those games because they were hard to call, so they don&rsquo;t stand for the whole store.</p>
+<p>On itch.io they looked at {{judge: itch_queue_rows}} games where the detectors disagreed or gave extreme scores. {{judge: estimates > looks_machine_made}} looked machine-made, {{judge: estimates > unsure}} were unsure and {{judge: estimates > looks_human_made}} looked human-made. We picked those games because they were hard to call, so we only apply the results to games with similar scores.</p>
 <p>The old games were a check here too. None of the {{steam.pre}} Steam games from before 2023 looked machine-made. Nine itch.io games from those years did. We left them in, because covers there often get replaced after release.</p>
 
 <h2 id="estimates">10. Building the estimates</h2>
 <p>The charts call this the &ldquo;Mesmer + Hand Judgement Estimate&rdquo;. It&rsquo;s the games that declare AI plus the ones that look machine-made.</p>
 <p>On Steam that&rsquo;s a plain sum, because every game but one was looked at. For {{ai.year}} it&rsquo;s {{ai.year.yes}} that declare AI and {{steam.year.eye}} that look machine-made, or {{steam.year.total}} of {{ai.year.all}}. That&rsquo;s {{steam.year.pct}}%. Games marked &ldquo;unsure&rdquo; count as not machine-made.</p>
-<p>On itch.io most games were never looked at, so we had to estimate them:</p>
+<p>On itch.io most games were never looked at, so we extended it:</p>
 <ol>
 <li>Count every game that declares AI.</li>
 <li>Sort the rest into groups. Games go together if their pages say the same thing about AI, and if each of their Mesmer scores, for text and cover, is on the same side of 0.5 or missing.</li>
@@ -111,7 +110,12 @@ type: article
 <li>Apply that share to the games in the group nobody looked at. If nobody looked at any of them, the group adds nothing.</li>
 </ol>
 <p>For {{ai.year}} that gives {{itch.year.low.n}} of {{itch.year.all}} if &ldquo;unsure&rdquo; means not machine-made, and {{itch.year.high.n}} if it means machine-made. So the estimate is a range, {{itch.year.low}}% to {{itch.year.high}}%. Across every year it&rsquo;s {{itch.low}}% to {{itch.high}}%, and {{steam.eye.pct}}% on Steam.</p>
-<p>The itch.io range is rough. The games somebody looked at weren&rsquo;t a random pick, and the range doesn&rsquo;t cover that.</p>
+<p>We tested that range two ways:</p>
+<ul>
+<li>Leave out step 4, and count only the games that declare AI or that looked machine-made to somebody. {{ai.year}} still comes to {{itch.year.seen}} games, or {{itch.year.seen.pct}}%.</li>
+<li>Add RAIW&rsquo;s flags as one more way to sort the groups. The range for {{ai.year}} stays at {{itch.year.low}}% to {{itch.year.high}}%, and the one for every year stays at {{itch.low}}% to {{itch.high}}%.</li>
+</ul>
+<p>Step 4 only fills in {{itch.applied}} games. Another {{itch.untouched}} add nothing, because nobody looked at a game with scores like theirs. The games somebody did look at weren&rsquo;t a random pick, so this is still an estimate.</p>
 
 <h2 id="steam">11. Comparing with Steam</h2>
 <p>A high share only means something next to a baseline. We use a count of all Steam releases by u/ploz, reported by Dexerto. From January to early November 2026, {{ai.all}}% of new Steam games declared AI. For Protocol games it&rsquo;s {{ai.year.pct}}%, which is {{ai.times}} times the rate.</p>
@@ -123,18 +127,18 @@ type: article
 </table>
 <figcaption>Protocol games from {{ai.year}} against all of Steam. Nobody has made an estimate by eye for all of Steam, so only compare the two &ldquo;disclosed&rdquo; bars.</figcaption>
 </figure>
-<p>With only {{ai.year.all}} games, that share has a 95% range of {{ai.year.range}}. The gap to {{ai.all}}% is too large to be chance. But Steam as a whole was climbing all year and reached {{ai.month.pct}}% in October. Protocol games aren&rsquo;t clearly ahead of that month.</p>
+<p>That gap is too large to be chance. Even with only {{ai.year.all}} games, the 95% range is {{ai.year.range}}, all of it above {{ai.all}}%. Steam as a whole climbed during the year and reached {{ai.month.pct}}% in October. Protocol&rsquo;s rate for the year is higher than that month too, though a gap that small could be chance.</p>
 
 <h2 id="other-words">12. Testing other words</h2>
 <p>Maybe every serious-sounding word is having a good year. To test that, we picked 29 words before looking at any yearly numbers and counted Steam releases for each. Fifteen were official words like &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. Fourteen were thriller words like &ldquo;Project&rdquo; and &ldquo;Signal&rdquo;.</p>
-<p>From 2019 to {{race.split}}, Steam released {{race.before}} Protocol games and {{race.official.before}} with any of the fifteen official words. Since 2025 it has released {{race.since}} and {{race.official.since}}. &ldquo;Directive&rdquo; grew just as steeply, but from {{directive.before}} games to {{directive.since}}.</p>
-<p>We&rsquo;d still picked those words ourselves. So on itch.io we counted every word that at least 100 accounts had used in a page address from 2019 to 2024. There were 3,025. We counted accounts instead of pages, so one busy publisher couldn&rsquo;t sway the result. Only five words rose faster than &ldquo;Protocol&rdquo;. It&rsquo;s used at 5 times its old rate, and the typical word didn&rsquo;t rise at all.</p>
+<p>From 2019 to {{race.split}}, Steam released {{race.before}} Protocol games and {{race.official.before}} with any of the fifteen official words. Since 2025 it has released {{race.since}} and {{race.official.since}}, or {{race.official.times}} Protocol games for every one of the rest combined. A few of the fifteen grew as fast, but from almost nothing. &ldquo;Directive&rdquo; went from {{directive.before}} games to {{directive.since}}.</p>
+<p>But we&rsquo;d picked those words ourselves. So on itch.io we counted every word that at least 100 accounts had used in a page address from 2019 to 2024. There were 3,025. We counted accounts instead of pages, so one busy publisher couldn&rsquo;t sway the result. Only five words rose faster than &ldquo;Protocol&rdquo;. It&rsquo;s used at 5 times its old rate, and the typical word didn&rsquo;t rise at all.</p>
 
 <h2 id="limits">13. What this can&rsquo;t show</h2>
 <ul>
-<li>It can&rsquo;t show how any one game was made. A title, a label, a score and a look at the cover are all evidence, and none of them is proof.</li>
-<li>It can&rsquo;t show why people choose the word. AI tools might suggest it. People might be copying each other, or all remembering the same films. The numbers fit more than one story.</li>
-<li>It isn&rsquo;t every Protocol game. About one in ten itch.io games doesn&rsquo;t have the word in its address, which suggests about 125 more are out there. The other stores can&rsquo;t be listed in full.</li>
+<li>It can&rsquo;t show how any one game was made. The labels, the scores and the looks all describe the group.</li>
+<li>It can&rsquo;t show why people choose the word. It does rule out three easy answers. itch.io&rsquo;s growth isn&rsquo;t enough, because the word&rsquo;s share of new pages went up {{rate.times}} times. Games that declare AI aren&rsquo;t enough, because the ones that don&rsquo;t went from {{without.2024}} to {{without.2026}} in two years. And serious-sounding words aren&rsquo;t all doing this.</li>
+<li>It isn&rsquo;t every Protocol game. {{total}} is a minimum. About one in ten itch.io games doesn&rsquo;t have the word in its address, which suggests about 125 more there alone, and the other stores can&rsquo;t be listed in full.</li>
 <li>Some entries are less certain than others. 196 games were confirmed by web search instead of by opening the page, and they&rsquo;re marked in the <a href="census.csv">census file</a>.</li>
 </ul>
 

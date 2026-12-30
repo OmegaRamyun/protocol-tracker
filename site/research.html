@@ -4,7 +4,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
     <header class="doc-head">
       <h1 id="main-heading" tabindex="-1">Research tables</h1>
       <p class="lede">Every result behind version 3, by release year and by what each store page declares.</p>
-      <p>Scores run from 0 (reads human) to 1 (reads machine). A score is only what a detector returned, and it doesn&rsquo;t prove how a game was made. <a href="methodology.html#detectors">How the detectors were used</a></p>
+      <p>Scores run from 0 (reads human) to 1 (reads machine). They&rsquo;re for comparing groups and years, and can&rsquo;t prove how any one game was made. <a href="methodology.html#detectors">How the detectors were used</a></p>
     </header>
 
     <section class="method" id="text" aria-labelledby="text-h">
@@ -44,7 +44,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
         <h2 id="covers-h">Covers, itch.io</h2>
         <div class="answer">
           <p>1,354 covers, scored by Mesmer image. It flags about 38% of human paintings, so compare the groups and ignore the levels.</p>
-          <p>It flags about half the covers of itch.io games that declare AI, and about one in five of the others, whether they say &ldquo;No AI&rdquo; or nothing. A second, stricter detector found the same pattern.</p>
+          <p>It flags about half the covers of itch.io games that declare AI, and about one in five of the others, whether they say &ldquo;No AI&rdquo; or nothing. RAIW, a second and stricter cover detector, found the same pattern.</p>
           <table class="table bars" aria-label="Covers the detector scored 0.5 or more">
             <tbody>
 {{covers.bars}}            </tbody>
@@ -98,7 +98,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
             </table>
           </div>
           <p>On Steam, {{steam.looked}} of the {{steam.silent}} games that don&rsquo;t declare AI: {{judge: steam_silent > looks_machine_made}} look machine-made, {{judge: steam_silent > unsure}} are unsure and none look human-made.</p>
-          <p>With the games that declare AI, that makes {{steam.eye.pct}}% on Steam and {{itch.eye.pct}}% on itch.io, where most games were never looked at. Extending it to them with their Mesmer scores gives {{itch.low}}% to {{itch.high}}%. <a href="methodology.html#estimates">How the estimates were built</a></p>
+          <p>With the games that declare AI, that makes {{steam.eye.pct}}% on Steam and {{itch.eye.pct}}% on itch.io, where most games were never looked at. Extending it to them with their Mesmer scores gives {{itch.low}}% to {{itch.high}}%, and adding RAIW doesn&rsquo;t change that. <a href="methodology.html#estimates">How the estimates were built</a></p>
         </div>
       </div>
     </section>
@@ -110,7 +110,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
             <li><strong>Version 3 results</strong><span class="note">All the figures and methods in one file</span><span class="get"><a href="census-v3.json" aria-label="Version 3 results, JSON">JSON</a></span></li>
             <li><strong>Detector scores</strong><span class="note">The text and cover tables on this page</span><span class="get"><a href="{{root}}docs/detector-aggregates.json" aria-label="Detector scores, JSON">JSON</a></span></li>
             <li><strong>Estimates by eye</strong><span class="note">Totals, by why each game was picked</span><span class="get"><a href="{{root}}docs/judging-summary.json" aria-label="Estimates by eye, JSON">JSON</a></span></li>
-            <li><strong>Game by game</strong><span class="note">What each detector scored {{rows.all}} games, and one person&rsquo;s estimates by eye, with titles and links. A score or an estimate doesn&rsquo;t show how a game was made, and both can be wrong</span><span class="get"><a href="{{root}}docs/per-game-rows.csv" aria-label="Scores and estimates game by game, CSV">CSV</a><a href="{{root}}docs/per-game-rows.json" aria-label="Scores and estimates game by game, JSON">JSON</a></span></li>
+            <li><strong>Game by game</strong><span class="note">What each detector scored {{rows.all}} games, and one person&rsquo;s estimates by eye, with titles and links. These are scores and estimates, not proof</span><span class="get"><a href="{{root}}docs/per-game-rows.csv" aria-label="Scores and estimates game by game, CSV">CSV</a><a href="{{root}}docs/per-game-rows.json" aria-label="Scores and estimates game by game, JSON">JSON</a></span></li>
             <li><strong>Research report</strong><span class="note">The working write-up of version 3</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker/blob/main/docs/census-v3.md" aria-label="Research report on GitHub">GitHub</a></span></li>
             <li><strong>Second cover detector</strong><span class="note">Notes from the RAIW run</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker/blob/main/docs/raiw-summary.md" aria-label="Notes on the second cover detector, on GitHub">GitHub</a></span></li>
             <li><strong>Disclosure checker</strong><span class="note">How the program reads a store page</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker/blob/main/docs/disclosure-readme.md" aria-label="Notes on the disclosure checker, on GitHub">GitHub</a></span></li>

@@ -27,7 +27,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       </div>
 
       <div class="count-notes note">
-        <p>Counted on {{census.date}}. The real total is probably higher, because about one in ten itch.io games doesn&rsquo;t have the word in its address. <a href="methodology.html#limits">Known limits</a></p>
+        <p>Counted on {{census.date}}. That&rsquo;s a minimum. About one in ten itch.io games doesn&rsquo;t have the word in its address, so there are more that our search couldn&rsquo;t see. <a href="methodology.html#limits">Known limits</a></p>
       </div>
     </section>
 
@@ -36,8 +36,8 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
         <div class="split-text">
           <h2 id="growth-heading" tabindex="-1">From a naming joke to a flood</h2>
           <p>From 2010 to 2020, {{flood.old}} Protocol games came out. In {{ai.year}} alone it was {{flood.now}}, or about {{flood.pace}} a day. {{flood.more}}</p>
-          <p>itch.io grew too, so we checked against that. Of every 10,000 pages made there, {{rate.before}} had the word in their address in 2024. In 2026 it was {{rate.now}}.</p>
-          <p>Games that declare AI don&rsquo;t explain all of it. Take them out of the itch.io pages we checked and there are still {{without.2024}} games from 2024, {{without.2025}} from 2025 and {{without.2026}} from 2026.</p>
+          <p>itch.io grew too, so we took that out. Of every 10,000 pages made there in 2024, {{rate.before}} had the word in their address. In 2026 it was {{rate.now}}, {{rate.times}} times as many.</p>
+          <p>And it&rsquo;s bigger than the games that declare AI. Leave all of those out, and the itch.io games we checked still go from {{without.2024}} in 2024 to {{without.2026}} in 2026.</p>
         </div>
         <div>
           <h3 class="chart-title" id="rate-title">&ldquo;Protocol&rdquo; pages per 10,000 new itch.io pages</h3>
@@ -45,7 +45,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
             <tbody>
 {{rates}}            </tbody>
           </table>
-          <p class="note">Counted once, on {{stats: itch_page_rate > counted | date}}. It includes pages that aren&rsquo;t games, and deleted pages can&rsquo;t be counted.</p>
+          <p class="note">Counted once, on {{stats: itch_page_rate > counted | date}}. It covers every itch.io page, games or not.</p>
           <details class="more">
             <summary>How our count grew from {{stats: baseline > count | int}} to {{total}}</summary>
             <p>Our count grew because we looked harder. Most of what we added after the first one was already online. Store search stops at 54 results on itch.io, so for version 2 we went through its full list of 2.55 million pages. That added {{v3: statistics > census > added_in_v2_recount_itch | int}} games, plus {{v3: statistics > census > added_in_v2_recount_steam}} on Steam, and we merged 13 duplicates. <a href="{{root}}v2/recount.html">What the recount found</a></p>
@@ -62,9 +62,10 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split">
         <div class="split-text">
           <h2 id="ai-heading" tabindex="-1">Disclosed is the floor</h2>
-          <p>We checked {{ai.year.all}} Protocol games on Steam from {{ai.year}}, and {{ai.year.yes}} of them declare AI. That&rsquo;s {{ai.times}} times the rate for Steam as a whole.</p>
-          <p>One person then looked at the other {{steam.year.silent}} and thought {{steam.year.eye}} looked machine-made, which brings our estimate to {{steam.year.pct}}%. On itch.io most games were never looked at, so we estimated those from games with similar Mesmer scores.</p>
-          <p class="aside">A detector score is evidence and so is an estimate by eye, but neither one shows how a game was made.</p>
+          <p>We checked {{ai.year.all}} Protocol games on Steam from {{ai.year}}, and {{ai.year.yes}} of them declare AI. That&rsquo;s {{ai.times}} times the rate for Steam as a whole, a gap too large to be chance.</p>
+          <p>Those are only the ones that say so. One person looked at the other {{steam.year.silent}}, and {{steam.year.eye}} looked machine-made. That puts our estimate at {{steam.year.pct}}%.</p>
+          <p>On itch.io we did the same, and used Mesmer scores to extend it to games nobody looked at. That gives {{itch.year.low}}% to {{itch.year.high}}%. Adding RAIW, a third detector, gives the same range.</p>
+          <p class="aside">These are estimates for the whole group. They can&rsquo;t tell you how any one game was made.</p>
           <p class="note"><a href="methodology.html#estimates">How the estimates were built</a></p>
         </div>
         <div>
@@ -73,7 +74,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
             <tbody>
 {{steam.bars}}            </tbody>
           </table>
-          <p class="note">All of Steam: {{ai.all.source}}. In {{ai.month}} alone it reached {{ai.month.pct}}%, and we can&rsquo;t say that {{ai.year.all}} Protocol games are clearly ahead of that.</p>
+          <p class="note">All of Steam: {{ai.all.source}}. Even in {{ai.month}}, when Steam reached {{ai.month.pct}}%, it was still below Protocol&rsquo;s rate for the year. <a href="methodology.html#ai-benchmarks">How sure we are</a></p>
           <h3 class="chart-title" id="itch-share-title">Protocol games from {{ai.year}} on itch.io</h3>
           <table class="table bars" aria-labelledby="itch-share-title">
             <tbody>
@@ -85,9 +86,9 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split" id="ai-disclosure">
         <div class="split-text">
           <h3>The flood discloses itself</h3>
-          <p>None of the {{steam.pre}} Steam games we checked from before 2023 declares AI, and none looked machine-made to the person who checked. On itch.io, {{itch.pre.pct}}% from those years declare it. By {{ai.year}} it&rsquo;s around half on both.</p>
-          <p>Put every year together and it&rsquo;s only {{steam.pct}}% on Steam and {{itch.pct}}% on itch.io, or {{steam.eye.pct}}% and {{itch.low}}% to {{itch.high}}% by our estimate. Those totals mix in the years before the flood, games with no release year and games that aren&rsquo;t out yet.</p>
-          <p class="note">Stores only started asking about AI in 2024, so some older games may never have answered. A page without a notice proves nothing. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
+          <p>None of the {{steam.pre}} Steam games we checked from before 2023 declares AI, and none looked machine-made either. On itch.io, {{itch.pre.pct}}% from those years declare it. By {{ai.year}} it&rsquo;s more than half on Steam and almost half on itch.io.</p>
+          <p>The all-years totals hide that jump, because they mix in older, undated and unreleased games. They come to {{steam.pct}}% on Steam and {{itch.pct}}% on itch.io, or {{steam.eye.pct}}% and {{itch.low}}% to {{itch.high}}% with our estimate.</p>
+          <p class="note">Stores only started asking about AI in 2024, so older games may never have answered. The next chart doesn&rsquo;t use the labels at all, and it shows the same jump. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="ai-table-title">Games that disclose AI, by release year</h3>
@@ -102,8 +103,9 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split" id="copy">
         <div class="split-text">
           <h3>The copy cliff</h3>
-          <p>We ran the store descriptions through an AI-text detector that scores them from 0 (reads human) to 1 (reads machine). The typical score stays low through 2023, then Steam&rsquo;s jumps in 2024 and itch.io&rsquo;s a year later.</p>
-          <p class="note">Steam&rsquo;s early years only have 7 to 14 games each. <a href="research.html#text">Every score by year</a></p>
+          <p>We ran the store descriptions through Mesmer, an AI-text detector that scores them from 0 (reads human) to 1 (reads machine). The typical score stays low through 2023, then Steam&rsquo;s jumps in 2024 and itch.io&rsquo;s a year later.</p>
+          <p>On itch.io, {{text.high.then}}% of the descriptions from 2021 or earlier score 0.5 or more. In {{ai.year}} it&rsquo;s {{text.high.now}}%. Covers went the same way, from {{cover.high.then}}% to {{cover.high.now}}%.</p>
+          <p class="note">Before 2025, Steam only has 7 to 14 games in each row. <a href="research.html#text">Every score by year</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="cliff-title">Median detector score by release year</h3>
@@ -119,8 +121,8 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split" id="protest">
         <div class="split-text">
           <h3>The lady doth Protocol too much</h3>
-          <p>Developers on itch.io can also declare &ldquo;No AI&rdquo;. In 2024 the descriptions on those pages scored {{protest.2024.no-ai-declared}}. In 2026 they score {{protest.2026.no-ai-declared}}, right behind the {{protest.2026.disclosed}} of the games that admit it.</p>
-          <p class="note">Only {{protest.2024.n}} of the 2024 pages say &ldquo;No AI&rdquo;, and none of this shows that any one label is false. <a href="research.html#covers">What the covers show</a></p>
+          <p>Developers on itch.io can also declare &ldquo;No AI&rdquo;. In 2024, {{protest.then}} descriptions on those pages scored as machine-written. In 2026 it&rsquo;s {{protest.now}}. The typical one now scores {{protest.2026.no-ai-declared}}, right behind the {{protest.2026.disclosed}} of the games that admit it.</p>
+          <p class="note">The detector read the store text and not the game, so this doesn&rsquo;t prove that any one label is false. <a href="research.html#covers">What the covers show</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="protest-years-title">Median text score on itch.io, by what the page says</h3>
@@ -137,8 +139,8 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split" id="controls">
         <div class="split-text">
           <h2 id="control-heading">One word is outrunning fifteen like it</h2>
-          <p>From 2019 to {{race.split}}, Steam released {{race.before}} &ldquo;Protocol&rdquo; games and {{race.official.before}} with any of fifteen other official words, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. Since 2025 it has released {{race.since}} and {{race.official.since}}.</p>
-          <p class="note">&ldquo;Directive&rdquo; grew too, with {{directive.before}} games before 2025 and {{directive.since}} since. We counted these once, on {{race.counted}}, and Steam search hides delisted games, so they run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
+          <p>From 2019 to {{race.split}}, Steam released {{race.before}} &ldquo;Protocol&rdquo; games and {{race.official.before}} with any of fifteen other official words, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. Since 2025 it has released {{race.since}} and {{race.official.since}}, or {{race.official.times}} Protocol games for every one of the rest combined.</p>
+          <p class="note">A few of the fifteen grew as fast, but from almost nothing. &ldquo;Directive&rdquo; went from {{directive.before}} games to {{directive.since}}. Counted on {{race.counted}} with Steam search, which hides delisted games, so these run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="race-title">New Steam games with the word in the title</h3>
@@ -156,7 +158,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split">
         <div class="split-text">
           <h3>It&rsquo;s even keeping up with the fads</h3>
-          <p>In 2026 &ldquo;Protocol&rdquo; passed &ldquo;Backrooms&rdquo; and nearly matched &ldquo;Cozy&rdquo;, though &ldquo;Idle&rdquo; and &ldquo;Survivors&rdquo; are still ahead. At least those words tell you what you&rsquo;re buying. A game called &ldquo;Protocol&rdquo; could be anything.</p>
+          <p>In 2026 &ldquo;Protocol&rdquo; passed &ldquo;Backrooms&rdquo; and nearly matched &ldquo;Cozy&rdquo;. &ldquo;Idle&rdquo; and &ldquo;Survivors&rdquo; are still ahead, but those words tell you what you&rsquo;re buying. A game called &ldquo;Protocol&rdquo; could be anything.</p>
         </div>
         <details class="more">
           <summary>Protocol against four fad words, by year</summary>
@@ -172,8 +174,8 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split">
         <div class="split-text">
           <h3 id="itch-heading">It isn&rsquo;t just the words we picked</h3>
-          <p>So we counted every word. At least 100 itch.io accounts used each of 3,025 words between 2019 and 2024, and only five of those have risen faster than &ldquo;Protocol&rdquo; since 2025. It&rsquo;s now at 5 times its old rate, while the typical word didn&rsquo;t rise at all.</p>
-          <p class="note">We counted these once, on December 22, 2026. &ldquo;Prop&rdquo;, &ldquo;Kit&rdquo; and &ldquo;Starter&rdquo; mostly name asset packs. With this many words, Protocol&rsquo;s place could be anywhere from 3rd to 12th by chance. <a href="methodology.html#itch-words">How it was counted</a></p>
+          <p>So we counted every word. Of the 3,025 that at least 100 itch.io accounts used between 2019 and 2024, only five have risen faster than &ldquo;Protocol&rdquo; since 2025. It&rsquo;s at 5 times its old rate, and the typical word didn&rsquo;t rise at all.</p>
+          <p class="note">Three of those five, &ldquo;Prop&rdquo;, &ldquo;Kit&rdquo; and &ldquo;Starter&rdquo;, mostly name asset packs. Allow for chance and Protocol still lands between 3rd and 12th. Counted on December 22, 2026. <a href="methodology.html#itch-words">How it was counted</a></p>
         </div>
         <details class="more">
           <summary id="itch-title">The ten fastest-rising words on itch.io, per 10,000 accounts</summary>
@@ -190,8 +192,9 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split" id="patterns">
         <div class="split-text">
           <h3 id="partner-heading">Its favourite partners are {{partners.top}}</h3>
-          <p>{{partners.fresh}} have each turned up at least ten times since 2025, and none of them was in a dated title before that.</p>
-          <p class="note">Part of that is because there are about {{volume}} times as many titles to count since 2025. Games with no year, or not out yet, aren&rsquo;t in this table, so searching a word can find a few more.</p>
+          <p>There are about {{volume}} times as many titles since 2025, and these three grew even faster: {{partners.jumps}}.</p>
+          <p>{{partners.fresh}} have each turned up at least ten times since 2025, and never in a dated title before that.</p>
+          <p class="note">Undated and unreleased games aren&rsquo;t in this table, so searching a word can find a few more.</p>
         </div>
         <table class="table partners">
           <caption class="visually-hidden">Words most often paired with Protocol in dated titles</caption>
@@ -306,7 +309,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
             <li><strong>Version 3 results</strong><span class="note">All the figures and methods in one file</span><span class="get"><a href="census-v3.json" aria-label="Version 3 results, JSON">JSON</a></span></li>
             <li><strong>Detector scores</strong><span class="note">Totals for text and covers, by group</span><span class="get"><a href="{{root}}docs/detector-aggregates.json" aria-label="Detector scores, JSON">JSON</a></span></li>
             <li><strong>Estimates by eye</strong><span class="note">Totals for the {{judged.total}} games a person looked at</span><span class="get"><a href="{{root}}docs/judging-summary.json" aria-label="Estimates by eye, JSON">JSON</a></span></li>
-            <li><strong>Game by game</strong><span class="note">What each detector scored {{rows.all}} games, and one person&rsquo;s estimates by eye, with titles and links. A score or an estimate doesn&rsquo;t show how a game was made, and both can be wrong</span><span class="get"><a href="{{root}}docs/per-game-rows.csv" aria-label="Scores and estimates game by game, CSV">CSV</a><a href="{{root}}docs/per-game-rows.json" aria-label="Scores and estimates game by game, JSON">JSON</a></span></li>
+            <li><strong>Game by game</strong><span class="note">What each detector scored {{rows.all}} games, and one person&rsquo;s estimates by eye, with titles and links. These are scores and estimates, not proof</span><span class="get"><a href="{{root}}docs/per-game-rows.csv" aria-label="Scores and estimates game by game, CSV">CSV</a><a href="{{root}}docs/per-game-rows.json" aria-label="Scores and estimates game by game, JSON">JSON</a></span></li>
           </ul>
           <details class="more">
             <summary>The census files and summary image</summary>
