@@ -442,7 +442,8 @@
 
   .giveaway {
     color: var(--pen);
-    font-size: min(14.6cqi, 6.5rem);
+    font-size: min(13.6cqi, 6.5rem);
+    white-space: nowrap;
     letter-spacing: -0.035em;
     line-height: 1;
     text-transform: uppercase;
