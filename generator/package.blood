@@ -1,0 +1,8 @@
+Package {
+    name: "census_gen"
+    version: "0.1.0"
+    entry: "census_gen.main"
+    deps: [
+        Dep { name: "md", source: .Blood },
+    ]
+}

@@ -1,6 +1,6 @@
-# Protocol Census V3 — internal draft
+# Protocol Census V3 — research report
 
-*Nothing published. All numbers verified against source files 2026-12-29.
+*December 29, 2026. All numbers verified against source files 2026-12-29.
 Scores are evidence, never verdicts. No per-game authorship claims.*
 
 ## Headline
@@ -122,6 +122,6 @@ instruments share an aesthetic blind spot and every split above weakens.
 ## Sources
 
 tracker-data.json (census); full-run/steam-results.jsonl, itch-results.jsonl,
-itch-descriptions.jsonl (disclosure); shade-voice/results5.json (itch text),
+itch-descriptions.jsonl (disclosure); results5.json (itch text),
 colab-detector3-ran.ipynb outputs (Steam text), results6.json (Mesmer image);
 full-run/raiw-results.jsonl + raiw-summary.md (RAIW).

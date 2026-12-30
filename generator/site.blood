@@ -1,0 +1,582 @@
+namespace census_gen
+
+// Templates, data files and the pages built from them.
+
+pub struct Missing { what: str }
+
+pub struct Data {
+    census: Census,
+    v3: std.json.Value,       // census-v3.json
+    det: std.json.Value,      // docs/detector-aggregates.json
+    judge: std.json.Value,    // docs/judging-summary.json
+    stats: std.json.Value,    // stats.json
+    sweep: std.json.Value,    // data.json
+    versions: std.json.Value, // site/versions.json
+    similar: Table,
+    itch: Table,
+}
+
+// A value inside a JSON file by its path: "statistics > disclosure > steam > total".
+pub fn at(root: std.json.Value, path: str) -> std.json.Value fails { Missing } {
+    let here = root.clone()
+    for step in path.split(">") {
+        let key = step.trim()
+        let next = if here.is_array() { here.at_view(num(key)) } else { here.get_view(key) }
+        let .Some(v) = next else { fail Missing { what: "$key in $path" } }
+        let found = v.to_owned()
+        here = move found
+    }
+    move here
+}
+
+pub fn text_at(root: std.json.Value, path: str) -> str fails { Missing } {
+    let v = at(root, path)?
+    if v.as_str() is .Some(s) { return s }
+    v.encode()
+}
+
+pub fn n_at(root: std.json.Value, path: str) -> u64 fails { Missing } {
+    at(root, path)?.as_u64() ?? fail Missing { what: "a whole number at $path" }
+}
+
+pub fn f_at(root: std.json.Value, path: str) -> f64 fails { Missing } {
+    at(root, path)?.as_f64() ?? fail Missing { what: "a number at $path" }
+}
+
+// {{name}} is a figure worked out in this program.
+// {{file: path | format}} is read straight from a data file. Formats: int, 1 to 4 (decimals), pct (a share as a percentage), date.
+pub fn fill(template: str, vars: Map<str, str>, d: Data) -> str fails { Missing } {
+    let out = ""
+    let from: u64 = 0
+    while true {
+        let open = template.find_from("{{", from) ?? break
+        let close = template.find_from("}}", open) ?? fail Missing { what: "the end of {{" }
+        out.push(template[from..open])
+        let name = template[open + 2..close].trim().clone()
+        out.push(value_of(name, vars, d)?)
+        from = close + 2
+    }
+    out.push(template[from..template.len()])
+    move out
+}
+
+pub fn value_of(name: str, vars: Map<str, str>, d: Data) -> str fails { Missing } {
+    if vars.lookup(name) is .Some(v) { return v }
+    let colon = name.find(":") ?? fail Missing { what: "a figure called $name" }
+    let file = name[0..colon].clone()
+    let rest = name[colon + 1..name.len()].clone()
+    let bar = rest.find("|") ?? rest.len()
+    let path = rest[0..bar].trim().clone()
+    let how = if bar < rest.len() { rest[bar + 1..rest.len()].trim().clone() } else { "" }
+    let root = match file {
+        "v3" => d.v3, "det" => d.det, "judge" => d.judge, "stats" => d.stats,
+        _ => fail Missing { what: "a data file called $file" },
+    }
+    match how {
+        "" => esc(text_at(root, path)?),
+        "int" => thousands(n_at(root, path)?),
+        "date" => long_date(text_at(root, path)?),
+        "pct" => "${fixed(f_at(root, path)? * 100.0, 1)}%",
+        _ => fixed(f_at(root, path)?, num(how)),
+    }
+}
+
+pub struct Page {
+    file: str,
+    title: str,
+    description: str,
+    kind: str,
+    image: str,
+    body: str,
+}
+
+// A page in site/ starts with "name: value" lines, then ---, then its HTML.
+pub fn read_page(file: str, text: str) -> Page fails { Missing } {
+    let cut = text.find("\n---\n") ?? fail Missing { what: "--- in site/$file" }
+    let page = Page { file: file.clone(), title: "", description: "", kind: "website", image: "infographic.jpg", body: text[cut + 5..text.len()].clone() }
+    for line in text[0..cut].lines() {
+        let colon = line.find(": ") ?? continue
+        let v = line[colon + 2..line.len()].clone()
+        match line[0..colon] {
+            "title" => page.title = move v,
+            "description" => page.description = move v,
+            "type" => page.kind = move v,
+            "image" => page.image = move v,
+            _ => fail Missing { what: "a page setting called ${line[0..colon]}" },
+        }
+    }
+    move page
+}
+
+// ---- versions ----
+
+// The dropdown that every page carries. `to_root` leads from that page back to the front page.
+pub fn version_menu(d: Data, here: str, to_root: str) -> str fails { Missing } {
+    let current = text_at(d.versions, "current")?
+    let list = at(d.versions, "versions")?
+    let items = ""
+    let label = ""
+    for i in 0..list.len() {
+        let id = text_at(list, "$i > id")?
+        let live = id == current
+        let games = if live { d.census.games.len() } else { n_at(list, "$i > games")? }
+        let href = if live { if to_root.is_empty() { "./" } else { to_root.clone() } } else { "$to_root$id/" }
+        let mark = if id == here { " aria-current=\"true\"" } else { "" }
+        let name = "Version ${n_at(list, "$i > number")?}"
+        if id == here { label = name.clone() }
+        let state = if live { "Current" } else { "Archived" }
+        items.push("<li><a href=\"$href\"$mark><strong>$name: ${text_at(list, "$i > name")?}</strong><span>$state, ${thousands(games)} games, ${long_date(text_at(list, "$i > date")?)}</span></a></li>")
+    }
+    "<details class=\"versions\"><summary>$label</summary><ul>$items</ul></details><script>addEventListener('click',e=>{for(const d of document.querySelectorAll('.versions[open]'))if(!d.contains(e.target))d.open=false});addEventListener('keydown',e=>{if(e.key==='Escape')for(const d of document.querySelectorAll('.versions[open]')){d.open=false;d.firstChild.focus()}})</script>"
+}
+
+// The strip across the top of an archived page.
+pub fn archive_strip(d: Data, id: str) -> str fails { Missing } {
+    let list = at(d.versions, "versions")?
+    for i in 0..list.len() {
+        if text_at(list, "$i > id")? == id {
+            return "<aside class=\"archive-strip\" aria-label=\"Archived version\"><div><p><strong>You&rsquo;re reading version ${n_at(list, "$i > number")?}.</strong> ${text_at(list, "$i > note")?} <a href=\"../\">See the current count</a></p>${version_menu(d, id, "../")?}</div></aside>"
+        }
+    }
+    fail Missing { what: "version $id in site/versions.json" }
+}
+
+const OPEN_MARK: str = "<!-- versions -->"
+const CLOSE_MARK: str = "<!-- /versions -->"
+
+// Archived pages never change, apart from what stands between the two marks.
+pub fn refresh_strip(html: str, strip: str) -> str fails { Missing } {
+    let a = html.find(OPEN_MARK) ?? fail Missing { what: OPEN_MARK.clone() }
+    let b = html.find(CLOSE_MARK) ?? fail Missing { what: CLOSE_MARK.clone() }
+    "${html[0..a + OPEN_MARK.len()]}$strip${html[b..html.len()]}"
+}
+
+pub fn forward_page(from: str, to: str, title: str, about: str) -> str {
+    let base = "https://omegaramyun.github.io/protocol-tracker/"
+    let target = if to == "./" { base.clone() } else { "$base$to" }
+    "<!DOCTYPE html>\n<html lang=\"en-CA\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>$title</title>\n<meta name=\"description\" content=\"$about\">\n<link rel=\"canonical\" href=\"$target\">\n<meta property=\"og:title\" content=\"$title\">\n<meta property=\"og:description\" content=\"$about\">\n<meta property=\"og:image\" content=\"${base}infographic.jpg\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<script>location.replace('$to'+location.search+location.hash)</script>\n<meta http-equiv=\"refresh\" content=\"0;url=$to\">\n</head>\n<body><p>This page moved: <a href=\"$to\">$title</a></p></body>\n</html>\n"
+}
+
+// ---- figures ----
+
+pub fn sweep_parts(d: Data, mut vars: Map<str, str>) fails { Missing } {
+    let list = at(d.sweep, "sightings")?
+    let items = ""
+    let n: u64 = 0
+    for i in 0..list.len() {
+        let title = unesc(text_at(list, "$i > title")?)
+        let store = store_label(text_at(list, "$i > platform")?)
+        let seen = text_at(list, "$i > first_seen")?[0..10].clone()
+        // A sighting that has since joined the census is no longer news.
+        let name = std.text.join(words(title), " ")
+        let counted = false
+        for g in d.census.games { if g.name == name && g.stores.contains(store) && g.first >= seen { counted = true } }
+        if counted { continue }
+        n += 1
+        let link = if list.at_view(i) is .Some(s) && s.get_view("url") is .Some(u) { u.as_str() ?? "" } else { "" }
+        let shown = if link.starts_with("https://") { "<a href=\"${esc(link)}\">${esc(title)}</a>" } else { "<strong>${esc(title)}</strong>" }
+        items.push("            <li>$shown<span>${esc(store)}, first seen ${long_date(seen)}</span></li>\n")
+    }
+    let since = month_day(d.census.date)
+    let unit = if n == 1 { "game" } else { "games" }
+    vars.insert("sweep.heading", if n == 0 { "Nothing new since the $since count" } else { "${capital(number_word(n))} possible new $unit since the $since count" })
+    vars.insert("sweep.list", if n == 0 { "" } else { "<ul class=\"sightings\" role=\"list\">\n$items          </ul>" })
+    let stores = Vec.new<str>()
+    let checked = at(d.sweep, "stores_checked")?
+    for i in 0..checked.len() { stores.push(text_at(checked, "$i")?) }
+    vars.insert("sweep.when", "${list_words(stores)} were last searched on ${sweep_time(text_at(d.sweep, "last_swept")?)}.")
+}
+
+pub const COHORTS: [str; 6] = ["<=2021", "2022", "2023", "2024", "2025", "2026"]
+
+pub fn cohort_label(key: str) -> str {
+    match key {
+        "<=2021" => "2021 and before", "unknown" => "No year", "2027" => "2027 and later",
+        "disclosed" => "AI declared", "no-ai-declared" => "&ldquo;No AI&rdquo; declared", "not-disclosed" => "Nothing declared",
+        _ => key.clone(),
+    }
+}
+
+// How many of a store's checked pages declare AI, by release year.
+pub fn declared_by_year(d: Data, set: str, year: str) -> (u64, u64) fails { Missing } {
+    let states = at(d.det, "$set > by_cohort_state")?
+    let yes: u64 = 0
+    let all: u64 = 0
+    for state in ["disclosed", "no-ai-declared", "not-disclosed"] {
+        if states.get_view("$year/$state") is .Some(v) {
+            let n = n_at(v.clone(), "n")?
+            all += n
+            if state == "disclosed" { yes += n }
+        }
+    }
+    (yes, all)
+}
+
+pub fn declared_rows(d: Data) -> str fails { Missing } {
+    let out = ""
+    for y in COHORTS {
+        let (sy, sa) = declared_by_year(d, "results7", y)?
+        let (iy, ia) = declared_by_year(d, "results6", y)?
+        out.push("                <tr><th scope=\"row\">${cohort_label(y)}</th><td class=\"num\">$sy of $sa</td><td class=\"num\">${pct0(sy, sa)}%</td><td class=\"num\">$iy of $ia</td><td class=\"num\">${pct0(iy, ia)}%</td></tr>\n")
+    }
+    move out
+}
+
+pub fn cliff_rows(d: Data) -> str fails { Missing } {
+    let out = ""
+    for y in COHORTS {
+        let key = if y == "<=2021" { "le2021" } else { y }
+        let s = f_at(d.v3, "cohort_cliff_median_p_flag > steam > $key > median")?
+        let i = f_at(d.v3, "cohort_cliff_median_p_flag > itch > $key > median")?
+        let label = if y == "<=2021" { "To 2021" } else { y }
+        out.push("              <tr><th scope=\"row\">$label</th><td>${bar_mark(s, 1.0, 0.0, "is-pen")}${bar_mark(i, 1.0, 0.0, "")}</td><td class=\"num\">${fixed(s, 2)}</td><td class=\"num\">${fixed(i, 2)}</td></tr>\n")
+    }
+    move out
+}
+
+// Median detector scores for one year, by what the page declares.
+pub fn protest_rows(d: Data) -> str fails { Missing } {
+    let out = ""
+    for y in ["2024", "2025", "2026"] {
+        out.push("              <tr><th scope=\"row\">$y</th>")
+        for state in ["disclosed", "no-ai-declared", "not-disclosed"] {
+            let v = at(d.det, "results5 > by_cohort_state > $y/$state")?
+            out.push("<td class=\"num\">${fixed(f_at(v, "median")?, 2)}<span class=\"detail\">${n_at(v, "n")?} games</span></td>")
+        }
+        out.push("</tr>\n")
+    }
+    move out
+}
+
+pub fn verdict(category: std.json.Value, name: str) -> u64 {
+    let .Some(all) = category.get_view("verdicts") else { return 0 }
+    let .Some(n) = all.get_view(name) else { return 0 }
+    n.as_u64() ?? 0
+}
+
+pub fn judged_rows(d: Data) -> str fails { Missing } {
+    let out = ""
+    for (key, label) in [
+        ("noai_all_high", "Says &ldquo;No AI&rdquo;, every detector says machine"),
+        ("noai_text_high_img_low", "Says &ldquo;No AI&rdquo;, only the text looks machine-made"),
+        ("noai_text_low_img_high", "Says &ldquo;No AI&rdquo;, only the cover looks machine-made"),
+        ("silent_flagged_high", "Says nothing, text or cover scores 0.99 or more"),
+        ("disclosed_reads_human_text", "Declares AI, text reads human"),
+    ] {
+        let v = at(d.judge, "by_category > $key")?
+        out.push("                <tr><th scope=\"row\">$label</th><td class=\"num\">${n_at(v, "n")?}</td><td class=\"num\">${verdict(v, "machine")}</td><td class=\"num\">${verdict(v, "unsure")}</td><td class=\"num\">${verdict(v, "human")}</td></tr>\n")
+    }
+    move out
+}
+
+pub fn benchmark_bars(d: Data, mut rows: Vec<Bar>) fails { Missing } {
+    let list = at(d.stats, "ai_benchmarks")?
+    for i in 0..list.len() {
+        let p = f_at(list, "$i > percent")?
+        rows.push(Bar {
+            label: "All Steam games, ${text_at(list, "$i > period")?}",
+            detail: "<a href=\"${esc(text_at(list, "$i > url")?)}\">${esc(text_at(list, "$i > source")?)}</a>",
+            value: p, text: "${fixed(p, 1)}%",
+        })
+    }
+}
+
+pub fn rate_bars(d: Data) -> str fails { Missing } {
+    let v = at(d.stats, "itch_page_rate > per_10000")?
+    let rows = Vec.new<Bar>()
+    let max = 0.0
+    for y in 2018..=2026u64 { max = std.f64.max(max, f_at(v, "$y")?) }
+    for y in 2018..=2026u64 {
+        let r = f_at(v, "$y")?
+        rows.push(Bar { label: "$y", value: r, max, text: fixed(r, 1), tone: if y >= 2025 { "is-pen" } else { "" } })
+    }
+    bars(rows)
+}
+
+pub fn growth_row(label: str, note: str, n: u64, total: u64, tone: str) -> str {
+    "              <tr><th scope=\"row\">$label<span class=\"detail\">$note</span></th><td>${bar_mark(n.to_f64(), total.to_f64(), 0.0, tone)}</td><td class=\"num\">${thousands(n)}</td></tr>\n"
+}
+
+pub fn growth_rows(d: Data) -> str fails { Missing } {
+    let list = at(d.stats, "count_history")?
+    let out = ""
+    let total = d.census.games.len()
+    for i in 0..list.len() {
+        out.push(growth_row(text_at(list, "$i > label")?, long_date(text_at(list, "$i > date")?), n_at(list, "$i > games")?, total, ""))
+    }
+    out.push(growth_row("Version ${n_at(d.versions, "versions > 0 > number")?}", long_date(d.census.date), total, total, "is-pen"))
+    move out
+}
+
+// Every table on the research page: median, mean and size for each group.
+pub fn score_table(d: Data, set: str, by: str, first: str) -> str fails { Missing } {
+    let groups = at(d.det, "$set > $by")?
+    let out = ""
+    let share = false
+    let keys = match by {
+        "by_state" => ["disclosed", "no-ai-declared", "not-disclosed"].to_vec(),
+        _ => ["<=2021", "2022", "2023", "2024", "2025", "2026", "2027", "2028", "2033", "unknown"].to_vec(),
+    }
+    let body = ""
+    for key in keys {
+        let .Some(v) = groups.get_view(key) else { continue }
+        let g = v.clone()
+        let extra = if g.get_view("frac_ge_0.5") is .Some(f) { share = true; "<td class=\"num\">${fixed((f.as_f64() ?? 0.0) * 100.0, 1)}%</td>" } else { "" }
+        body.push("            <tr><th scope=\"row\">${if key == "2027" { "2027" } else { cohort_label(key) }}</th><td class=\"num\">${thousands(n_at(g, "n")?)}</td><td class=\"num\">${fixed(f_at(g, "median")?, 3)}</td><td class=\"num\">${fixed(f_at(g, "mean")?, 3)}</td>$extra</tr>\n")
+    }
+    out.push("<table class=\"table\"><thead><tr><th scope=\"col\">$first</th><th scope=\"col\" class=\"num\">Games</th><th scope=\"col\" class=\"num\">Median</th><th scope=\"col\" class=\"num\">Mean</th>")
+    if share { out.push("<th scope=\"col\" class=\"num\">0.5 or more</th>") }
+    out.push("</tr></thead>\n          <tbody>\n$body          </tbody></table>")
+    move out
+}
+
+pub fn games(n: u64) -> str { if n == 1 { "1 game" } else { "${thousands(n)} games" } }
+
+pub fn cross_table(d: Data, set: str, states: Vec<str>) -> str fails { Missing } {
+    let groups = at(d.det, "$set > by_cohort_state")?
+    let out = "<table class=\"table\"><thead><tr><th scope=\"col\">Release year</th>"
+    for s in states { out.push("<th scope=\"col\" class=\"num\">${cohort_label(s)}</th>") }
+    out.push("</tr></thead>\n          <tbody>\n")
+    for y in ["<=2021", "2022", "2023", "2024", "2025", "2026", "2027", "2028", "2033", "unknown"] {
+        let any = false
+        let row = "            <tr><th scope=\"row\">${if y == "2027" { "2027" } else { cohort_label(y) }}</th>"
+        for s in states {
+            if groups.get_view("$y/$s") is .Some(v) {
+                any = true
+                row.push("<td class=\"num\">${fixed(f_at(v.clone(), "median")?, 3)}<span class=\"detail\">${games(n_at(v.clone(), "n")?)}</span></td>")
+            } else { row.push("<td class=\"num\">&ndash;</td>") }
+        }
+        if any { out.push("$row</tr>\n") }
+    }
+    out.push("          </tbody></table>")
+    move out
+}
+
+pub fn score_bar(d: Data, label: str, key: str, tone: str) -> Bar fails { Missing } {
+    let v = at(d.v3, "itch_copy_by_declaration > $key")?
+    let median = f_at(v, "median")?
+    Bar { label: label.clone(), detail: "${n_at(v, "n")?} descriptions", value: median, max: 1.0, text: fixed(median, 3), tone: tone.clone() }
+}
+
+pub fn verdict_marks(d: Data, path: str) -> str fails { Missing } {
+    "${marks(n_at(d.judge, "$path > machine")?, "is-form")}${marks(n_at(d.judge, "$path > unsure")?, "is-empty")}${marks(n_at(d.judge, "$path > human")?, "is-before")}"
+}
+
+pub fn put(mut vars: Map<str, str>, key: str, move value: str) { vars.insert(key.clone(), move value) }
+
+pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
+    let vars = Map.new<str, str>()
+    let c = d.census
+    let total = c.games.len()
+    let surge = n_at(d.stats, "surge_start_year")?
+    let recent = c.dated(surge, c.year)
+    let before = c.dated(0, surge - 1)
+
+    // The count
+    put(mut vars, "total", thousands(total))
+    put(mut vars, "census.date", long_date(c.date))
+    put(mut vars, "census.day", month_day(c.date))
+    put(mut vars, "census.year", "${c.year}")
+    put(mut vars, "dated", thousands(recent + before))
+    put(mut vars, "surge", thousands(recent))
+    put(mut vars, "surge.share", pct0(recent, recent + before))
+    // Two years read as "2025 or 2026"; from 2027 on it becomes "2025 or later".
+    let two = c.year == surge + 1
+    put(mut vars, "surge.or", if two { "$surge or ${c.year}" } else { "$surge or later" })
+    put(mut vars, "surge.and", if two { "$surge and ${c.year}" } else { "$surge and later" })
+    put(mut vars, "surge.start", "$surge")
+    put(mut vars, "years.cols", "${c.year + 3 - c.first_year()}.5")
+    put(mut vars, "before", thousands(before))
+    put(mut vars, "volume", number_word((recent + before / 2) / before))
+    put(mut vars, "later", thousands(c.in_group("later")))
+    put(mut vars, "unknown", thousands(c.in_group("unknown")))
+    put(mut vars, "undated.later", "${c.in_group("later") - later_with_year(c)}")
+    put(mut vars, "dated.later", "${later_with_year(c)}")
+    put(mut vars, "grew.first", ratio(c.dated(surge, surge), c.dated(surge - 1, surge - 1), 1))
+    put(mut vars, "grew.second", ratio(c.dated(surge + 1, surge + 1), c.dated(surge, surge), 1))
+    put(mut vars, "year.2024", thousands(c.dated(2024, 2024)))
+    put(mut vars, "year.2025", thousands(c.dated(2025, 2025)))
+    put(mut vars, "year.2026", thousands(c.dated(2026, 2026)))
+    put(mut vars, "years", year_stacks(c, surge))
+    let last = text_at(d.versions, "versions > 1 > date")?
+    put(mut vars, "added", thousands(c.added_since(last)))
+    put(mut vars, "added.word", number_word(c.added_since(last)))
+    put(mut vars, "added.version", "${n_at(d.versions, "versions > 1 > number")?}")
+    put(mut vars, "history", growth_rows(d)?)
+    put(mut vars, "rates", rate_bars(d)?)
+
+    // Stores
+    put(mut vars, "stores", store_bars(c))
+    put(mut vars, "stores.choices", store_choices(c))
+    put(mut vars, "stores.toptwo", thousands(c.in_either("itch.io", "Steam")))
+    put(mut vars, "stores.itch", thousands(c.in_store("itch.io")))
+    put(mut vars, "stores.steam", thousands(c.in_store("Steam")))
+
+    // Search
+    put(mut vars, "titles.first", first_rows(c, 20))
+    put(mut vars, "titles.pages", thousands((total + 19) / 20))
+    put(mut vars, "titles.years", year_options(c))
+
+    // The word, counted once on Steam and once on itch.io, so these stop at the year they were counted
+    let counted = n_at(d.stats, "words_year")?
+    let t = d.similar
+    let split = "${surge - 1}"
+    put(mut vars, "race", race_rows(t, 2019, counted)?)
+    put(mut vars, "race.before", "${t.sum("protocol", 2019, surge - 1)?}")
+    put(mut vars, "race.since", "${t.sum("protocol", surge, counted)?}")
+    put(mut vars, "race.official.before", "${t.sum("any official", 2019, surge - 1)?}")
+    put(mut vars, "race.official.since", "${t.sum("any official", surge, counted)?}")
+    put(mut vars, "race.split", split)
+    put(mut vars, "directive.before", "${num(t.cell("directive", "before_2019")?) + t.sum("directive", 2019, surge - 1)?}")
+    put(mut vars, "directive.since", "${t.sum("directive", surge, counted)?}")
+    put(mut vars, "race.counted", long_date(t.cell("protocol", "counted")?))
+    put(mut vars, "fads.head", fad_head(counted - 5, counted))
+    put(mut vars, "fads", fad_rows(t, counted - 5, counted)?)
+    put(mut vars, "risers", risers(d.itch, 10)?)
+
+    // Partner words and shared titles
+    let partners = c.partners(surge)
+    put(mut vars, "partners", partner_rows(partners, 10))
+    put(mut vars, "partners.top", list_words([title_case(partners[0].key), title_case(partners[1].key), title_case(partners[2].key)].to_vec()))
+    let fresh = Vec.new<str>()
+    for p in partners { if p.before == 0 && p.since >= 10 { fresh.push(title_case(p.key)) } }
+    put(mut vars, "partners.fresh", list_words(fresh))
+    let repeats = c.repeats()
+    put(mut vars, "namesake", title_case(repeats[0].key))
+    put(mut vars, "namesake.count", capital(number_word(repeats[0].since)))
+    put(mut vars, "namesakes", namesake_rows(c, repeats[0].key, 12))
+    let others = Vec.new<str>()
+    for i in 1..repeats.len() { if repeats[i].since >= 8 { others.push("${title_case(repeats[i].key)} (${repeats[i].since})") } }
+    put(mut vars, "namesake.others", list_words(others))
+
+    // AI, declared and estimated
+    let s_yes = n_at(d.v3, "statistics > disclosure > steam > disclosed")?
+    let s_all = n_at(d.v3, "statistics > disclosure > steam > total")?
+    let i_yes = n_at(d.v3, "statistics > disclosure > itch > disclosed")?
+    let i_all = n_at(d.v3, "statistics > disclosure > itch > total")?
+    let s_eye = n_at(d.judge, "steam_silent > machine")?
+    let s_unsure = n_at(d.judge, "steam_silent > unsure")?
+    let s_human = n_at(d.judge, "steam_silent > human")?
+    // Games on itch.io that a person judged machine-made and that don't already declare AI.
+    let own = n_at(d.judge, "by_category > disclosed_reads_human_text > n")?
+    let i_eye = n_at(d.judge, "verdicts > machine")? - n_at(d.judge, "by_category > disclosed_reads_human_text > verdicts > machine")?
+    let low = n_at(d.v3, "statistics > estimate_band > itch_machine_involved_pct > 0")?
+    let high = n_at(d.v3, "statistics > estimate_band > itch_machine_involved_pct > 1")?
+    put(mut vars, "declared", thousands(s_yes + i_yes))
+    put(mut vars, "steam.yes", "$s_yes")
+    put(mut vars, "steam.all", "$s_all")
+    put(mut vars, "steam.silent", "${s_all - s_yes}")
+    put(mut vars, "steam.pct", pct1(s_yes, s_all))
+    put(mut vars, "steam.eye", "$s_eye")
+    put(mut vars, "steam.eye.pct", pct1(s_yes + s_eye, s_all))
+    put(mut vars, "steam.eye.total", "${s_yes + s_eye}")
+    put(mut vars, "itch.yes", thousands(i_yes))
+    put(mut vars, "itch.all", thousands(i_all))
+    put(mut vars, "itch.pct", pct1(i_yes, i_all))
+    put(mut vars, "itch.eye", "$i_eye")
+    put(mut vars, "itch.eye.total", "${i_yes + i_eye}")
+    put(mut vars, "itch.eye.pct", pct1(i_yes + i_eye, i_all))
+    put(mut vars, "itch.low", "$low")
+    put(mut vars, "itch.high", "$high")
+    put(mut vars, "steam.ovals", "${marks(s_yes, "")}${marks(s_eye, "is-form")}${marks(s_unsure + s_human, "is-empty")}")
+    let looked = n_at(d.judge, "itch_queue_rows")? - own
+    put(mut vars, "itch.looked", "$looked")
+    put(mut vars, "floor.bars", bars([
+        Bar { label: "Steam, declared", detail: "$s_yes of $s_all", value: s_yes.to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes, s_all)}%", tone: "is-pen" },
+        Bar { label: "Steam, declared or judged by eye", detail: "${s_yes + s_eye} of $s_all", value: (s_yes + s_eye).to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes + s_eye, s_all)}%", tone: "is-form" },
+        Bar { label: "itch.io, declared", detail: "$i_yes of ${thousands(i_all)}", value: i_yes.to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes, i_all)}%", tone: "is-pen" },
+        Bar { label: "itch.io, declared or judged by eye", detail: "${i_yes + i_eye} of ${thousands(i_all)}, with only $looked of the rest looked at", value: (i_yes + i_eye).to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes + i_eye, i_all)}%", tone: "is-form" },
+        Bar { label: "itch.io, estimate", detail: "Some machine involvement", value: low.to_f64(), upto: high.to_f64(), text: "$low&ndash;$high%", tone: "is-form" },
+    ].to_vec()))
+
+    // The latest year the AI audit covers, against all of Steam
+    let ai_year = n_at(d.stats, "ai_year")?
+    put(mut vars, "ai.year", "$ai_year")
+    let (y_yes, y_all) = declared_by_year(d, "results7", "$ai_year")?
+    let y_pct = pct1(y_yes, y_all)
+    put(mut vars, "ai.year.pct", y_pct.clone())
+    put(mut vars, "ai.year.yes", "$y_yes")
+    put(mut vars, "ai.year.all", "$y_all")
+    let (w_low, w_high) = wilson(y_yes, y_all)
+    put(mut vars, "ai.year.range", "${fixed(w_low, 1)}% to ${fixed(w_high, 1)}%")
+    let i26 = text_at(d.v3, "statistics > disclosure > itch > cohort_2026")?
+    let slash = i26.find("/") ?? fail Missing { what: "itch cohort_2026" }
+    put(mut vars, "itch.year.yes", i26[0..slash].clone())
+    put(mut vars, "itch.year.all", i26[slash + 1..i26.len()].clone())
+    let answered = n_at(d.det, "results6 > by_state > disclosed > n")?
+    put(mut vars, "answered.yes", "$answered")
+    put(mut vars, "answered.all", "${answered + n_at(d.det, "results6 > by_state > no-ai-declared > n")?}")
+    put(mut vars, "answered.pct", pct1(answered, answered + n_at(d.det, "results6 > by_state > no-ai-declared > n")?))
+    put(mut vars, "itch.year.pct", pct1(num(i26[0..slash]), num(i26[slash + 1..i26.len()])))
+    let ytd = at(d.stats, "ai_benchmarks > 1")?
+    let month = at(d.stats, "ai_benchmarks > 0")?
+    let z_ytd = z_score(y_yes, y_all, f_at(ytd, "percent")?)
+    let z_month = z_score(y_yes, y_all, f_at(month, "percent")?)
+    let ahead = if z_ytd > 1.96 { "well above" } else { "close to" }
+    let clause = if z_month < 1.96 {
+        "But it is not clearly ahead of ${text_at(month, "period")?} alone, when the rate reached ${fixed(f_at(month, "percent")?, 1)}%. With only $y_all games, a gap that small could be chance."
+    } else { "It is also ahead of ${text_at(month, "period")?} alone, when the rate reached ${fixed(f_at(month, "percent")?, 1)}%." }
+    put(mut vars, "ai.compare", "That is $ahead the ${fixed(f_at(ytd, "percent")?, 1)}% rate for all of Steam from ${text_at(ytd, "period")?}. $clause")
+    put(mut vars, "ai.z.year", fixed(z_ytd, 1))
+    put(mut vars, "ai.z.month", fixed(z_month, 2))
+    put(mut vars, "ai.p.month", fixed(two_sided_p(z_month), 2))
+    let y_share = y_yes.to_f64() * 100.0 / y_all.to_f64()
+    put(mut vars, "ai.times.low", fixed(y_share / f_at(ytd, "percent")?, 2))
+    put(mut vars, "ai.times.high", fixed(y_share / f_at(d.stats, "ai_benchmarks > 2 > percent")?, 2))
+    let rows = Vec.new<Bar>()
+    rows.push(Bar { label: "Protocol games on Steam, $ai_year", detail: "$y_yes of $y_all", value: y_share, text: "$y_pct%", tone: "is-pen" })
+    benchmark_bars(d, mut rows)?
+    put(mut vars, "ai.benchmarks", bars(rows))
+    put(mut vars, "ai.byyear", declared_rows(d)?)
+    for y in ["2024", "2025", "2026"] {
+        let (yes, all) = declared_by_year(d, "results6", y)?
+        put(mut vars, "without.$y", "${all - yes}")
+    }
+
+    // Detectors and judging
+    put(mut vars, "cliff", cliff_rows(d)?)
+    let protest = Vec.new<Bar>()
+    protest.push(score_bar(d, "Declares AI", "disclosed", "is-pen")?)
+    protest.push(score_bar(d, "Declares &ldquo;No AI&rdquo;", "no_ai_declared", "is-form")?)
+    protest.push(score_bar(d, "Says nothing", "silent", "")?)
+    put(mut vars, "protest.bars", bars(protest))
+    put(mut vars, "protest.years", protest_rows(d)?)
+    let old: u64 = 0
+    for y in ["<=2021", "2022", "2023", "2024"] { old += n_at(d.det, "results5 > by_cohort_state > $y/not-disclosed > n")? }
+    put(mut vars, "protest.old", "$old")
+    let covers = Vec.new<Bar>()
+    for (label, set, state, tone) in [
+        ("itch.io, declares AI", "results6", "disclosed", "is-pen"),
+        ("itch.io, declares &ldquo;No AI&rdquo;", "results6", "no-ai-declared", "is-form"),
+        ("itch.io, says nothing", "results6", "not-disclosed", ""),
+        ("Steam, declares AI", "results7", "disclosed", "is-pen"),
+        ("Steam, says nothing", "results7", "not-disclosed", ""),
+    ] {
+        let v = at(d.det, "$set > by_state > $state")?
+        let share = f_at(v, "frac_ge_0.5")? * 100.0
+        covers.push(Bar { label: label.clone(), detail: "${n_at(v, "n")?} covers", value: share, text: "${fixed(share, 1)}%", tone: tone.clone() })
+    }
+    put(mut vars, "covers.bars", bars(covers))
+    put(mut vars, "judged.itch", verdict_marks(d, "verdicts")?)
+    put(mut vars, "judged.steam", verdict_marks(d, "steam_silent")?)
+    put(mut vars, "judged.total", "${n_at(d.judge, "itch_queue_rows")? + n_at(d.judge, "steam_silent > n")?}")
+    put(mut vars, "judged.rows", judged_rows(d)?)
+
+    // The research page
+    let three = ["disclosed", "no-ai-declared", "not-disclosed"].to_vec()
+    let pair = ["disclosed", "not-disclosed"].to_vec()
+    for (name, set) in [("text", "results5"), ("covers", "results6"), ("steam", "results7")] {
+        put(mut vars, "$name.state", score_table(d, set, "by_state", "The page says")?)
+        put(mut vars, "$name.year", score_table(d, set, "by_cohort", "Release year")?)
+        put(mut vars, "$name.cross", if name == "steam" { cross_table(d, set, pair.clone())? } else { cross_table(d, set, three.clone())? })
+    }
+
+    sweep_parts(d, mut vars)?
+    move vars
+}
+
+pub fn later_with_year(c: Census) -> u64 {
+    let n: u64 = 0
+    for g in c.games { if g.group == "later" && g.year > 0 { n += 1 } }
+    n
+}

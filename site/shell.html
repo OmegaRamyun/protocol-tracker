@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{page.title}}</title>
+<meta name="description" content="{{page.description}}">
+<link rel="canonical" href="{{page.url}}">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="{{root}}favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="{{page.type}}">
+<meta property="og:site_name" content="The Protocol Census">
+<meta property="og:title" content="{{page.title}}">
+<meta property="og:description" content="{{page.description}}">
+<meta property="og:url" content="{{page.url}}">
+<meta property="og:image" content="{{page.image}}">
+<meta property="og:image:width" content="2048">
+<meta property="og:image:height" content="1152">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="{{root}}fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v={{stamp.styles}}">
+<link rel="stylesheet" href="{{root}}versions.css?v={{stamp.versions}}">{{page.script}}
+</head>
+<body>
+<a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+{{page.strip}}<div class="page">
+  <header class="masthead">
+    <a class="brand" href="./"><svg viewBox="0 0 64 44" width="35" height="24" aria-hidden="true"><ellipse cx="32" cy="22" rx="32" ry="22" fill="#1f37d0"/><path transform="translate(7.5 14.4) scale(.288)" d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="#fff"/></svg>The Protocol Census</a>
+    {{page.menu}}
+    <nav class="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="{{home}}#ai">AI</a></li>
+        <li><a href="{{home}}#word">The word</a></li>
+        <li><a href="{{home}}#explorer">Search</a></li>
+        <li><a href="{{home}}#data">Data</a></li>
+        <li><a href="methodology.html"{{nav.methodology}}>Methodology</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+{{page.body}}
+  </main>
+</div>
+
+<footer class="page">
+  <div class="site-footer">
+    <div>
+      <ul role="list">
+        <li><a href="methodology.html">Methodology</a></li>
+        <li><a href="research.html">Research tables</a></li>
+        <li><a href="{{root}}writeup.html">Write-up</a></li>
+        <li><a href="https://github.com/OmegaRamyun/protocol-tracker">GitHub</a></li>
+      </ul>
+      <p>This site was researched, written and built with AI assistance, then checked against the published data. The irony is noted. The numbers are checkable either way.</p>
+    </div>
+    <span class="sign-off">&gt;Protocol</span>
+  </div>
+</footer>
+</body>
+</html>

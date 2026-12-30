@@ -1,0 +1,43 @@
+{
+  "current": "v3",
+  "versions": [
+    {
+      "id": "v3",
+      "number": 3,
+      "name": "Disclosed is the floor",
+      "date": "2026-12-29",
+      "games": 2193,
+      "note": ""
+    },
+    {
+      "id": "v2",
+      "number": 2,
+      "name": "The recount",
+      "date": "2026-12-22",
+      "games": 2184,
+      "note": "It&rsquo;s kept as it was on December 23, 2026."
+    },
+    {
+      "id": "v1",
+      "number": 1,
+      "name": "The first count",
+      "date": "2026-12-15",
+      "games": 1076,
+      "note": "It&rsquo;s kept as it was on December 21, 2026. Later versions corrected some of it."
+    }
+  ],
+  "forwards": [
+    {
+      "from": "v3.html",
+      "to": "./",
+      "title": "Census Protocol 3: Disclosed Is the Floor",
+      "about": "2,193 games named Protocol, how many declare AI, and how many more look machine-made."
+    },
+    {
+      "from": "recount.html",
+      "to": "v2/recount.html",
+      "title": "Census Protocol 2: The Recount",
+      "about": "We went back through itch.io and the count doubled to 2,184 games named Protocol."
+    }
+  ]
+}

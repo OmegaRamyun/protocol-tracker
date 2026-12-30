@@ -1,0 +1,244 @@
+namespace census_gen
+
+// The charts. Everything is plain HTML drawn by styles.css: one oval is always one game.
+
+const MUSTACHE: str = "<svg viewBox=\"0 0 170 42\" aria-hidden=\"true\"><path d=\"M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z\" fill=\"currentColor\"/></svg>"
+
+pub fn marks(n: u64, kind: str) -> str {
+    let out = ""
+    for _i in 0..n {
+        out.push(if kind.is_empty() { "<i></i>" } else { "<i class=\"$kind\"></i>" })
+    }
+    move out
+}
+
+pub fn ovals(inner: str) -> str { "<span class=\"ovals\" aria-hidden=\"true\">$inner</span>" }
+
+pub fn year_stacks(c: Census, surge: u64) -> str {
+    let out = ""
+    let first = c.first_year()
+    let i: u64 = 0
+    for y in first..=c.year + 2 {
+        let key = if y == c.year + 1 { "later" } else if y == c.year + 2 { "unknown" } else { "$y" }
+        let label = if key == "later" { "Later" } else if key == "unknown" { "No year" } else { key.clone() }
+        let state = if key == "later" { " is-later" } else if key == "unknown" { " is-unknown" }
+            else if y >= surge { " is-recent" } else { "" }
+        let inner = ""
+        let n: u64 = 0
+        for g in c.games {
+            if g.group != key { continue }
+            if g.name == "mustache protocol" {
+                inner.push("<i class=\"is-pinned\" style=\"--k:${n % 9}\"><span class=\"pin\">$MUSTACHE<strong>Mustache Protocol</strong>November 11, 2026</span></i>")
+            } else { inner.push("<i></i>") }
+            n += 1
+        }
+        let name = if n > 0 { "<a class=\"yr\" href=\"?year=$key#explorer\" data-year=\"$key\">$label</a>" }
+            else { "<span class=\"yr\">$label</span>" }
+        let empty = if y > c.year { " is-empty" } else { "" }
+        let unit = if n == 1 { "game" } else { "games" }
+        out.push("            <li class=\"year$state\" style=\"--i:$i\">$name<span class=\"n\">${thousands(n)}<span class=\"visually-hidden\"> $unit</span></span><span class=\"ovals$empty\" aria-hidden=\"true\">$inner</span></li>\n")
+        i += 1
+    }
+    move out
+}
+
+pub struct Bar {
+    label: str,
+    detail: str = "",
+    value: f64,
+    max: f64 = 100.0,
+    upto: f64 = 0.0, // for a range: the far end
+    text: str,
+    tone: str = "",
+}
+
+pub fn bar_mark(value: f64, max: f64, upto: f64, tone: str) -> str {
+    let range = if upto > 0.0 { ";--to:${fixed(upto, 3)}" } else { "" }
+    let kind = if upto > 0.0 { " is-range" } else { "" }
+    let hue = if tone.is_empty() { "" } else { " $tone" }
+    "<span class=\"bar$hue$kind\" style=\"--v:${fixed(value, 4)};--max:${fixed(max, 4)}$range\"></span>"
+}
+
+// Labels and details arrive as HTML.
+pub fn bars(rows: Vec<Bar>) -> str {
+    let out = ""
+    for r in rows {
+        let detail = if r.detail.is_empty() { "" } else { "<span class=\"detail\">${r.detail}</span>" }
+        out.push("              <tr><th scope=\"row\">${r.label}$detail</th><td>${bar_mark(r.value, r.max, r.upto, r.tone)}</td><td class=\"num\">${r.text}</td></tr>\n")
+    }
+    move out
+}
+
+pub fn store_bars(c: Census) -> str {
+    let names = ["itch.io", "Steam", "Game Jolt", "App Store", "Google Play"]
+    let list = Vec.new<Tally>()
+    for name in names { list.push(Tally { key: name.clone(), before: 0, since: c.in_store(name) }) }
+    list.sort_by { (a: Tally, b: Tally) -> std.Ordering => b.since.cmp(a.since) }
+    list.push(Tally { key: "elsewhere", before: 0, since: c.in_store("elsewhere") })
+    let rows = Vec.new<Bar>()
+    for s in list {
+        let away = s.key == "elsewhere"
+        let label = if away { "Elsewhere" } else { s.key.clone() }
+        rows.push(Bar {
+            label: "<a href=\"?store=${s.key.replace(" ", "%20")}#explorer\">$label</a>",
+            detail: if away { "Consoles, GOG, Epic and others" } else { "" },
+            value: s.since.to_f64(), max: c.games.len().to_f64(), text: thousands(s.since),
+        })
+    }
+    bars(rows)
+}
+
+pub fn store_choices(c: Census) -> str {
+    let out = "                <label class=\"choice\"><input type=\"radio\" name=\"store\" value=\"\" checked>Any</label>\n"
+    for name in ["itch.io", "Steam", "Game Jolt", "App Store", "Google Play", "elsewhere"] {
+        let label = if name == "elsewhere" { "Elsewhere" } else { name }
+        out.push("                <label class=\"choice\"><input type=\"radio\" name=\"store\" value=\"$name\">$label <span>${thousands(c.in_store(name))}</span></label>\n")
+    }
+    move out
+}
+
+pub fn year_options(c: Census) -> str {
+    let out = "<option value=\"\">Any year</option>"
+    let y = c.year
+    while y > 1950 {
+        let n = c.in_group("$y")
+        if n > 0 { out.push("<option value=\"$y\">$y (${thousands(n)})</option>") }
+        y -= 1
+    }
+    out.push("<option value=\"later\">Not out yet (${thousands(c.in_group("later"))})</option>")
+    out.push("<option value=\"unknown\">No year found (${thousands(c.in_group("unknown"))})</option>")
+    move out
+}
+
+pub fn first_rows(c: Census, n: u64) -> str {
+    let out = ""
+    for i in 0..std.num.min(n, c.games.len()) {
+        let g = c.games[i]
+        out.push("            <tr><th scope=\"row\">${esc(g.title)}</th><td>${esc(std.text.join(g.stores, ", "))}</td><td class=\"num\">${year_text(g)}</td></tr>\n")
+    }
+    move out
+}
+
+// "echo protocol" -> "Echo Protocol"
+pub fn title_case(name: str) -> str {
+    let out = Vec.new<str>()
+    for w in name.split(" ") {
+        out.push(match w { "ai" | "scp" | "exe" | "sfx" => ascii_upper(w), _ => capital(w) })
+    }
+    std.text.join(out, " ")
+}
+
+pub fn ascii_upper(s: str) -> str {
+    let out = std.bytes.Bytes.new()
+    for i in 0..s.len() {
+        let b = s.byte(i)
+        out.push_byte(if b >= 97 && b <= 122 { b - 32 } else { b })
+    }
+    out.to_str() ?? ""
+}
+
+pub fn partner_rows(partners: Vec<Tally>, n: u64) -> str {
+    let out = ""
+    for i in 0..std.num.min(n, partners.len()) {
+        let p = partners[i]
+        let row = "${marks(p.before, "is-before")}${marks(p.since, "")}"
+        out.push("            <tr><th scope=\"row\"><a href=\"?q=${p.key}#explorer\">${title_case(p.key)}</a></th><td>${ovals(row)}</td><td class=\"num\">${p.before}</td><td class=\"num\">${p.since}</td></tr>\n")
+    }
+    move out
+}
+
+pub fn namesake_rows(c: Census, name: str, n: u64) -> str {
+    let out = ""
+    let shown: u64 = 0
+    // Oldest first, then the ones with no year.
+    for pass in 0..2u64 {
+        for step in 0..c.year + 100 {
+            if pass == 1 && step > 0 { break }
+            if pass == 0 && step < 1950 { continue }
+            for g in c.games {
+                if shown >= n || g.name != name || g.year != (if pass == 0 { step } else { 0u64 }) { continue }
+                out.push("          <li><strong>${esc(g.title)}</strong><span>${esc(std.text.join(g.stores, ", "))}, ${year_text(g).replace("No ", "no ").replace("Not ", "not ")}</span></li>\n")
+                shown += 1
+            }
+        }
+    }
+    move out
+}
+
+pub struct Table { head: Vec<str>, rows: Vec<Vec<str>> }
+
+pub fn Table.parse(text: str) -> Table {
+    let all = parse_csv(text)
+    let head = if all.len() > 0 { all[0].clone() } else { Vec.new<str>() }
+    let rows = Vec.new<Vec<str>>()
+    for i in 1..all.len() { rows.push(all[i].clone()) }
+    Table { head: move head, rows: move rows }
+}
+
+// The cell under a column, in the first row that starts with key. Stops the build if there is none.
+pub fn Table.cell(t: Table, key: str, column: str) -> str fails { Missing } {
+    let at = t.column(column)?
+    for r in t.rows { if r.len() > at && (r[0] == key || (r.len() > 1 && r[1] == key)) { return r[at].clone() } }
+    fail Missing { what: "a row for $key" }
+}
+
+pub fn Table.column(t: Table, name: str) -> u64 fails { Missing } {
+    for i in 0..t.head.len() { if t.head[i] == name { return i } }
+    fail Missing { what: "a column called $name" }
+}
+
+pub fn Table.sum(t: Table, key: str, from: u64, to: u64) -> u64 fails { Missing } {
+    let n: u64 = 0
+    for y in from..=to { n += num(t.cell(key, "$y")?) }
+    n
+}
+
+pub fn race_rows(t: Table, from: u64, to: u64) -> str fails { Missing } {
+    let out = ""
+    for y in from..=to {
+        let a = num(t.cell("protocol", "$y")?)
+        let b = num(t.cell("any official", "$y")?)
+        out.push("              <tr><th scope=\"row\">$y</th><td>${ovals(marks(a, ""))}${ovals(marks(b, "is-before"))}</td><td class=\"num\">$a</td><td class=\"num\">$b</td></tr>\n")
+    }
+    move out
+}
+
+pub fn fad_head(from: u64, to: u64) -> str {
+    let out = "<tr><th scope=\"col\">Word</th>"
+    for y in from..=to { out.push("<th scope=\"col\" class=\"num\">$y</th>") }
+    out.push("</tr>")
+    move out
+}
+
+pub fn fad_rows(t: Table, from: u64, to: u64) -> str fails { Missing } {
+    let group = t.column("group")?
+    let list = Vec.new<Tally>()
+    for r in t.rows {
+        if r[group] == "genre" || r[0] == "protocol" {
+            list.push(Tally { key: r[0].clone(), before: 0, since: num(t.cell(r[0], "$to")?) })
+        }
+    }
+    list.sort_by { (a: Tally, b: Tally) -> std.Ordering => b.since.cmp(a.since) }
+    let out = ""
+    for w in list {
+        let lead = if w.key == "protocol" { " class=\"is-lead\"" } else { "" }
+        out.push("            <tr$lead><th scope=\"row\">${title_case(w.key)}</th>")
+        for y in from..=to { out.push("<td class=\"num\">${t.cell(w.key, "$y")?}</td>") }
+        out.push("</tr>\n")
+    }
+    move out
+}
+
+pub fn risers(t: Table, n: u64) -> str fails { Missing } {
+    let word = t.column("word")?
+    let was = t.column("per_10000_2019_2024")?
+    let now = t.column("per_10000_2025_2026")?
+    let times = t.column("times")?
+    let out = ""
+    for i in 0..std.num.min(n, t.rows.len()) {
+        let r = t.rows[i]
+        let lead = if r[word] == "protocol" { " class=\"is-lead\"" } else { "" }
+        out.push("              <tr$lead><th scope=\"row\">${title_case(r[word])}</th><td class=\"num\">${fixed(std.num.parse_f64(r[was]) ?? 0.0, 1)}</td><td class=\"num\">${fixed(std.num.parse_f64(r[now]) ?? 0.0, 0)}</td><td class=\"num\">${fixed(std.num.parse_f64(r[times]) ?? 0.0, 1)}&times;</td></tr>\n")
+    }
+    move out
+}

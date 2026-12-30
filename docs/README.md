@@ -1,6 +1,6 @@
-# Redesign context bundle (Census V3)
+# Census V3 research
 
-For another agent/model redesigning the site. Start with `../census-v3.json` (machine-readable full stats/methods) and `../v3.html`.
+The files behind version 3. The site shows them on its [research page](https://omegaramyun.github.io/protocol-tracker/research.html), which is built from `detector-aggregates.json`, `judging-summary.json` and `raiw-summary.md`. `../census-v3.json` holds the full stats and methods.
 
 - `census-v3.md` — V3 draft document: headline numbers, methods, controls, cliff, protest, caveats, weakest links.
 - `census-v3-stats.json` — verified V2→V3 statistics block.
@@ -9,7 +9,7 @@ For another agent/model redesigning the site. Start with `../census-v3.json` (ma
 - `raiw-summary.md` — RAIW cover pass summary.
 - `disclosure-readme.md` — disclosure tooling readme.
 - `copypasta-and-prompts.md` — 1/4 posts + infographic prompts.
-- Posters: `../images/census-v3-post-1..4.jpg` (downloads on v3.html).
+- Posters: `../images/census-v3-post-1..4.jpg` (downloads on the front page).
 
-Not included (internal/large): raw covers, per-game detector rows, crawl corpora, Shade Protocol internal work (excluded by standing rule), judging queue CSV with URLs.
+Not included (internal/large): raw covers, per-game detector rows, crawl corpora, judging queue CSV with URLs.
 Caveats: detector scores are evidence, not verdicts; ~38% artwork FPR on Mesmer image; editable store assets; differing denominators.

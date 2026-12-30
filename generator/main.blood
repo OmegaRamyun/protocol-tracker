@@ -1,0 +1,164 @@
+namespace census_gen
+
+// Builds the Protocol Census site from its data files.
+//
+//   census-gen                 build the current version into the repository root
+//   census-gen --archive v3    freeze the current version into v3/
+//
+// It reads the data files and the templates in site/, and writes finished pages.
+// A figure that a template asks for and the data doesn't have stops the build.
+
+pub struct Built { file: str, text: str }
+
+pub fn load(root: str) -> Data needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    Data {
+        census: read_census(std.sys.Fs.read_text("$root/census.json")?)?,
+        v3: std.json.Value.parse(std.sys.Fs.read_text("$root/census-v3.json")?)?,
+        det: std.json.Value.parse(std.sys.Fs.read_text("$root/docs/detector-aggregates.json")?)?,
+        judge: std.json.Value.parse(std.sys.Fs.read_text("$root/docs/judging-summary.json")?)?,
+        stats: std.json.Value.parse(std.sys.Fs.read_text("$root/stats.json")?)?,
+        sweep: std.json.Value.parse(std.sys.Fs.read_text("$root/data.json")?)?,
+        versions: std.json.Value.parse(std.sys.Fs.read_text("$root/site/versions.json")?)?,
+        similar: Table.parse(std.sys.Fs.read_text("$root/similar-words.csv")?),
+        itch: Table.parse(std.sys.Fs.read_text("$root/itch-all-words.csv")?),
+    }
+}
+
+// A short name for a file's contents, so browsers fetch it again only when it changes.
+pub fn stamp(text: str) -> str {
+    let h: u64 = 14695981039346656037
+    for i in 0..text.len() { h = mix(h ^ text.byte(i).to_u64()) }
+    let out = ""
+    for i in 0..8u64 { out.push("0123456789abcdef"[((h >> (i * 4)) & 15)..((h >> (i * 4)) & 15) + 1]) }
+    move out
+}
+
+@overflow(wrap)
+pub fn mix(h: u64) -> u64 { h * 1099511628211 }
+
+// Puts a page's body in the shared frame. An archived copy sits one folder down.
+pub fn frame(page: Page, shell: str, vars: Map<str, str>, d: Data, archive: str) -> str fails { Missing } {
+    let base = "https://omegaramyun.github.io/protocol-tracker/"
+    let v = vars.clone()
+    let up = if archive.is_empty() { "" } else { "../" }
+    let folder = if archive.is_empty() { "" } else { "$archive/" }
+    let current = text_at(d.versions, "current")?
+    v.insert("root", up.clone())
+    v.insert("page.title", fill(page.title, v, d)?)
+    v.insert("page.description", fill(page.description, v, d)?)
+    v.insert("page.type", page.kind.clone())
+    v.insert("page.url", if page.file == "index.html" { "$base$folder" } else { "$base$folder${page.file}" })
+    v.insert("page.image", if page.image.starts_with("images/") { "$base${page.image}" } else { "$base$folder${page.image}?v=${d.census.date}" })
+    v.insert("page.strip", if archive.is_empty() { "" } else { "$OPEN_MARK${archive_strip(d, archive)?}$CLOSE_MARK\n\n" })
+    v.insert("page.menu", if archive.is_empty() { version_menu(d, current, "")? } else { "" })
+    v.insert("page.script", if page.file == "index.html" { "\n<script src=\"search.js?v=${vars.lookup("stamp.search") ?? ""}\" defer></script>" } else { "" })
+    for name in ["methodology", "research"] {
+        v.insert("nav.$name", if page.file == "$name.html" { " aria-current=\"page\"" } else { "" })
+    }
+    // On the front page the menu's links stay on the page.
+    v.insert("home", if page.file == "index.html" { "" } else { "./" })
+    v.insert("page.body", fill(page.body, v, d)?)
+    fill(shell, v, d)?
+}
+
+pub fn build(root: str, archive: str) -> Vec<Built> needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad, Missing } {
+    let d = load(root)?
+    let vars = figures(d)?
+    vars.insert("raiw", research_notes(std.sys.Fs.read_text("$root/docs/raiw-summary.md")?))
+    let styles = std.sys.Fs.read_text("$root/styles.css")?
+    let search = std.sys.Fs.read_text("$root/search.js")?
+    vars.insert("stamp.styles", stamp(styles))
+    vars.insert("stamp.search", stamp(search))
+    vars.insert("stamp.versions", stamp(std.sys.Fs.read_text("$root/versions.css")?))
+
+    let out = Vec.new<Built>()
+    let shell = std.sys.Fs.read_text("$root/site/shell.html")?
+    let to = if archive.is_empty() { "" } else { "$archive/" }
+    for file in ["index.html", "methodology.html", "research.html", "writeup.html"] {
+        if file == "writeup.html" && !archive.is_empty() { continue }
+        let page = read_page(file, std.sys.Fs.read_text("$root/site/$file")?)?
+        out.push(Built { file: "$to$file", text: frame(page, shell, vars, d, archive)? })
+    }
+    let last = text_at(d.versions, "versions > 1 > date")?
+    out.push(Built { file: "${to}titles.json", text: d.census.titles_json(last) })
+
+    if !archive.is_empty() {
+        // The copy keeps its own styles, search and data, so nothing done later can change it.
+        out.push(Built { file: "${to}styles.css", text: styles.replace("url(\"fonts/", "url(\"../fonts/") })
+        out.push(Built { file: "${to}search.js", text: move search })
+        for name in ["census.csv", "census.json", "census-v3.json", "partner-words.csv", "stats.json"] {
+            out.push(Built { file: "$to$name", text: std.sys.Fs.read_text("$root/$name")? })
+        }
+        return move out
+    }
+
+    let surge = n_at(d.stats, "surge_start_year")?
+    out.push(Built { file: "partner-words.csv", text: partners_csv(d.census.partners(surge), surge, d.census.year) })
+    out.push(Built { file: "404.html", text: fill(std.sys.Fs.read_text("$root/site/404.html")?, vars, d)? })
+    let forwards = at(d.versions, "forwards")?
+    for i in 0..forwards.len() {
+        let from = text_at(forwards, "$i > from")?
+        let page = forward_page(from, text_at(forwards, "$i > to")?, text_at(forwards, "$i > title")?, text_at(forwards, "$i > about")?).replace("infographic.jpg", "infographic.jpg?v=${d.census.date}")
+        out.push(Built { file: move from, text: move page })
+    }
+
+    // Older versions only get a fresh dropdown.
+    let current = text_at(d.versions, "current")?
+    let list = at(d.versions, "versions")?
+    for i in 0..list.len() {
+        let id = text_at(list, "$i > id")?
+        if id == current { continue }
+        let strip = archive_strip(d, id)?
+        for entry in std.sys.Fs.list("$root/$id")? {
+            if !entry.name.ends_with(".html") { continue }
+            let html = std.sys.Fs.read_text("$root/$id/${entry.name}")?
+            out.push(Built { file: "$id/${entry.name}", text: refresh_strip(html, strip)? })
+        }
+    }
+    move out
+}
+
+// The cover-detector notes are Markdown. The page has its own introduction, so this starts at their first table.
+pub fn research_notes(text: str) -> str {
+    let cut = text.find("\n## ") ?? 0
+    md.to_html(text[cut..text.len()].clone())
+        .replace("<h2>", "<h4>").replace("</h2>", "</h4>")
+        .replace("<table>", "<div class=\"table-scroll\"><table>").replace("</table>", "</table></div>")
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        let args = std.os.args()
+        let root = "."
+        let archive = ""
+        let i: u64 = 0
+        while i + 1 < args.len() {
+            if args[i] == "--root" { root = args[i + 1].clone() }
+            if args[i] == "--archive" { archive = args[i + 1].clone() }
+            i += 2
+        }
+        try {
+            let pages = build(root, archive)?
+            if !archive.is_empty() {
+                std.sys.Fs.make_dir_all("$root/$archive")?
+                let _ = std.sys.Fs.copy_file("$root/infographic.jpg", "$root/$archive/infographic.jpg")?
+            }
+            let changed: u64 = 0
+            for p in pages {
+                let path = "$root/${p.file}"
+                let old = std.sys.Fs.read_text(path) ?? ""
+                if old == p.text { continue }
+                std.sys.write_text(path, p.text)?
+                std.sys.Stdio.write_out("${p.file}\n")?
+                changed += 1
+            }
+            std.sys.Stdio.write_out("${pages.len()} files checked, $changed changed.\n")?
+            0
+        } catch {
+            Missing { what } => { std.sys.Stdio.eprintln("The build stopped: the data has no $what."); 1 }
+            std.json.Bad { .. } => { std.sys.Stdio.eprintln("The build stopped: a JSON file can't be read."); 1 }
+            std.sys.IoError { .. } => { std.sys.Stdio.eprintln("The build stopped: a file is missing or can't be written."); 1 }
+            std.Malformed { .. } => { std.sys.Stdio.eprintln("The build stopped: a file isn't plain text."); 1 }
+        }
+    }
+}

@@ -1,60 +1,72 @@
 {
-  "schema_version": 1,
-  "census_date": "2026-12-22",
+  "schema_version": 2,
   "baseline": {
     "count": 990,
     "date": "2026-11-15"
   },
-  "recount": {
-    "date": "2026-12-22",
-    "found": 1118,
-    "previous_total": 1079,
-    "previous_date": "2026-12-21"
-  },
   "surge_start_year": 2025,
-  "ai_disclosure": {
-    "steam_2026": {
-      "year": 2026,
-      "disclosed": 68,
-      "total": 121,
-      "percent": 56.2,
-      "benchmark_multiplier_min": 1.4,
-      "benchmark_multiplier_max": 1.82
+  "words_year": 2026,
+  "ai_year": 2026,
+  "count_history": [
+    {
+      "label": "First count",
+      "date": "2026-11-15",
+      "games": 990
     },
-    "benchmarks": [
-      {
-        "kind": "latest_month",
-        "period": "October 2026",
-        "percent": 49.9,
-        "source": "u/ploz count, via Dexerto",
-        "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
-      },
-      {
-        "kind": "year_to_date",
-        "period": "January to early November 2026",
-        "percent": 40.1,
-        "source": "u/ploz count, via Dexerto",
-        "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
-      },
-      {
-        "kind": "earlier",
-        "period": "January to July 2026",
-        "percent": 30.8,
-        "source": "Haro census",
-        "url": "https://fragwyz.substack.com/p/three-years-of-ai-on-steam"
-      }
-    ],
-    "steam_all": {
-      "disclosed": 160,
-      "total": 408,
-      "percent": 39.2
+    {
+      "label": "Version 1",
+      "date": "2026-12-15",
+      "games": 1076
     },
-    "itch_all": {
-      "disclosed": 166,
-      "total": 448,
-      "percent": 37.1
+    {
+      "label": "Before the recount",
+      "date": "2026-12-21",
+      "games": 1079
+    },
+    {
+      "label": "Version 2",
+      "date": "2026-12-22",
+      "games": 2184
+    }
+  ],
+  "itch_page_rate": {
+    "counted": "2026-12-21",
+    "note": "itch.io pages with Protocol in the address, per 10,000 pages made that year",
+    "per_10000": {
+      "2018": 0.4839,
+      "2019": 1.0942,
+      "2020": 1.759,
+      "2021": 1.4268,
+      "2022": 1.542,
+      "2023": 2.5347,
+      "2024": 3.9169,
+      "2025": 11.2319,
+      "2026": 15.5479
     }
   },
+  "ai_benchmarks": [
+    {
+      "kind": "latest_month",
+      "period": "October 2026",
+      "percent": 49.9,
+      "source": "u/ploz count, via Dexerto",
+      "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
+    },
+    {
+      "kind": "year_to_date",
+      "period": "January to early November 2026",
+      "percent": 40.1,
+      "source": "u/ploz count, via Dexerto",
+      "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
+    },
+    {
+      "kind": "earlier",
+      "period": "January to July 2026",
+      "percent": 30.8,
+      "source": "Haro census",
+      "url": "https://fragwyz.substack.com/p/three-years-of-ai-on-steam"
+    }
+  ],
   "template_words": {
     "source": "GIES, September 29, 2026",
     "scope": "Steam titles by year",

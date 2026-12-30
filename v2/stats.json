@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "census_date": "2026-12-22",
+  "baseline": {
+    "count": 990,
+    "date": "2026-11-15"
+  },
+  "recount": {
+    "date": "2026-12-22",
+    "found": 1118,
+    "previous_total": 1079,
+    "previous_date": "2026-12-21"
+  },
+  "surge_start_year": 2025,
+  "ai_disclosure": {
+    "steam_2026": {
+      "year": 2026,
+      "disclosed": 68,
+      "total": 121,
+      "percent": 56.2,
+      "benchmark_multiplier_min": 1.4,
+      "benchmark_multiplier_max": 1.82
+    },
+    "benchmarks": [
+      {
+        "kind": "latest_month",
+        "period": "October 2026",
+        "percent": 49.9,
+        "source": "u/ploz count, via Dexerto",
+        "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
+      },
+      {
+        "kind": "year_to_date",
+        "period": "January to early November 2026",
+        "percent": 40.1,
+        "source": "u/ploz count, via Dexerto",
+        "url": "https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/"
+      },
+      {
+        "kind": "earlier",
+        "period": "January to July 2026",
+        "percent": 30.8,
+        "source": "Haro census",
+        "url": "https://fragwyz.substack.com/p/three-years-of-ai-on-steam"
+      }
+    ],
+    "steam_all": {
+      "disclosed": 160,
+      "total": 408,
+      "percent": 39.2
+    },
+    "itch_all": {
+      "disclosed": 166,
+      "total": 448,
+      "percent": 37.1
+    }
+  },
+  "template_words": {
+    "source": "GIES, September 29, 2026",
+    "scope": "Steam titles by year",
+    "start_year": 2021,
+    "end_year": 2025,
+    "words": [
+      {
+        "word": "Survivors",
+        "start": 3,
+        "end": 90
+      },
+      {
+        "word": "Backrooms",
+        "start": 1,
+        "end": 66
+      },
+      {
+        "word": "Idle",
+        "start": 20,
+        "end": 96
+      },
+      {
+        "word": "Cozy",
+        "start": 3,
+        "end": 41
+      }
+    ]
+  },
+  "platforms_note": "Google Play has no public search API, so its figure is from the November count. A manual search on December 13 found more titles there that are still waiting to be verified.",
+  "mustache_protocol": {
+    "title": "Mustache Protocol",
+    "star": "Henry Cavill",
+    "built_with": "Antigravity and other AI tools on a Googlebook",
+    "cause": "Movember",
+    "live_date": "2026-11-11",
+    "donation_per_play_usd": 11,
+    "campaign_start": "2026-11-11",
+    "campaign_end": "2026-11-30",
+    "donation_cap_usd": 500000,
+    "hook_line": "The star of a phenomenon nobody saw coming."
+  }
+}

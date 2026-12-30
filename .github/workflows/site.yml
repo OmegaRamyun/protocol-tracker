@@ -1,0 +1,62 @@
+name: Rebuild the site
+
+# Runs when a sweep or a person changes the data, the wording or the styles on main.
+# It rebuilds the pages and commits the ones that changed.
+on:
+  push:
+    branches: [main]
+    paths:
+      - census.json
+      - census-v3.json
+      - data.json
+      - stats.json
+      - similar-words.csv
+      - itch-all-words.csv
+      - docs/**
+      - site/**
+      - styles.css
+      - versions.css
+      - search.js
+      - generator/census-gen
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build and commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # If main moves while this runs, start again from the new main.
+          for attempt in 1 2 3; do
+            ./generator/census-gen
+            git add -A
+            if git diff --cached --quiet; then
+              echo "The pages are already up to date."
+              exit 0
+            fi
+            git commit -q -m "Rebuild the pages"
+            if git push -q origin HEAD:main; then
+              # A push made with this token may not start a Pages build by itself.
+              gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Pages will pick this up by itself."
+              exit 0
+            fi
+            git fetch -q --depth 1 origin main
+            git reset -q --hard origin/main
+          done
+          echo "main kept moving, so nothing was pushed. The next change runs this again."
+          exit 1

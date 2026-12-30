@@ -1,0 +1,165 @@
+namespace census_gen
+
+// Text, numbers and dates. Nothing here knows about games.
+
+pub fn esc(s: str) -> str {
+    s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("\"", "&quot;")
+}
+
+// Store search results arrive with HTML entities already in them.
+pub fn unesc(s: str) -> str {
+    s.replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", "\"").replace("&#39;", "'").replace("&amp;", "&")
+}
+
+pub fn json_str(s: str) -> str { std.json.encode<str>(s) }
+
+// 2193 -> "2,193"
+pub fn thousands(n: u64) -> str {
+    let digits = "$n"
+    let out = ""
+    let i: u64 = 0
+    while i < digits.len() {
+        if i > 0 && (digits.len() - i) % 3 == 0 { out.push(",") }
+        out.push(digits[i..i + 1])
+        i += 1
+    }
+    move out
+}
+
+// Rounds half up, in whole numbers, so 151 of 391 is always 38.6.
+pub fn ratio(n: u64, d: u64, places: u64) -> str {
+    if d == 0 { return "0" }
+    let scale: u64 = 1
+    for _i in 0..places { scale *= 10 }
+    let v = (n * scale * 2 + d) / (d * 2)
+    let whole = v / scale
+    if places == 0 { return "$whole" }
+    let frac = ""
+    std.text.push_u64_pad_start(mut frac, v % scale, places, std.text.Char('0'))
+    "$whole.$frac"
+}
+
+pub fn pct1(n: u64, d: u64) -> str { ratio(n * 100, d, 1) }
+pub fn pct0(n: u64, d: u64) -> str { ratio(n * 100, d, 0) }
+
+// A decimal number to a fixed number of places.
+pub fn fixed(x: f64, places: u64) -> str {
+    let scale: u64 = 1
+    for _i in 0..places { scale *= 10 }
+    // The tiny nudge keeps values written as 0.8645 from landing just under the half.
+    let v = std.f64.round(x * scale.to_f64() + 0.0000001).to_u64()
+    ratio(v, scale, places)
+}
+
+pub fn number_word(n: u64) -> str {
+    match n {
+        0 => "zero", 1 => "one", 2 => "two", 3 => "three", 4 => "four", 5 => "five", 6 => "six",
+        7 => "seven", 8 => "eight", 9 => "nine", 10 => "ten", 11 => "eleven", 12 => "twelve",
+        _ => thousands(n),
+    }
+}
+
+pub fn capital(s: str) -> str {
+    if s.is_empty() { return "" }
+    let b = s.byte(0)
+    if b < 97 || b > 122 { return s.clone() }
+    let out = ""
+    out.push_byte(b - 32)
+    out.push(s[1..s.len()])
+    move out
+}
+
+pub fn list_words(words: Vec<str>) -> str {
+    let out = ""
+    let i: u64 = 0
+    while i < words.len() {
+        if i > 0 { out.push(if i + 1 == words.len() { " and " } else { ", " }) }
+        out.push(words[i])
+        i += 1
+    }
+    move out
+}
+
+pub fn month_name(m: u64) -> str {
+    match m {
+        1 => "January", 2 => "February", 3 => "March", 4 => "April", 5 => "May", 6 => "June",
+        7 => "July", 8 => "August", 9 => "September", 10 => "October", 11 => "November", 12 => "December",
+        _ => "",
+    }
+}
+
+pub fn num(s: str) -> u64 { std.num.parse_u64(s) ?? 0 }
+
+// "2026-12-28" -> "December 28"
+pub fn month_day(iso: str) -> str {
+    if iso.len() < 10 { return iso.clone() }
+    "${month_name(num(iso[5..7]))} ${num(iso[8..10])}"
+}
+
+// "2026-12-28" -> "December 28, 2026"
+pub fn long_date(iso: str) -> str {
+    if iso.len() < 10 { return iso.clone() }
+    "${month_day(iso)}, ${iso[0..4]}"
+}
+
+// "2026-12-29T20:12:21+00:00" -> "December 29, 2026 at 8:12 p.m. UTC"
+pub fn sweep_time(iso: str) -> str {
+    if iso.len() < 16 { return long_date(iso) }
+    let h = num(iso[11..13])
+    let half = if h >= 12 { "p.m." } else { "a.m." }
+    let h12 = if h % 12 == 0 { 12u64 } else { h % 12 }
+    "${long_date(iso)} at $h12:${iso[14..16]} $half UTC"
+}
+
+// The share of a normal curve further out than z on either side.
+pub fn two_sided_p(z: f64) -> f64 {
+    let x = (if z < 0.0 { 0.0 - z } else { z }) / std.f64.sqrt(2.0)
+    let t = 1.0 / (1.0 + 0.3275911 * x)
+    let poly = t * (0.254829592 + t * (-0.284496736 + t * (1.421413741 + t * (-1.453152027 + t * 1.061405429))))
+    poly * std.f64.exp(0.0 - x * x)
+}
+
+// One-sample z: how far a share is from a benchmark, in standard errors.
+pub fn z_score(n: u64, d: u64, benchmark_pct: f64) -> f64 {
+    let p = benchmark_pct / 100.0
+    (n.to_f64() / d.to_f64() - p) / std.f64.sqrt(p * (1.0 - p) / d.to_f64())
+}
+
+// 95% Wilson interval, as percentages.
+pub fn wilson(n: u64, d: u64) -> (f64, f64) {
+    let z = 1.96
+    let nn = d.to_f64()
+    let p = n.to_f64() / nn
+    let mid = p + z * z / (2.0 * nn)
+    let half = z * std.f64.sqrt(p * (1.0 - p) / nn + z * z / (4.0 * nn * nn))
+    let den = 1.0 + z * z / nn
+    ((mid - half) / den * 100.0, (mid + half) / den * 100.0)
+}
+
+pub fn parse_csv(text: str) -> Vec<Vec<str>> {
+    let rows = Vec.new<Vec<str>>()
+    let row = Vec.new<str>()
+    let field = std.bytes.Bytes.new()
+    let quoted = false
+    let i: u64 = 0
+    while i < text.len() {
+        let b = text.byte(i)
+        if quoted {
+            if b != 34 { field.push_byte(b) }
+            else if i + 1 < text.len() && text.byte(i + 1) == 34 { field.push_byte(34); i += 1 }
+            else { quoted = false }
+        } else if b == 34 { quoted = true }
+        else if b == 44 { row.push(field.to_str() ?? ""); field.clear() }
+        else if b == 10 {
+            row.push(field.to_str() ?? "")
+            field.clear()
+            rows.push(std.mem.take(mut row))
+        } else if b != 13 { field.push_byte(b) }
+        i += 1
+    }
+    if field.len() > 0 || row.len() > 0 {
+        row.push(field.to_str() ?? "")
+        rows.push(move row)
+    }
+    move rows
+}

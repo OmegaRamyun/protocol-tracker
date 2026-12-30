@@ -246,87 +246,6 @@
     color: var(--paper);
   }
 
-  /* The recount, sold like a sequel */
-  .promo {
-    background: var(--pen);
-    font-size: 0.9875rem;
-    line-height: 1.35;
-  }
-
-  .promo a {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem 1.25rem;
-    padding-block: 0.7rem;
-    color: var(--paper);
-    text-decoration: none;
-  }
-
-  .promo svg {
-    flex: none;
-    inline-size: 3.5rem;
-  }
-
-  .promo strong {
-    font-family: var(--wide);
-    font-stretch: 116%;
-    font-weight: 700;
-  }
-
-  .promo-text {
-    flex: 1;
-  }
-
-  .promo-text > * {
-    margin-inline-end: 0.5rem;
-  }
-
-  .promo-go {
-    flex: none;
-    font-weight: 600;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.25em;
-  }
-
-  .promo a:hover .promo-go {
-    text-decoration-thickness: 2px;
-  }
-
-  .promo a:focus-visible {
-    outline-color: var(--paper);
-    outline-offset: -4px;
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .promo a:hover svg {
-      animation: twitch 0.5s;
-    }
-  }
-
-  @keyframes twitch {
-    25% { rotate: -9deg; }
-    60% { rotate: 7deg; }
-  }
-
-  @media (max-width: 640px) {
-    .promo a {
-      flex-wrap: wrap;
-    }
-
-    .promo svg {
-      inline-size: 2.75rem;
-    }
-
-    .promo-text strong {
-      display: block;
-    }
-
-    .promo-go {
-      margin-inline-start: 4rem;
-    }
-  }
-
   .brand {
     display: inline-flex;
     align-items: center;
@@ -446,6 +365,10 @@
 
   .ovals .is-before {
     --fill: var(--ink);
+  }
+
+  .ovals .is-form {
+    --fill: var(--form);
   }
 
   .ovals .is-empty,
@@ -935,6 +858,14 @@
     background-color: transparent;
   }
 
+  /* A range: solid to the low end, striped to the high end */
+  .bar.is-range {
+    background:
+      linear-gradient(var(--fill) 0 0) no-repeat 0 / calc(var(--v) / var(--max, 100) * 100%) 100%,
+      repeating-linear-gradient(115deg, var(--fill) 0 2px, transparent 2px 5px) no-repeat 0 / calc(var(--to) / var(--max, 100) * 100%) 100%,
+      var(--wash-deep);
+  }
+
   @media (max-width: 560px) {
     .bars tr {
       display: grid;
@@ -974,8 +905,63 @@
 
   .ovals-large + .chart-title,
   .ovals-large + .table,
-  .table + .chart-title {
+  .table + .chart-title,
+  .files + .chart-title,
+  .legend-below + .chart-title {
     margin-block-start: 2rem;
+  }
+
+  .legend + .chart-title,
+  .legend + .table {
+    margin-block-start: 1rem;
+  }
+
+  .legend-below {
+    margin-block-start: 0.9rem;
+  }
+
+  /* A caveat worth stopping at */
+  .aside {
+    padding: 0.85rem 1.1rem;
+    background: var(--wash);
+  }
+
+  /* The full numbers, one tap away */
+  .more {
+    margin-block-start: 1.25rem;
+    border-block: 1px solid var(--line-soft);
+  }
+
+  .more summary {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-block-size: 2.75rem;
+    color: var(--pen);
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .more summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .more summary::before {
+    content: "";
+    inline-size: 0.5rem;
+    block-size: 0.5rem;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    rotate: -45deg;
+  }
+
+  .more[open] summary::before {
+    rotate: 45deg;
+  }
+
+  .more .table-scroll + .note {
+    margin-block: 0.75rem 1rem;
   }
 
   @media (max-width: 560px) {
@@ -1029,7 +1015,11 @@
     }
 
     .race th,
-    .race td {
+    .race td,
+    .cliff th,
+    .cliff td,
+    .compact th,
+    .compact td {
       padding-inline-end: 0.75rem;
     }
 
@@ -1046,6 +1036,38 @@
       padding-inline-end: 0.3rem;
       font-size: 0.8125rem;
     }
+  }
+
+  /* Detector scores: two lanes a year */
+  .cliff {
+    margin-block-start: 0.75rem;
+  }
+
+  .cliff tbody td:not(.num) {
+    inline-size: 100%;
+  }
+
+  .cliff tbody th {
+    white-space: nowrap;
+  }
+
+  .cliff .bar {
+    block-size: 0.625rem;
+  }
+
+  .cliff .bar.is-pen + .bar {
+    margin-block-start: 3px;
+  }
+
+  .detail {
+    color: var(--ink-soft);
+    font-size: 0.875rem;
+  }
+
+  .compact .detail,
+  .answer td .detail {
+    display: block;
+    font-weight: 400;
   }
 
   /* Partner words */
@@ -1121,6 +1143,14 @@
     font-weight: 700;
     letter-spacing: -0.015em;
     line-height: 1.25;
+  }
+
+  .is-small strong {
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    font-stretch: 100%;
+    font-weight: 600;
+    letter-spacing: 0;
   }
 
   .namesakes span {
@@ -1568,9 +1598,14 @@
     line-height: 1.4;
   }
 
+  .table-scroll .num {
+    text-align: end;
+    white-space: nowrap;
+  }
+
   .table-scroll th,
   .table-scroll td {
-    min-inline-size: 8rem;
+    min-inline-size: 4rem;
     padding: 0.55rem 1rem 0.55rem 0;
     border-block-end: 1px solid var(--line-soft);
     text-align: start;
@@ -1631,6 +1666,29 @@
 
   .method .answer > * + * {
     margin-block-start: 1rem;
+  }
+
+  .method .answer > .table + .table,
+  .method .answer > .table + p,
+  .method .answer > .table-scroll + p {
+    margin-block-start: 1.75rem;
+  }
+
+  .method .answer > ul.files {
+    max-inline-size: none;
+    padding-inline-start: 0;
+  }
+
+  .method .answer .files li + li {
+    margin-block-start: 0;
+  }
+
+  .notes h4 {
+    font-size: 1.0625rem;
+  }
+
+  .notes > h4:not(:first-of-type) {
+    margin-block-start: 2rem;
   }
 
   .method .answer p,

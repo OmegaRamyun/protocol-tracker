@@ -1,0 +1,246 @@
+namespace census_gen
+
+// The title list: reading it, ordering it, and every count that comes from it.
+
+pub struct Game {
+    title: str,
+    stores: Vec<str>,
+    year: u64, // 0 when no year is known
+    group: str, // a year, "later" or "unknown"
+    first: str,
+    order: Vec<u32>,
+    name: str, // the title with case and punctuation taken out
+}
+
+pub struct Census {
+    games: Vec<Game>, // newest years first, then not out yet, then no year
+    date: str,
+    year: u64, // the year of the count
+}
+
+pub struct Tally { key: str, before: u64, since: u64 }
+
+pub fn store_label(s: str) -> str { if s == "Apple App Store" { "App Store" } else { s.clone() } }
+
+// Accented Latin letters sort beside the plain ones.
+pub fn plain_letter(c: u32) -> u32 {
+    match c {
+        224 | 225 | 226 | 227 | 228 | 229 => 97, 231 => 99, 232 | 233 | 234 | 235 => 101,
+        236 | 237 | 238 | 239 => 105, 241 => 110, 242 | 243 | 244 | 245 | 246 | 248 => 111,
+        249 | 250 | 251 | 252 => 117, 253 | 255 => 121,
+        _ => c,
+    }
+}
+
+// Titles are ordered by letters and numbers. Marks in front of a title don't count.
+pub fn sort_order(title: str) -> Vec<u32> {
+    let out = Vec.new<u32>()
+    let started = false
+    let run: u32 = 0
+    let in_run = false
+    for c in std.text.lower(title).chars() {
+        let u: u32 = c
+        let word = std.text.is_alphanumeric(c)
+        if !started && !word { continue }
+        started = true
+        if u >= 48 && u <= 57 {
+            if run < 100000000 { run = run * 10 + (u - 48) }
+            in_run = true
+            continue
+        }
+        if in_run { out.push(1000 + run); run = 0; in_run = false }
+        if std.text.is_whitespace(c) { out.push(1) }
+        else if !word { out.push(2 + u % 900) }
+        else { out.push(1000000000 + plain_letter(u)) }
+    }
+    if in_run { out.push(1000 + run) }
+    move out
+}
+
+pub fn compare(a: Vec<u32>, b: Vec<u32>) -> std.Ordering {
+    let i: u64 = 0
+    while i < a.len() && i < b.len() {
+        if a[i] != b[i] { return a[i].cmp(b[i]) }
+        i += 1
+    }
+    a.len().cmp(b.len())
+}
+
+// The words of a title, in lower case.
+pub fn words(title: str) -> Vec<str> {
+    let out = Vec.new<str>()
+    let word = ""
+    for c in std.text.lower(title).chars() {
+        if std.text.is_alphanumeric(c) { std.text.push_char(mut word, c) }
+        else if !word.is_empty() { out.push(std.mem.take(mut word)) }
+    }
+    if !word.is_empty() { out.push(move word) }
+    move out
+}
+
+pub fn text_of(g: std.json.Value, key: str) -> str {
+    if g.get_view(key) is .Some(v) { v.as_str() ?? "" } else { "" }
+}
+
+pub fn read_census(text: str) -> Census fails { std.json.Bad } {
+    let root = std.json.Value.parse(text)?
+    let date = if root.get_view("generated") is .Some(v) { v.as_str() ?? "" } else { "" }
+    let year = num(date[0..4])
+    let games = Vec.new<Game>()
+    if root.get_view("games") is .Some(list) {
+        for i in 0..list.len() {
+            if list.at_view(i) is .Some(g) {
+                let title = text_of(g, "title").trim()
+                let stores = Vec.new<str>()
+                for s in text_of(g, "platforms").split(";") {
+                    if !s.trim().is_empty() { stores.push(store_label(s.trim())) }
+                }
+                let y = if g.get_view("year") is .Some(v) { v.as_u64() ?? 0 } else { 0u64 }
+                let group = if y > year { "later" } else if y > 0 { "$y" }
+                    else if text_of(g, "status") == "unreleased" { "later" } else { "unknown" }
+                games.push(Game {
+                    stores: move stores, year: y, group: move group, first: text_of(g, "first_counted"),
+                    order: sort_order(title), name: std.text.join(words(title), " "), title: move title,
+                })
+            }
+        }
+    }
+    games.sort_by { (a: Game, b: Game) -> std.Ordering =>
+        let ra = rank(a)
+        let rb = rank(b)
+        if ra != rb { ra.cmp(rb) } else { compare(a.order, b.order) }
+    }
+    Census { games: move games, date: move date, year }
+}
+
+// 2026 first, then 2025 and back, then the years ahead, then no date, then no year found.
+pub fn rank(g: Game) -> u64 {
+    if g.group == "unknown" { return 90000 }
+    if g.group == "later" { return if g.year == 0 { 80000 } else { 10000 + g.year } }
+    9999 - g.year
+}
+
+pub fn year_text(g: Game) -> str {
+    if g.year > 0 { return "${g.year}" }
+    if g.group == "later" { "Not out yet" } else { "No year" }
+}
+
+pub fn Census.in_group(c: Census, group: str) -> u64 {
+    let n: u64 = 0
+    for g in c.games { if g.group == group { n += 1 } }
+    n
+}
+
+pub fn is_dated(g: Game) -> bool { g.group != "later" && g.group != "unknown" }
+
+pub fn Census.dated(c: Census, from: u64, to: u64) -> u64 {
+    let n: u64 = 0
+    for g in c.games { if is_dated(g) && g.year >= from && g.year <= to { n += 1 } }
+    n
+}
+
+pub fn Census.first_year(c: Census) -> u64 {
+    let first = c.year
+    for g in c.games { if is_dated(g) && g.year < first { first = g.year } }
+    first
+}
+
+pub fn main_store(s: str) -> bool {
+    match s { "itch.io" | "Steam" | "Game Jolt" | "App Store" | "Google Play" => true, _ => false }
+}
+
+pub fn Census.in_store(c: Census, store: str) -> u64 {
+    let n: u64 = 0
+    for g in c.games {
+        let here = false
+        for s in g.stores { if s == store || (store == "elsewhere" && !main_store(s)) { here = true } }
+        if here { n += 1 }
+    }
+    n
+}
+
+pub fn Census.in_either(c: Census, a: str, b: str) -> u64 {
+    let n: u64 = 0
+    for g in c.games { if g.stores.contains(a) || g.stores.contains(b) { n += 1 } }
+    n
+}
+
+pub fn Census.added_since(c: Census, date: str) -> u64 {
+    let n: u64 = 0
+    for g in c.games { if g.first > date { n += 1 } }
+    n
+}
+
+// Titles shared by more than one game, most used first.
+pub fn Census.repeats(c: Census) -> Vec<Tally> {
+    let counts = Map.new<str, u64>()
+    for g in c.games { counts.insert(g.name.clone(), (counts.lookup(g.name) ?? 0) + 1) }
+    let out = Vec.new<Tally>()
+    for (key, n) in counts.entries() {
+        if n > 1 { out.push(Tally { key: key.clone(), before: 0, since: n }) }
+    }
+    out.sort_by { (a: Tally, b: Tally) -> std.Ordering =>
+        if a.since != b.since { b.since.cmp(a.since) } else { a.key.cmp(b.key) }
+    }
+    move out
+}
+
+pub fn is_partner(word: str) -> bool {
+    if std.text.char_count(word) < 2 { return false }
+    match word {
+        "protocol" | "protocols" | "protocolo" | "protocolos" | "protocole" | "protocoles" => false,
+        "the" | "of" | "and" | "de" | "in" | "no" => false,
+        _ => true,
+    }
+}
+
+// Words that share a dated title with Protocol, before the surge and since. Each title counts once.
+pub fn Census.partners(c: Census, surge: u64) -> Vec<Tally> {
+    let at = Map.new<str, u64>()
+    let out = Vec.new<Tally>()
+    for g in c.games {
+        if !is_dated(g) { continue }
+        let seen = Vec.new<str>()
+        for w in words(g.title) {
+            if !is_partner(w) || seen.contains(w) { continue }
+            seen.push(w.clone())
+            let i = if at.lookup(w) is .Some(have) { have } else {
+                at.insert(w.clone(), out.len())
+                out.push(Tally { key: w.clone(), before: 0, since: 0 })
+                out.len() - 1
+            }
+            if g.year < surge { out[i].before += 1 } else { out[i].since += 1 }
+        }
+    }
+    out.sort_by { (a: Tally, b: Tally) -> std.Ordering =>
+        if a.since != b.since { b.since.cmp(a.since) }
+        else if a.before != b.before { b.before.cmp(a.before) }
+        else { a.key.cmp(b.key) }
+    }
+    move out
+}
+
+pub fn partners_csv(partners: Vec<Tally>, surge: u64, year: u64) -> str {
+    let out = "partner_word,before_$surge,in_${surge}_$year\n"
+    for p in partners { if p.since >= 3 { out.push("${p.key},${p.before},${p.since}\n") } }
+    move out
+}
+
+// titles.json, which the search box and the ovals read.
+pub fn Census.titles_json(c: Census, since: str) -> str {
+    let out = "{\"groups\":["
+    let group = ""
+    for g in c.games {
+        if g.group != group {
+            if !group.is_empty() { out.push("\n]],") }
+            group = g.group.clone()
+            out.push("\n[\"$group\",[")
+        } else { out.push(",") }
+        let added = if g.first > since { 1u64 } else { 0u64 }
+        out.push("\n[${json_str(g.title)},${json_str(std.text.join(g.stores, ", "))},$added")
+        if g.group == "later" || g.group == "unknown" { out.push(",\"${year_text(g)}\"") }
+        out.push("]")
+    }
+    out.push("\n]]\n]}\n")
+    move out
+}
