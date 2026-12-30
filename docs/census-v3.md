@@ -20,6 +20,9 @@ Scores are evidence, never verdicts. No per-game authorship claims.*
   **51.5%** on Steam (201/390; one game was not given an estimate) and **45.0%** on itch (694/1,543, most never looked at).
   The Mesmer + hand judgement estimate for all of itch is **51–62%** (791 to 951 of 1,543):
   each group of similar Mesmer scores takes the by-eye share of the games looked at in it.
+- **2026 only:** the same estimates give **72.7%** on Steam (88/121) and **64–74%** on itch (548 to 634 of 858),
+  against 40.1% disclosed for all of Steam from January to early November 2026 (u/ploz via Dexerto).
+- **The flood:** 73 dated games from 2010 to 2020, 1,157 in 2026, more than every earlier year together (787).
 
 ## Methods
 
