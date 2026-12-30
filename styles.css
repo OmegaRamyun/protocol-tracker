@@ -146,7 +146,6 @@
     font-stretch: 108%;
     font-weight: 700;
     line-height: 1.3;
-    letter-spacing: -0.005em;
   }
 
   p {
@@ -194,7 +193,7 @@
   .primary-nav ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 0 clamp(0.75rem, 6vw - 0.4rem, 1.5rem);
+    gap: 0 clamp(0.75rem, 6vw - 0.5rem, 1.5rem);
     list-style: none;
   }
 
@@ -236,7 +235,7 @@
     inset-block-start: 0.75rem;
     inset-inline-start: 0.75rem;
     z-index: 100;
-    padding: 0.6rem 1rem;
+    padding: 0.5rem 1rem;
     background: var(--ink);
     color: var(--paper);
     font-weight: 600;
@@ -249,7 +248,7 @@
   .brand {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
+    gap: 0.5rem;
     min-block-size: 2.75rem;
     color: var(--ink);
     font-family: var(--wide);
@@ -294,7 +293,7 @@
 
   .notice {
     margin-block-end: 1.25rem;
-    padding: 0.8rem 1rem;
+    padding: 0.75rem 1rem;
     background: var(--wash);
     border: 1px solid var(--line);
     font-size: 0.9375rem;
@@ -488,7 +487,7 @@
   .pin svg {
     inline-size: 4rem;
     margin-inline-start: auto;
-    margin-block-end: 0.35rem;
+    margin-block-end: 0.25rem;
   }
 
   .pin strong {
@@ -518,7 +517,7 @@
   .legend {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.35rem 1.5rem;
+    gap: 0.25rem 1.5rem;
     font-size: 0.9375rem;
   }
 
@@ -559,7 +558,7 @@
 
     .year .n {
       order: 1;
-      margin-block-end: 0.3rem;
+      margin-block-end: 0.25rem;
     }
 
     .year .ovals {
@@ -572,7 +571,7 @@
       content: "";
       order: 3;
       block-size: 5px;
-      margin-block: 0.45rem 0.4rem;
+      margin-block: 0.5rem 0.5rem;
       background: var(--ink);
     }
 
@@ -781,7 +780,7 @@
 
   .table th,
   .table td {
-    padding: 0.6rem 1rem 0.6rem 0;
+    padding: 0.5rem 1rem 0.5rem 0;
     border-block-end: 1px solid var(--line-soft);
     text-align: start;
     vertical-align: baseline;
@@ -870,7 +869,7 @@
     .bars tr {
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto;
-      padding-block: 0.6rem;
+      padding-block: 0.5rem;
       border-block-end: 1px solid var(--line-soft);
     }
 
@@ -889,7 +888,7 @@
     .bars td:not(.num) {
       grid-row: 2;
       grid-column: 1 / -1;
-      padding-block-start: 0.4rem;
+      padding-block-start: 0.5rem;
     }
   }
 
@@ -917,12 +916,12 @@
   }
 
   .legend-below {
-    margin-block-start: 0.9rem;
+    margin-block-start: 1rem;
   }
 
   /* A caveat worth stopping at */
   .aside {
-    padding: 0.85rem 1.1rem;
+    padding: 0.75rem 1rem;
     background: var(--wash);
   }
 
@@ -935,7 +934,7 @@
   .more summary {
     display: flex;
     align-items: center;
-    gap: 0.6rem;
+    gap: 0.5rem;
     min-block-size: 2.75rem;
     color: var(--pen);
     font-weight: 600;
@@ -1117,7 +1116,7 @@
 
   .findings dd {
     max-inline-size: 62ch;
-    margin-block-start: 0.3rem;
+    margin-block-start: 0.25rem;
   }
 
   .findings dd + dt {
@@ -1136,7 +1135,7 @@
     align-items: baseline;
     justify-content: space-between;
     gap: 0 1.5rem;
-    padding-block: 0.55rem;
+    padding-block: 0.5rem;
     border-block-end: 1px solid var(--line-soft);
   }
 
@@ -1179,7 +1178,7 @@
   .field label,
   .field legend {
     display: block;
-    margin-block-end: 0.4rem;
+    margin-block-end: 0.5rem;
     color: var(--form);
     font-size: 0.9375rem;
     font-weight: 500;
@@ -1189,7 +1188,7 @@
   .field select {
     inline-size: 100%;
     min-block-size: 3rem;
-    padding: 0.5rem 0.8rem;
+    padding: 0.5rem 0.75rem;
     border: 1px solid var(--form);
     border-radius: 0;
     background: var(--paper);
@@ -1221,7 +1220,7 @@
   .field .choice {
     display: inline-flex;
     align-items: center;
-    gap: 0.55rem;
+    gap: 0.5rem;
     min-block-size: 2.25rem;
     margin: 0;
     color: var(--ink);
@@ -1332,7 +1331,7 @@
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.1rem 1.5rem;
     align-items: baseline;
-    padding-block: 0.85rem;
+    padding-block: 0.75rem;
     border-block-end: 1px solid var(--line-soft);
   }
 
@@ -1364,7 +1363,7 @@
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 0.1rem 1.5rem;
-    padding-block: 0.6rem;
+    padding-block: 0.5rem;
     border-block-end: 1px solid var(--line-soft);
   }
 
@@ -1416,7 +1415,7 @@
   }
 
   .doc-head > * + * {
-    margin-block-start: 1.1rem;
+    margin-block-start: 1rem;
   }
 
   .doc-head h1 {
@@ -1440,7 +1439,7 @@
     inset-block-start: 1.5rem;
     max-block-size: calc(100dvh - 3rem);
     overflow-y: auto;
-    padding-block-start: 0.9rem;
+    padding-block-start: 1rem;
     border-block-start: 5px solid var(--ink);
     font-size: 0.9375rem;
     line-height: 1.35;
@@ -1458,7 +1457,7 @@
 
   .toc a {
     display: block;
-    padding-block: 0.4rem;
+    padding-block: 0.5rem;
     color: var(--ink-soft);
     text-decoration: none;
   }
@@ -1486,7 +1485,7 @@
   }
 
   .article-body > h2 + * {
-    margin-block-start: 0.9rem;
+    margin-block-start: 1rem;
   }
 
   .article-note {
@@ -1527,7 +1526,7 @@
 
   .article-body figure .table th,
   .article-body figure .table td {
-    padding-block: 0.3rem;
+    padding-block: 0.25rem;
   }
 
   .article-body figure .bars tbody th {
@@ -1610,7 +1609,7 @@
   .table-scroll th,
   .table-scroll td {
     min-inline-size: 4rem;
-    padding: 0.55rem 1rem 0.55rem 0;
+    padding: 0.5rem 1rem 0.5rem 0;
     border-block-end: 1px solid var(--line-soft);
     text-align: start;
     vertical-align: top;
@@ -1706,7 +1705,7 @@
   }
 
   .method .answer li + li {
-    margin-block-start: 0.4rem;
+    margin-block-start: 0.5rem;
   }
 
   .timeline {
@@ -1722,7 +1721,7 @@
   @media (max-width: 860px) {
     .method .split {
       grid-template-columns: minmax(0, 1fr);
-      gap: 0.9rem;
+      gap: 1rem;
     }
   }
 
