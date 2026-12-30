@@ -35,13 +35,13 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split">
         <div class="split-text">
           <h2 id="ai-heading" tabindex="-1">Disclosed is the floor</h2>
-          <p>We read {{steam.all}} Protocol games on Steam, and {{steam.yes}} declare AI. Then a person looked at each of the {{steam.silent}} that don&rsquo;t, and thought {{steam.eye}} more looked machine-made.</p>
+          <p>We read {{steam.all}} Protocol games on Steam, and {{steam.yes}} declare AI. Then a person looked at {{steam.looked}} of the {{steam.silent}} that don&rsquo;t, and thought {{steam.eye}} more looked machine-made.</p>
           <p>On itch.io, {{itch.yes}} of {{itch.all}} pages declare it. Adding the {{itch.eye}} others that looked machine-made to a person brings it to {{itch.eye.pct}}%. Most were never looked at, so we put the real share at {{itch.low}}% to {{itch.high}}%. That range is judged by eye, not measured.</p>
           <p class="aside">A detector score or an estimate by eye is evidence, not a verdict. Neither one shows how a game was made.</p>
           <p class="note"><a href="methodology.html#estimates">How the estimates were built</a></p>
         </div>
         <div>
-          <h3 class="chart-title">The {{steam.all}} Protocol games we read on Steam</h3>
+          <h3 class="chart-title">{{steam.known}} Protocol games on Steam</h3>
           <div class="ovals ovals-large" aria-hidden="true">{{steam.ovals}}</div>
           <div class="legend legend-below">
             <span class="key"><span class="ovals" aria-hidden="true"><i></i></span>{{steam.yes}} declare AI</span>
@@ -140,7 +140,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split" id="judged">
         <div class="split-text">
           <h3>{{judged.total}} games estimated by eye</h3>
-          <p>One person looked at {{judge: itch_queue_rows}} itch.io games where the detectors disagreed or gave extreme scores, and at every Steam game that doesn&rsquo;t declare AI. These are that person&rsquo;s estimates, not findings about any game. No Steam game from before 2023 looked machine-made to them.</p>
+          <p>One person looked at {{judge: itch_queue_rows}} itch.io games where the detectors disagreed or gave extreme scores, and at {{steam.looked}} of the {{steam.silent}} Steam games that don&rsquo;t declare AI. These are that person&rsquo;s estimates, not findings about any game. No Steam game from before 2023 looked machine-made to them.</p>
           <p class="note">The itch.io games were picked because they were hard to call, so their shares don&rsquo;t apply to itch.io as a whole. <a href="methodology.html#judging">How the estimates were made</a></p>
         </div>
         <div>

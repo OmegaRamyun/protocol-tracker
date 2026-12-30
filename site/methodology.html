@@ -99,11 +99,11 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
         <div class="answer">
           <p>One person looked at each cover with its scores and store link, and chose &ldquo;looks machine-made&rdquo;, &ldquo;unsure&rdquo; or &ldquo;looks human-made&rdquo;. That is their estimate, and it can be wrong. It doesn&rsquo;t show how a game was made.</p>
           <ul>
-            <li>Steam: all {{judge: steam_silent > n}} games that don&rsquo;t declare AI, starting with the highest scores. {{judge: steam_silent > looks_machine_made}} looked machine-made and {{judge: steam_silent > unsure}} were unsure.</li>
+            <li>Steam: {{steam.looked}} of the {{steam.silent}} games that don&rsquo;t declare AI, starting with the highest scores. {{judge: steam_silent > looks_machine_made}} looked machine-made and {{judge: steam_silent > unsure}} were unsure. One game wasn&rsquo;t given an estimate, so it&rsquo;s left out of the Steam share.</li>
             <li>itch.io: {{judge: itch_queue_rows}} games where the detectors disagreed or gave extreme scores. {{judge: estimates > looks_machine_made}} looked machine-made, {{judge: estimates > unsure}} were unsure and {{judge: estimates > looks_human_made}} looked human-made. They were picked for being hard to call, so their shares don&rsquo;t apply to itch.io as a whole.</li>
           </ul>
           <p>As a check, no Steam game from before 2023 looked machine-made. Nine itch.io games from before 2023 did, and they stand, because covers there are often replaced after release.</p>
-          <p>What the detectors scored is a separate thing. The <a href="{{root}}docs/per-game-rows.csv">game by game file</a> keeps the two in their own columns, each named for the detector or the person it came from. Steam&rsquo;s text scores are only published as totals, and one Steam estimate is left out of the file and counted only in the totals.</p>
+          <p>What the detectors scored is a separate thing. The <a href="{{root}}docs/per-game-rows.csv">game by game file</a> keeps the two in their own columns, each named for the detector or the person it came from. Steam&rsquo;s text scores are only published as totals.</p>
         </div>
       </div>
     </section>
@@ -111,7 +111,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
       <div class="split">
         <h2 id="estimates-h">How the estimates were built</h2>
         <div class="answer">
-          <p>The Steam figure is a sum. The {{steam.yes}} games that declare AI and the {{steam.eye}} that look machine-made add up to {{steam.eye.total}} of {{steam.all}}, or {{steam.eye.pct}}%. The {{judge: steam_silent > unsure}} unsure ones count as not machine-made.</p>
+          <p>The Steam figure is a sum. The {{steam.yes}} games that declare AI and the {{steam.eye}} that look machine-made add up to {{steam.eye.total}} of {{steam.known}}, or {{steam.eye.pct}}%. The {{judge: steam_silent > unsure}} unsure ones count as not machine-made.</p>
           <p>The same sum for itch.io gives {{itch.yes}} plus {{itch.eye}}, or {{itch.eye.total}} of {{itch.all}} ({{itch.eye.pct}}%). It runs low, because only {{itch.looked}} of the games that don&rsquo;t declare AI were looked at.</p>
           <p>The {{itch.low}}% to {{itch.high}}% range for itch.io is judged by eye. It isn&rsquo;t measured, and it can&rsquo;t be worked out from the published numbers. It starts from the games that declare AI and adds the ones with machine-looking text or covers, at about the rates seen by eye: 32 of 34 where every detector agreed, and 74 of 109 for flagged games that say nothing. It&rsquo;s a range because the judged games weren&rsquo;t a random sample.</p>
           <p>The game by game file allows a rough check. Suppose the games nobody looked at are like the ones somebody did, with the same declaration and the same detector results. Then itch.io comes to about {{rows.low}}% if every &ldquo;unsure&rdquo; is counted as not machine-made, and {{rows.high}}% if every one is counted as machine-made. The bottom of our range fits inside that. The top is a little above it.</p>

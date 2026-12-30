@@ -78,7 +78,8 @@
     },
     "steam_silent_all": {
       "n": 240,
-      "looks_machine_made": 51,
+      "estimated": 239,
+      "looks_machine_made": 50,
       "unsure": 189,
       "looks_human_made": 0,
       "pre2023_looks_machine_made": 0
@@ -91,7 +92,7 @@
       65
     ],
     "steam_disclosed_floor_pct": 38.6,
-    "steam_disclosed_or_looks_machine_made_pct": 51.7
+    "steam_disclosed_or_looks_machine_made_pct": 51.5
   },
   "caveats": [
     "Scores and estimates by eye are evidence, not verdicts",

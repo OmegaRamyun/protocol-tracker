@@ -516,6 +516,8 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     let s_eye = n_at(d.judge, "steam_silent > looks_machine_made")?
     let s_unsure = n_at(d.judge, "steam_silent > unsure")?
     let s_human = n_at(d.judge, "steam_silent > looks_human_made")?
+    // Games that declare AI, plus the rest that a person gave an estimate for.
+    let s_known = s_yes + s_eye + s_unsure + s_human
     // Games on itch.io that look machine-made to a person and that don't already declare AI.
     let own = n_at(d.judge, "by_category > disclosed_reads_human_text > n")?
     let i_eye = n_at(d.judge, "estimates > looks_machine_made")? - n_at(d.judge, "by_category > disclosed_reads_human_text > estimates > looks_machine_made")?
@@ -528,7 +530,9 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "steam.silent", "${s_all - s_yes}")
     put(mut vars, "steam.pct", pct1(s_yes, s_all))
     put(mut vars, "steam.eye", "$s_eye")
-    put(mut vars, "steam.eye.pct", pct1(s_yes + s_eye, s_all))
+    put(mut vars, "steam.eye.pct", pct1(s_yes + s_eye, s_known))
+    put(mut vars, "steam.known", "$s_known")
+    put(mut vars, "steam.looked", "${s_known - s_yes}")
     put(mut vars, "steam.eye.total", "${s_yes + s_eye}")
     put(mut vars, "itch.yes", thousands(i_yes))
     put(mut vars, "itch.all", thousands(i_all))
@@ -550,7 +554,7 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "itch.looked", "$looked")
     put(mut vars, "floor.bars", bars([
         Bar { label: "Steam, declared", detail: "$s_yes of $s_all", value: s_yes.to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes, s_all)}%", tone: "is-pen" },
-        Bar { label: "Steam, declared or looks machine-made", detail: "${s_yes + s_eye} of $s_all", value: (s_yes + s_eye).to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes + s_eye, s_all)}%", tone: "is-form" },
+        Bar { label: "Steam, declared or looks machine-made", detail: "${s_yes + s_eye} of $s_known", value: (s_yes + s_eye).to_f64() * 100.0 / s_known.to_f64(), text: "${pct1(s_yes + s_eye, s_known)}%", tone: "is-form" },
         Bar { label: "itch.io, declared", detail: "$i_yes of ${thousands(i_all)}", value: i_yes.to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes, i_all)}%", tone: "is-pen" },
         Bar { label: "itch.io, declared or looks machine-made", detail: "${i_yes + i_eye} of ${thousands(i_all)}, with only $looked of the rest looked at", value: (i_yes + i_eye).to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes + i_eye, i_all)}%", tone: "is-form" },
         Bar { label: "itch.io, our estimate", detail: "Judged by eye, not measured", value: low.to_f64(), upto: high.to_f64(), text: "$low&ndash;$high%", tone: "is-form" },
@@ -626,7 +630,7 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "covers.bars", bars(covers))
     put(mut vars, "judged.itch", estimate_marks(d, "estimates")?)
     put(mut vars, "judged.steam", estimate_marks(d, "steam_silent")?)
-    put(mut vars, "judged.total", "${n_at(d.judge, "itch_queue_rows")? + n_at(d.judge, "steam_silent > n")?}")
+    put(mut vars, "judged.total", "${n_at(d.judge, "itch_queue_rows")? + s_known - s_yes}")
     put(mut vars, "judged.rows", judged_rows(d)?)
 
     // The research page

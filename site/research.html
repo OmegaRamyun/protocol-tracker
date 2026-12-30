@@ -86,7 +86,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
 {{judged.rows}}              </tbody>
             </table>
           </div>
-          <p>On Steam, all {{judge: steam_silent > n}} games that don&rsquo;t declare AI: {{judge: steam_silent > looks_machine_made}} look machine-made, {{judge: steam_silent > unsure}} are unsure and none look human-made.</p>
+          <p>On Steam, {{steam.looked}} of the {{steam.silent}} games that don&rsquo;t declare AI: {{judge: steam_silent > looks_machine_made}} look machine-made, {{judge: steam_silent > unsure}} are unsure and none look human-made.</p>
           <p>With the games that declare AI, that makes {{steam.eye.pct}}% on Steam and {{itch.eye.pct}}% on itch.io, where most games were never looked at. The {{itch.low}}% to {{itch.high}}% for itch.io is <a href="methodology.html#estimates">judged by eye</a>, not measured.</p>
         </div>
       </div>
