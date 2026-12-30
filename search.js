@@ -137,6 +137,33 @@
     q.focus();
   });
 
+  // "Pick a word. See if it's taken." at the top of the page.
+  const namer = byId('namer');
+  const answer = byId('namer-answer');
+  namer?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const word = namer.elements.q.value.trim().replace(/\s+/g, ' ').replace(/\s*protocol$/i, '');
+    if (!word) { answer.textContent = 'You need a word that isn’t Protocol.'; return; }
+    let games;
+    try { ({ games } = await load()); } catch { answer.textContent = 'The title list didn’t load. Try again.'; return; }
+    const wanted = word.toLowerCase();
+    const name = `${word[0].toUpperCase()}${word.slice(1)} Protocol`;
+    const same = games.filter((g) => g.find === `${wanted} protocol`).length;
+    const near = games.filter((g) => g.find.includes(wanted)).length;
+    const link = document.createElement('a');
+    link.href = `?q=${encodeURIComponent(word)}#explorer`;
+    if (same) {
+      link.textContent = near === 1 ? 'See it' : near === same ? 'See them' : `See all ${fmt.format(near)} with “${word}”`;
+      answer.replaceChildren(same === 1 ? `Taken. ${name} already exists. ` : `Taken. There are ${fmt.format(same)} games called ${name}. `, link);
+    } else if (near) {
+      link.textContent = near === 1 ? 'See the one that’s close' : `See ${fmt.format(near)} that are close`;
+      answer.replaceChildren(`${name} isn’t in the census yet. `, link);
+    } else {
+      answer.textContent = `${name} isn’t in the census. Yet.`;
+    }
+  });
+  namer?.addEventListener('focusin', () => load().catch(() => {}), { once: true });
+
   async function turnPage(step) {
     page += step;
     await update();

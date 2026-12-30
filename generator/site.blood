@@ -654,6 +654,7 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     let (y_yes, y_all) = declared_by_year(d, "results7", "$ai_year")?
     let y_pct = pct1(y_yes, y_all)
     put(mut vars, "ai.year.pct", y_pct.clone())
+    put(mut vars, "ai.year.pct0", pct0(y_yes, y_all))
     put(mut vars, "ai.year.yes", "$y_yes")
     put(mut vars, "ai.year.all", "$y_all")
     let (w_low, w_high) = wilson(y_yes, y_all)

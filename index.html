@@ -18,9 +18,9 @@
 <meta property="og:image:height" content="1152">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=494e51f2">
+<link rel="stylesheet" href="styles.css?v=ab55f7f9">
 <link rel="stylesheet" href="versions.css?v=f6b3aec7">
-<script src="search.js?v=dbe5cae0" defer></script>
+<script src="search.js?v=42d760ee" defer></script>
 </head>
 <body>
 <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
@@ -44,13 +44,22 @@
     <section class="hero" aria-labelledby="main-heading">
       <div class="hero-grid">
         <div class="hero-copy">
-          <h1 id="main-heading" tabindex="-1"><cite>Mustache Protocol</cite> <br>and the 2,193 games <br>named &ldquo;Protocol&rdquo;</h1>
-          <p class="lede" id="mustache">On November 11, 2026, Google released a game made with Henry Cavill for Movember, built with AI tools. Four days later, our first count found 990 games already using the word.</p>
-          <p class="lede">A deeper search has since found 2,193. Of the ones with a release year, 82.5% came out in 2025 or 2026. On Steam, 57.0% of the 2026 ones declare AI, against 40.1% of all new games there.</p>
-          <p class="actions">
-            <a class="button button-filled" href="how-we-counted.html">Read the write-up</a>
-            <a href="#explorer">Search all 2,193 titles</a>
-          </p>
+          <h1 id="main-heading" class="lineup" tabindex="-1">
+            <span class="tells"><i>delve</i> <i>tapestry</i> <i>&mdash;</i></span>
+            <span class="giveaway">Protocol</span>
+            <span class="tally">One of these is on 2,193 video games.</span>
+          </h1>
+          <p class="lede" id="mustache">On November 11, 2026, Google released a game made with Henry Cavill for Movember, and built it with AI tools. They called it <cite>Mustache Protocol</cite>.</p>
+          <form class="namer" id="namer" action="#explorer" method="get" autocomplete="off">
+            <label for="namer-word">Pick a word. See if it&rsquo;s taken.</label>
+            <div class="namer-row">
+              <input type="text" id="namer-word" name="q" placeholder="Pigeon" maxlength="30" required autocapitalize="words" spellcheck="false" enterkeyhint="go">
+              <span aria-hidden="true">Protocol</span>
+              <button type="submit" class="button button-filled">Check</button>
+            </div>
+            <p class="namer-answer" id="namer-answer" role="status">Pigeon already is.</p>
+          </form>
+          <p class="note"><a href="how-we-counted.html">How we counted them</a></p>
         </div>
 
         <figure class="stacks" id="timeline" aria-label="Protocol games by release year">
@@ -90,13 +99,28 @@
       </div>
     </section>
 
+    <section class="section" id="favourites" aria-labelledby="favourites-heading">
+      <h2 id="favourites-heading" tabindex="-1">All of these are real</h2>
+      <ul class="namesakes is-wall" role="list">
+        <li><strong><a href="https://violetpines.itch.io/block-pooper-7-the-poop-protocol">Block Pooper 7: The Poop Protocol</a></strong><span>2018</span></li>
+        <li><strong><a href="https://czila38.itch.io/cucumber-man-protocol">Cucumber man Protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://danifire1500.itch.io/lethal-ape-protocol">LETHAL APE PROTOCOL</a></strong><span>2026</span></li>
+        <li><strong><a href="https://darkdavy15.itch.io/monitor-lizard-protocol">Monitor Lizard Protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://store.steampowered.com/app/4738630/">Code Brown: Protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://zxc-developer.itch.io/potato-protocol">Potato protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://store.steampowered.com/app/5235560/">Zombie Day Protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://david-hall.itch.io/protocol-2-electric-boogaloo">Protocol 2: Electric Boogaloo</a></strong><span>2017</span></li>
+      </ul>
+      <p class="after">Every one is on itch.io or Steam. Google&rsquo;s fits right in.</p>
+    </section>
+
     <section class="section" id="growth" aria-labelledby="growth-heading">
       <div class="split">
         <div class="split-text">
-          <h2 id="growth-heading" tabindex="-1">From a naming joke to a flood</h2>
-          <p>From 2010 to 2020, 73 Protocol games came out. In 2026 alone it was 1,157, or about three a day. That&rsquo;s more than every earlier year put together (787).</p>
-          <p>itch.io grew too, so we took that out. Of every 10,000 pages made there in 2024, 3.9 had the word in their address. In 2026 it was 15.5, four times as many.</p>
-          <p>And it&rsquo;s bigger than the games that declare AI. Leave all of those out, and the itch.io games we checked still go from 88 in 2024 to 437 in 2026.</p>
+          <h2 id="growth-heading" tabindex="-1">73 in eleven years. 1,157 in one.</h2>
+          <p>The first number is 2010 to 2020. The second is 2026, at about three a day. That&rsquo;s more than every earlier year put together (787).</p>
+          <p><strong>Did itch.io just get bigger?</strong> It did, so we took that out. Of every 10,000 pages made there in 2024, 3.9 had the word in their address. In 2026 it was 15.5, four times as many.</p>
+          <p><strong>Is it only the AI games?</strong> No. Leave out every one that declares AI, and the itch.io games we checked still go from 88 in 2024 to 437 in 2026.</p>
         </div>
         <div>
           <h3 class="chart-title" id="rate-title">&ldquo;Protocol&rdquo; pages per 10,000 new itch.io pages</h3>
@@ -134,9 +158,9 @@
     <section class="section" id="ai" aria-labelledby="ai-heading">
       <div class="split">
         <div class="split-text">
-          <h2 id="ai-heading" tabindex="-1">Disclosed is the floor</h2>
+          <h2 id="ai-heading" tabindex="-1">57% admit using AI. That&rsquo;s the floor.</h2>
           <p>We checked 121 Protocol games on Steam from 2026, and 69 of them declare AI. That&rsquo;s 1.4 times the rate for Steam as a whole, a gap too large to be chance.</p>
-          <p>Those are only the ones that say so. One person looked at the other 52, and 19 looked machine-made. That puts our estimate at 72.7%.</p>
+          <p>Then one person looked at the other 52, and 19 looked machine-made. That puts our estimate at 72.7%.</p>
           <p>On itch.io we checked 246 games by eye, picking the biggest conflicts and the most extreme scores. There were too many to check them all, so we used those results to estimate a range for games with similar scores. That puts 2026 at 64% to 74%. Adding RAIW, a third detector, gives the same range.</p>
           <p class="aside">These are estimates for the whole group. They can&rsquo;t tell you how any one game was made.</p>
           <p class="note"><a href="methodology.html#estimates">How the estimates were built</a></p>
@@ -232,7 +256,7 @@
       <div class="split" id="controls">
         <div class="split-text">
           <h2 id="control-heading">One word is outrunning fifteen like it</h2>
-          <p>From 2019 to 2024, Steam released 30 &ldquo;Protocol&rdquo; games and 33 with any of fifteen other official words, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. Since 2025 it has released 150 and 75, or two Protocol games for every one of the rest combined.</p>
+          <p><strong>Is every serious word doing this?</strong> We tried fifteen more, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. From 2019 to 2024 it was close: 30 Protocol games on Steam, and 33 for the fifteen combined. Since 2025 it&rsquo;s 150 against 75.</p>
           <p class="note">A few of the fifteen grew as fast, but from almost nothing. &ldquo;Directive&rdquo; went from 4 games to 16. Counted on December 21, 2026 with Steam search, which hides delisted games, so these run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
         </div>
         <div>
@@ -330,23 +354,6 @@
             <tr><th scope="row"><a href="?q=void#explorer">Void</a></th><td><span class="ovals" aria-hidden="true"><b class="is-before">ooo</b><b>ooooooooooooooooo</b></span></td><td class="num">3</td><td class="num">17</td></tr>
           </tbody>
         </table>
-      </div>
-
-      <div class="split" id="favourites">
-        <div class="split-text">
-          <h3>A few we&rsquo;re glad we didn&rsquo;t miss</h3>
-          <p>These are all real games you can find on itch.io or Steam, and yes, they&rsquo;re in the census.</p>
-        </div>
-        <ul class="namesakes is-small" role="list">
-          <li><strong><a href="https://violetpines.itch.io/block-pooper-7-the-poop-protocol">Block Pooper 7: The Poop Protocol</a></strong><span>2018</span></li>
-          <li><strong><a href="https://czila38.itch.io/cucumber-man-protocol">Cucumber man Protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://danifire1500.itch.io/lethal-ape-protocol">LETHAL APE PROTOCOL</a></strong><span>2026</span></li>
-          <li><strong><a href="https://darkdavy15.itch.io/monitor-lizard-protocol">Monitor Lizard Protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://store.steampowered.com/app/4738630/">Code Brown: Protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://zxc-developer.itch.io/potato-protocol">Potato protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://store.steampowered.com/app/5235560/">Zombie Day Protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://david-hall.itch.io/protocol-2-electric-boogaloo">Protocol 2: Electric Boogaloo</a></strong><span>2017</span></li>
-        </ul>
       </div>
     </section>
 
@@ -487,6 +494,10 @@
           </details>
         </div>
       </div>
+    </section>
+
+    <section class="section parting" id="sorry" aria-label="One last thing">
+      <p>You&rsquo;ll see this word everywhere now. Sorry.</p>
     </section>
 
   </main>

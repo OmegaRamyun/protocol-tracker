@@ -4,13 +4,22 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
     <section class="hero" aria-labelledby="main-heading">
       <div class="hero-grid">
         <div class="hero-copy">
-          <h1 id="main-heading" tabindex="-1"><cite>{{stats: mustache_protocol > title}}</cite> <br>and the {{total}} games <br>named &ldquo;Protocol&rdquo;</h1>
-          <p class="lede" id="mustache">On {{stats: mustache_protocol > live_date | date}}, Google released a game made with {{stats: mustache_protocol > star}} for {{stats: mustache_protocol > cause}}, built with AI tools. Four days later, our first count found {{stats: baseline > count | int}} games already using the word.</p>
-          <p class="lede">A deeper search has since found {{total}}. Of the ones with a release year, {{surge.share}}% came out in {{surge.or}}. On Steam, {{ai.year.pct}}% of the {{ai.year}} ones declare AI, against {{ai.all}}% of all new games there.</p>
-          <p class="actions">
-            <a class="button button-filled" href="how-we-counted.html">Read the write-up</a>
-            <a href="#explorer">Search all {{total}} titles</a>
-          </p>
+          <h1 id="main-heading" class="lineup" tabindex="-1">
+            <span class="tells"><i>delve</i> <i>tapestry</i> <i>&mdash;</i></span>
+            <span class="giveaway">Protocol</span>
+            <span class="tally">One of these is on {{total}} video games.</span>
+          </h1>
+          <p class="lede" id="mustache">On {{stats: mustache_protocol > live_date | date}}, Google released a game made with {{stats: mustache_protocol > star}} for {{stats: mustache_protocol > cause}}, and built it with AI tools. They called it <cite>{{stats: mustache_protocol > title}}</cite>.</p>
+          <form class="namer" id="namer" action="#explorer" method="get" autocomplete="off">
+            <label for="namer-word">Pick a word. See if it&rsquo;s taken.</label>
+            <div class="namer-row">
+              <input type="text" id="namer-word" name="q" placeholder="Pigeon" maxlength="30" required autocapitalize="words" spellcheck="false" enterkeyhint="go">
+              <span aria-hidden="true">Protocol</span>
+              <button type="submit" class="button button-filled">Check</button>
+            </div>
+            <p class="namer-answer" id="namer-answer" role="status">Pigeon already is.</p>
+          </form>
+          <p class="note"><a href="how-we-counted.html">How we counted them</a></p>
         </div>
 
         <figure class="stacks" id="timeline" aria-label="Protocol games by release year">
@@ -31,13 +40,28 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       </div>
     </section>
 
+    <section class="section" id="favourites" aria-labelledby="favourites-heading">
+      <h2 id="favourites-heading" tabindex="-1">All of these are real</h2>
+      <ul class="namesakes is-wall" role="list">
+        <li><strong><a href="https://violetpines.itch.io/block-pooper-7-the-poop-protocol">Block Pooper 7: The Poop Protocol</a></strong><span>2018</span></li>
+        <li><strong><a href="https://czila38.itch.io/cucumber-man-protocol">Cucumber man Protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://danifire1500.itch.io/lethal-ape-protocol">LETHAL APE PROTOCOL</a></strong><span>2026</span></li>
+        <li><strong><a href="https://darkdavy15.itch.io/monitor-lizard-protocol">Monitor Lizard Protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://store.steampowered.com/app/4738630/">Code Brown: Protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://zxc-developer.itch.io/potato-protocol">Potato protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://store.steampowered.com/app/5235560/">Zombie Day Protocol</a></strong><span>2026</span></li>
+        <li><strong><a href="https://david-hall.itch.io/protocol-2-electric-boogaloo">Protocol 2: Electric Boogaloo</a></strong><span>2017</span></li>
+      </ul>
+      <p class="after">Every one is on itch.io or Steam. Google&rsquo;s fits right in.</p>
+    </section>
+
     <section class="section" id="growth" aria-labelledby="growth-heading">
       <div class="split">
         <div class="split-text">
-          <h2 id="growth-heading" tabindex="-1">From a naming joke to a flood</h2>
-          <p>From 2010 to 2020, {{flood.old}} Protocol games came out. In {{ai.year}} alone it was {{flood.now}}, or about {{flood.pace}} a day. {{flood.more}}</p>
-          <p>itch.io grew too, so we took that out. Of every 10,000 pages made there in 2024, {{rate.before}} had the word in their address. In 2026 it was {{rate.now}}, {{rate.times}} times as many.</p>
-          <p>And it&rsquo;s bigger than the games that declare AI. Leave all of those out, and the itch.io games we checked still go from {{without.2024}} in 2024 to {{without.2026}} in 2026.</p>
+          <h2 id="growth-heading" tabindex="-1">{{flood.old}} in eleven years. {{flood.now}} in one.</h2>
+          <p>The first number is 2010 to 2020. The second is {{ai.year}}, at about {{flood.pace}} a day. {{flood.more}}</p>
+          <p><strong>Did itch.io just get bigger?</strong> It did, so we took that out. Of every 10,000 pages made there in 2024, {{rate.before}} had the word in their address. In 2026 it was {{rate.now}}, {{rate.times}} times as many.</p>
+          <p><strong>Is it only the AI games?</strong> No. Leave out every one that declares AI, and the itch.io games we checked still go from {{without.2024}} in 2024 to {{without.2026}} in 2026.</p>
         </div>
         <div>
           <h3 class="chart-title" id="rate-title">&ldquo;Protocol&rdquo; pages per 10,000 new itch.io pages</h3>
@@ -61,9 +85,9 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
     <section class="section" id="ai" aria-labelledby="ai-heading">
       <div class="split">
         <div class="split-text">
-          <h2 id="ai-heading" tabindex="-1">Disclosed is the floor</h2>
+          <h2 id="ai-heading" tabindex="-1">{{ai.year.pct0}}% admit using AI. That&rsquo;s the floor.</h2>
           <p>We checked {{ai.year.all}} Protocol games on Steam from {{ai.year}}, and {{ai.year.yes}} of them declare AI. That&rsquo;s {{ai.times}} times the rate for Steam as a whole, a gap too large to be chance.</p>
-          <p>Those are only the ones that say so. One person looked at the other {{steam.year.silent}}, and {{steam.year.eye}} looked machine-made. That puts our estimate at {{steam.year.pct}}%.</p>
+          <p>Then one person looked at the other {{steam.year.silent}}, and {{steam.year.eye}} looked machine-made. That puts our estimate at {{steam.year.pct}}%.</p>
           <p>On itch.io we checked {{itch.looked}} games by eye, picking the biggest conflicts and the most extreme scores. There were too many to check them all, so we used those results to estimate a range for games with similar scores. That puts {{ai.year}} at {{itch.year.low}}% to {{itch.year.high}}%. Adding RAIW, a third detector, gives the same range.</p>
           <p class="aside">These are estimates for the whole group. They can&rsquo;t tell you how any one game was made.</p>
           <p class="note"><a href="methodology.html#estimates">How the estimates were built</a></p>
@@ -139,7 +163,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
       <div class="split" id="controls">
         <div class="split-text">
           <h2 id="control-heading">One word is outrunning fifteen like it</h2>
-          <p>From 2019 to {{race.split}}, Steam released {{race.before}} &ldquo;Protocol&rdquo; games and {{race.official.before}} with any of fifteen other official words, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. Since 2025 it has released {{race.since}} and {{race.official.since}}, or {{race.official.times}} Protocol games for every one of the rest combined.</p>
+          <p><strong>Is every serious word doing this?</strong> We tried fifteen more, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. From 2019 to {{race.split}} it was close: {{race.before}} Protocol games on Steam, and {{race.official.before}} for the fifteen combined. Since 2025 it&rsquo;s {{race.since}} against {{race.official.since}}.</p>
           <p class="note">A few of the fifteen grew as fast, but from almost nothing. &ldquo;Directive&rdquo; went from {{directive.before}} games to {{directive.since}}. Counted on {{race.counted}} with Steam search, which hides delisted games, so these run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
         </div>
         <div>
@@ -204,23 +228,6 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
           <tbody>
 {{partners}}          </tbody>
         </table>
-      </div>
-
-      <div class="split" id="favourites">
-        <div class="split-text">
-          <h3>A few we&rsquo;re glad we didn&rsquo;t miss</h3>
-          <p>These are all real games you can find on itch.io or Steam, and yes, they&rsquo;re in the census.</p>
-        </div>
-        <ul class="namesakes is-small" role="list">
-          <li><strong><a href="https://violetpines.itch.io/block-pooper-7-the-poop-protocol">Block Pooper 7: The Poop Protocol</a></strong><span>2018</span></li>
-          <li><strong><a href="https://czila38.itch.io/cucumber-man-protocol">Cucumber man Protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://danifire1500.itch.io/lethal-ape-protocol">LETHAL APE PROTOCOL</a></strong><span>2026</span></li>
-          <li><strong><a href="https://darkdavy15.itch.io/monitor-lizard-protocol">Monitor Lizard Protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://store.steampowered.com/app/4738630/">Code Brown: Protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://zxc-developer.itch.io/potato-protocol">Potato protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://store.steampowered.com/app/5235560/">Zombie Day Protocol</a></strong><span>2026</span></li>
-          <li><strong><a href="https://david-hall.itch.io/protocol-2-electric-boogaloo">Protocol 2: Electric Boogaloo</a></strong><span>2017</span></li>
-        </ul>
       </div>
     </section>
 
@@ -326,4 +333,8 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
           </details>
         </div>
       </div>
+    </section>
+
+    <section class="section parting" id="sorry" aria-label="One last thing">
+      <p>You&rsquo;ll see this word everywhere now. Sorry.</p>
     </section>

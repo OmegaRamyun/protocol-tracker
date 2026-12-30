@@ -417,6 +417,110 @@
     font-size: min(7.7cqi, 4rem);
   }
 
+  /* Three words people know, and one they are about to */
+  .hero h1.lineup {
+    font-size: 1rem;
+    letter-spacing: 0;
+  }
+
+  .lineup > span {
+    display: block;
+  }
+
+  .tells {
+    color: var(--ink-soft);
+    font-family: var(--serif);
+    font-size: min(9.5cqi, 3.25rem);
+    font-stretch: 100%;
+    font-weight: 400;
+    line-height: 1.1;
+  }
+
+  .tells i {
+    display: block;
+  }
+
+  .giveaway {
+    color: var(--pen);
+    font-size: min(13.6cqi, 6.5rem);
+    white-space: nowrap;
+    letter-spacing: -0.035em;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .tally {
+    margin-block-start: 0.75rem;
+    font-size: min(5.4cqi, 1.875rem);
+    font-stretch: 108%;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+  }
+
+  /* Pick a word */
+  .namer {
+    inline-size: 100%;
+    max-inline-size: 30rem;
+  }
+
+  .namer label {
+    display: block;
+    margin-block-end: 0.5rem;
+    font-weight: 600;
+  }
+
+  .namer-row {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+  }
+
+  .namer-row input {
+    flex: 1 1 6rem;
+    min-inline-size: 0;
+    min-block-size: 2.875rem;
+    padding: 0.5rem 0.75rem;
+    border: 1.5px solid var(--ink);
+    border-radius: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 600;
+  }
+
+  .namer-row input::placeholder {
+    color: var(--ink-soft);
+    font-weight: 400;
+    opacity: 1;
+  }
+
+  .namer-row > span {
+    font-family: var(--wide);
+    font-stretch: 116%;
+    font-weight: 700;
+  }
+
+  .namer-answer {
+    min-block-size: 1.55em;
+    margin-block-start: 0.5rem;
+  }
+
+  .parting {
+    padding-block: clamp(3.5rem, 8vw, 6.5rem);
+  }
+
+  .parting p {
+    max-inline-size: 18ch;
+    font-family: var(--wide);
+    font-size: clamp(1.75rem, 1.2rem + 2.6vw, 3.25rem);
+    font-stretch: 122%;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+
   .lede {
     max-inline-size: 44ch;
     font-size: clamp(1.0625rem, 1rem + 0.4vw, 1.25rem);
@@ -645,6 +749,19 @@
 
     .hero h1 {
       font-size: min(5.2cqi, 4.125rem);
+    }
+
+    .tells i {
+      display: inline-block;
+      margin-inline-end: 0.35em;
+    }
+
+    .giveaway {
+      font-size: min(8.4cqi, 6.75rem);
+    }
+
+    .hero-copy .namer {
+      inline-size: 30rem;
     }
 
     .year:last-child .yr {
@@ -1152,6 +1269,28 @@
     font-weight: 700;
     letter-spacing: -0.015em;
     line-height: 1.25;
+  }
+
+  .namesakes.is-wall {
+    columns: 2;
+    column-gap: clamp(2rem, 5vw, 4.5rem);
+    margin-block-start: 1.5rem;
+    border-block-start: 0;
+  }
+
+  .is-wall li {
+    break-inside: avoid;
+    flex-wrap: nowrap;
+  }
+
+  .after {
+    margin-block-start: 1.25rem;
+  }
+
+  @media (max-width: 760px) {
+    .namesakes.is-wall {
+      columns: 1;
+    }
   }
 
   .is-small strong {
