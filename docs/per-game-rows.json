@@ -20,7 +20,7 @@
   "A blank means the game wasn't scored or wasn't looked at. It never means zero.",
   "These are the 1,543 itch.io and 391 Steam games whose store page could be read for an AI declaration, out of 2,193 in the census.",
   "Text scores for single games are itch.io only (1,188 with a description of 50 words or more). Steam's are in detector-aggregates.json as totals.",
-  "Estimates by eye cover 280 itch.io games and the 240 on Steam that say nothing about AI. One Steam estimate is left out here and counted only in judging-summary.json.",
+  "Estimates by eye cover 280 itch.io games and 239 of the 240 on Steam that say nothing about AI. One Steam game was not given an estimate.",
   "No cover images or descriptions are included."
  ],
  "counts": {
@@ -1810,7 +1810,7 @@
    "raiw_cover_flagged": false,
    "raiw_cover_source_guess": "unknown",
    "raiw_cover_result": "abstained",
-   "picked_for_a_look": "steam_silent_all",
+   "picked_for_a_look": "",
    "estimate_by_eye": ""
   },
   {

@@ -13,7 +13,7 @@
       55,
       65
     ],
-    "steam_disclosed_or_looks_machine_made_pct": 51.7
+    "steam_disclosed_or_looks_machine_made_pct": 51.5
   },
   "statistics": {
     "census": {
@@ -95,7 +95,8 @@
       },
       "steam_silent_all": {
         "n": 240,
-        "looks_machine_made": 51,
+        "estimated": 239,
+        "looks_machine_made": 50,
         "unsure": 189,
         "looks_human_made": 0,
         "pre2023_looks_machine_made": 0
@@ -108,7 +109,7 @@
         65
       ],
       "steam_disclosed_floor_pct": 38.6,
-      "steam_disclosed_or_looks_machine_made_pct": 51.7
+      "steam_disclosed_or_looks_machine_made_pct": 51.5
     },
     "caveats": [
       "Scores and estimates by eye are evidence, not verdicts",
@@ -251,7 +252,8 @@
     },
     "steam_silent_all": {
       "n": 240,
-      "looks_machine_made": 51,
+      "estimated": 239,
+      "looks_machine_made": 50,
       "unsure": 189,
       "looks_human_made": 0,
       "pre2023_looks_machine_made": 0
@@ -269,8 +271,8 @@
       "raiw": "wiltodelta/raiw-source-classify 0.13.2 Apache-2.0 local CPU ONNX weights v12; itch 1266/1354 usable, 88 below 256px gate unscored; Steam capsules 2x Lanczos upscaled (caveat)",
       "mesmer_image": "mesmertech/mesmer-ai-image-detector CC-BY-NC-SA GPU; itch 1354/1354, Steam 391/391; ~38% artwork FPR, comparative splits only"
     },
-    "judging_protocol": "One person's estimate from cover+scores+link: looks machine-made / unsure / looks human-made. itch 280 borderline calibration sample (34 all-high,99 text-high/img-low,4 text-low/img-high,109 silent flagged,34 disclosed-reads-human), rates not extrapolated. Steam full silent population 240. Steam pre-2023 machine calls 0 (control); itch pre-2023 9 stand (covers replaceable).",
-    "estimate_band_construction": "Steam arithmetic: (151 disclosed+51 that look machine-made by eye)/391=51.7%, unsure counted not-machine. itch 55-65% is judged by eye, not measured: disclosed 36.2% plus flagged silent/no-AI at judging-confirmed rates; range because sample borderline-selected.",
+    "judging_protocol": "One person's estimate from cover+scores+link: looks machine-made / unsure / looks human-made. itch 280 borderline calibration sample (34 all-high,99 text-high/img-low,4 text-low/img-high,109 silent flagged,34 disclosed-reads-human), rates not extrapolated. Steam silent population 240, 239 estimated. Steam pre-2023 machine calls 0 (control); itch pre-2023 9 stand (covers replaceable).",
+    "estimate_band_construction": "Steam arithmetic: (151 disclosed+50 that look machine-made by eye)/390=51.5%, leaving out one game that was not given an estimate, unsure counted not-machine. itch 55-65% is judged by eye, not measured: disclosed 36.2% plus flagged silent/no-AI at judging-confirmed rates; range because sample borderline-selected.",
     "reproducibility": "census.csv/json plus per-lane result files and judging queues retained; open instruments named; store pages editable so replication decays."
   },
   "caveats": [
@@ -314,7 +316,7 @@
     "Mesmer text results (itch results5, Steam detector run)",
     "Mesmer image results (itch results6, Steam results7)",
     "RAIW result files and summaries",
-    "Estimates by eye (itch 280 borderline, Steam 240 silent)",
+    "Estimates by eye (itch 280 borderline, Steam 239 of 240 silent)",
     "docs/per-game-rows.csv and .json (what each detector scored each game, and the estimates by eye; no covers or descriptions)"
   ],
   "redesign_notes": "The site is built from this file by generator/. Keep evidence-not-verdicts caveat with any detector figure. Pink/black poster palette; site form aesthetic is rose ink on white with blue pen."
