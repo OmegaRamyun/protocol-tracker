@@ -22,7 +22,7 @@ Google's *Mustache Protocol*, made with Henry Cavill for Movember, is the most v
 | :--- | :--- |
 | `census.csv` / `census.json` | Every title with its year, platforms and the date it was first counted. `status` marks games that aren't out yet, and `year_from` marks years worked out from the order of itch.io's page list. `checked` marks games confirmed by web search instead of by opening the page |
 | `census-v3.json` | The version 3 figures: AI declarations on Steam and itch.io, store page copy, covers and favourites |
-| `docs/per-game-rows.csv` / `.json` | What each detector scored 1,934 games, and one person's estimate by eye for 280 of them. The two are kept in separate columns. Neither shows how a game was made, and both can be wrong |
+| `docs/per-game-rows.csv` / `.json` | What each detector scored 1,934 games, and one person's estimate by eye for 519 of them. The two are kept in separate columns. Neither shows how a game was made, and both can be wrong |
 | `docs/` | The rest of the research behind version 3. [`docs/README.md`](docs/README.md) says what each file is |
 | `partner-words.csv` | Words paired with "Protocol" in census titles, before 2025 and since. Written by the build |
 | `similar-words.csv` | Steam games by release year for Protocol and 33 other title words, counted December 21, 2026 |

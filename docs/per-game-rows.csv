@@ -1,235 +1,235 @@
 store,url,title,year,page_says,mesmer_text_score,mesmer_text_score_ai,mesmer_text_score_ai_then_edited,mesmer_cover_score,raiw_cover_score,raiw_cover_flagged,raiw_cover_source_guess,raiw_cover_result,picked_for_a_look,estimate_by_eye
-Steam,https://store.steampowered.com/app/4502440/,.synth_protocol,,says nothing,,,,0.09069507789436912,0.01808401765683395,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2596110/,Aberration Protocol,,says nothing,,,,0.02699654833747062,0.007894564224582743,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4502440/,.synth_protocol,,says nothing,,,,0.09069507789436912,0.01808401765683395,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2596110/,Aberration Protocol,,says nothing,,,,0.02699654833747062,0.007894564224582743,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4973600/,Agon Protocol,,declares AI,,,,0.5942856194377711,0.06857726742429253,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4917830/,Airstrike Protocol,,says nothing,,,,0.010628468934952486,0.013364007775495,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4917830/,Airstrike Protocol,,says nothing,,,,0.010628468934952486,0.013364007775495,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4674490/,Anchor Protocol,,declares AI,,,,0.07766233959662203,0.037327918939654946,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2591790/,ANIMAL USE PROTOCOL,,says nothing,,,,0.2417795594351769,0.04531581820229351,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/2591790/,ANIMAL USE PROTOCOL,,says nothing,,,,0.2417795594351769,0.04531581820229351,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4626140/,Archivist: Protocol Zero,,declares AI,,,,0.9854712531694538,0.24122638763453055,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4287480/,Backrooms Protocol,,says nothing,,,,0.006043190701403749,0.02843504921759406,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3833740/,Barricade Protocol,,says nothing,,,,0.99708354465088,0.07776142886427076,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3493640/,Battleline SWAT Protocol,,says nothing,,,,0.7375010984002747,0.11289169369748844,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4287480/,Backrooms Protocol,,says nothing,,,,0.006043190701403749,0.02843504921759406,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3833740/,Barricade Protocol,,says nothing,,,,0.99708354465088,0.07776142886427076,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3493640/,Battleline SWAT Protocol,,says nothing,,,,0.7375010984002747,0.11289169369748844,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4476590/,Biomech Protocol,,declares AI,,,,0.2231922342685204,0.047215607626023705,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3856750/,Blacklight Protocol,,says nothing,,,,0.10066127362258095,0.051702372529565395,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4719340/,Blackout Protocol,,says nothing,,,,0.044884276928741425,0.034733799261611256,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3856750/,Blacklight Protocol,,says nothing,,,,0.10066127362258095,0.051702372529565395,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4719340/,Blackout Protocol,,says nothing,,,,0.044884276928741425,0.034733799261611256,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4373580/,BOOT // Reminiscence Protocol,,declares AI,,,,0.031426873858106844,0.019327146679114574,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4081310/,Bunker Protocol,,says nothing,,,,0.04381654974643675,0.022294440143134177,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4232520/,Cape Protocol,,says nothing,,,,0.9998080052739388,0.6914220007198164,True,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4081310/,Bunker Protocol,,says nothing,,,,0.04381654974643675,0.022294440143134177,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4232520/,Cape Protocol,,says nothing,,,,0.9998080052739388,0.6914220007198164,True,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/5153360/,Chamber Protocol,,declares AI,,,,0.44760892012145137,0.0916524008918256,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3898180/,Checkmate Protocol,,says nothing,,,,0.0956840359780392,0.0331276082742982,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2738700/,Cloaked Protocol: Stealth Action Thriller,,says nothing,,,,0.05754644539308333,0.05734555043895907,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3898180/,Checkmate Protocol,,says nothing,,,,0.0956840359780392,0.0331276082742982,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2738700/,Cloaked Protocol: Stealth Action Thriller,,says nothing,,,,0.05754644539308333,0.05734555043895907,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4434260/,CodeX Protocol,,declares AI,,,,0.0027157111271576256,0.13535202222270995,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4848290/,Coneworks Scavenger Fleet Protocol,,says nothing,,,,0.006797420392188792,0.023564665462655152,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3881790/,Corrosion Protocol,,says nothing,,,,0.03048285560365298,0.02121924218507274,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/843850/,Cortex Protocol,,says nothing,,,,0.0001507107375038444,0.03738367973845064,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4848290/,Coneworks Scavenger Fleet Protocol,,says nothing,,,,0.006797420392188792,0.023564665462655152,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3881790/,Corrosion Protocol,,says nothing,,,,0.03048285560365298,0.02121924218507274,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/843850/,Cortex Protocol,,says nothing,,,,0.0001507107375038444,0.03738367973845064,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3876620/,Crimson System: VɅΔ Protocol,,declares AI,,,,0.1422877402445249,0.06107984411184816,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5230640/,Cyber Sword Immortal: The Heavenly Dao Protocol,,says nothing,,,,0.997189090185824,0.09590517928934066,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5705200/,D.E.E.P. - Dive Emergency Extraction Protocol,,says nothing,,,,0.01018245754683883,0.01481443971192811,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2581380/,Dark Mind: Morpheus Protocol,,says nothing,,,,0.9935657875619937,0.1155088780139909,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4239490/,Dark Protocol,,says nothing,,,,0.0017332634666667734,0.011270340638384476,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3074330/,Dead Dock Protocol,,says nothing,,,,0.0027293084764963955,0.018386460867398747,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4861900/,Dead Stadium: The Extinction Protocol,,says nothing,,,,0.9993146719154908,0.5848092796063002,True,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3573790/,Deadlock Protocol,,says nothing,,,,0.006681778521283041,0.02010245038342821,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2969270/,Death Protocol,,says nothing,,,,0.005844273792254267,0.03149306776190781,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5118330/,Decontamination Protocol,,says nothing,,,,0.022224327253999063,0.02175380029820517,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5226350/,Devour Protocol,,says nothing,,,,0.007298990321085194,0.10409322358752778,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3061780/,Diaspora Protocol,,says nothing,,,,0.022135564551469367,0.04777903796825488,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5230640/,Cyber Sword Immortal: The Heavenly Dao Protocol,,says nothing,,,,0.997189090185824,0.09590517928934066,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/5705200/,D.E.E.P. - Dive Emergency Extraction Protocol,,says nothing,,,,0.01018245754683883,0.01481443971192811,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2581380/,Dark Mind: Morpheus Protocol,,says nothing,,,,0.9935657875619937,0.1155088780139909,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4239490/,Dark Protocol,,says nothing,,,,0.0017332634666667734,0.011270340638384476,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3074330/,Dead Dock Protocol,,says nothing,,,,0.0027293084764963955,0.018386460867398747,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4861900/,Dead Stadium: The Extinction Protocol,,says nothing,,,,0.9993146719154908,0.5848092796063002,True,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3573790/,Deadlock Protocol,,says nothing,,,,0.006681778521283041,0.02010245038342821,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2969270/,Death Protocol,,says nothing,,,,0.005844273792254267,0.03149306776190781,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5118330/,Decontamination Protocol,,says nothing,,,,0.022224327253999063,0.02175380029820517,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5226350/,Devour Protocol,,says nothing,,,,0.007298990321085194,0.10409322358752778,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3061780/,Diaspora Protocol,,says nothing,,,,0.022135564551469367,0.04777903796825488,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4552970/,Driftkill: Repurpose Protocol,,declares AI,,,,0.9358604375795552,0.057309844631676175,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4975000/,Elimination Protocol,,says nothing,,,,0.006964489530801205,0.02345072673830229,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3024320/,Epsilon Protocol,,says nothing,,,,0.9998329082639366,0.6835348200178035,True,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3655040/,ESCAPE Protocol: Online,,says nothing,,,,0.1930284954802962,0.02218791752083805,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3235150/,Exile Protocol,,says nothing,,,,0.9771869450459818,0.04588065358193599,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4610890/,Exit Protocol: Emergency,,says nothing,,,,0.026443668073942102,0.020645432800843584,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5171440/,Expansion Protocol,,says nothing,,,,0.016301813444514642,0.053151792873936524,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1078210/,Extinction Protocol,,says nothing,,,,0.002830975058771505,0.025959336056990925,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2826850/,Galactic Frontiers - Defense Protocol,,says nothing,,,,0.07630628283388485,0.08351411942830501,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4975000/,Elimination Protocol,,says nothing,,,,0.006964489530801205,0.02345072673830229,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3024320/,Epsilon Protocol,,says nothing,,,,0.9998329082639366,0.6835348200178035,True,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3655040/,ESCAPE Protocol: Online,,says nothing,,,,0.1930284954802962,0.02218791752083805,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3235150/,Exile Protocol,,says nothing,,,,0.9771869450459818,0.04588065358193599,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4610890/,Exit Protocol: Emergency,,says nothing,,,,0.026443668073942102,0.020645432800843584,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5171440/,Expansion Protocol,,says nothing,,,,0.016301813444514642,0.053151792873936524,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1078210/,Extinction Protocol,,says nothing,,,,0.002830975058771505,0.025959336056990925,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2826850/,Galactic Frontiers - Defense Protocol,,says nothing,,,,0.07630628283388485,0.08351411942830501,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4784950/,GENESIS Protocol,,declares AI,,,,0.792851113563408,0.11602491235493274,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3250190/,Giddy Protocol,,says nothing,,,,0.0341466888096446,0.027570143913675866,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5180180/,Goliath: Protocol Zero,,says nothing,,,,0.019740844929778352,0.039621750252323305,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4585280/,Grillhouse Protocol,,says nothing,,,,0.01640994975839165,0.04183722557992829,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3250190/,Giddy Protocol,,says nothing,,,,0.0341466888096446,0.027570143913675866,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5180180/,Goliath: Protocol Zero,,says nothing,,,,0.019740844929778352,0.039621750252323305,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4585280/,Grillhouse Protocol,,says nothing,,,,0.01640994975839165,0.04183722557992829,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4397930/,HotFix Protocol,,declares AI,,,,0.983612991097171,0.4251945395396778,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4165710/,Hours 2–4: Dead City Protocol,,declares AI,,,,0.9894707095574742,0.14308747932136084,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5085810/,Human Protocol,,declares AI,,,,0.9991684368257314,0.07176416506449537,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4202270/,Husk Protocol,,says nothing,,,,0.005012616822972955,0.06531515168367778,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4366650/,Incursion Protocol,,says nothing,,,,0.22833627639718967,0.049136170970978776,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4414930/,Intake protocol,,says nothing,,,,0.22368410083152865,0.08661496039461716,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4202270/,Husk Protocol,,says nothing,,,,0.005012616822972955,0.06531515168367778,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4366650/,Incursion Protocol,,says nothing,,,,0.22833627639718967,0.049136170970978776,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4414930/,Intake protocol,,says nothing,,,,0.22368410083152865,0.08661496039461716,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4048930/,IRON SHADOW : Survival Protocol,,declares AI,,,,0.0014024567295749966,0.029869261295786372,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5290580/,Iron Wall Protocol,,says nothing,,,,0.008225642289624321,0.07583685787552427,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5290580/,Iron Wall Protocol,,says nothing,,,,0.008225642289624321,0.07583685787552427,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5777030/,Justice Protocol,,declares AI,,,,0.07980715319983044,0.032542691704677607,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5651150/,KILL PROTOCOL,,declares AI,,,,0.9762142210831748,0.04641501423208246,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4534600/,Last Protocol,,says nothing,,,,0.0054880886679681724,0.06774348388180554,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4534600/,Last Protocol,,says nothing,,,,0.0054880886679681724,0.06774348388180554,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5500400/,Life Protocol,,declares AI,,,,0.9998855371489422,0.531983194698309,True,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5049530/,LITA Protocol,,says nothing,,,,0.16363113655907183,0.03191305069825202,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4517420/,LOCUS PROTOCOL,,says nothing,,,,0.00376202179683413,0.0095985404563133,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5049530/,LITA Protocol,,says nothing,,,,0.16363113655907183,0.03191305069825202,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4517420/,LOCUS PROTOCOL,,says nothing,,,,0.00376202179683413,0.0095985404563133,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3877350/,Memory Trap: Hidden Protocol,,declares AI,,,,0.05191502366242658,0.07837701879034184,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4900740/,METAMORPH PROTOCOL,,declares AI,,,,0.9997297061765912,0.08010867964711603,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5097690/,Missing Protocol,,says nothing,,,,0.6142044900037101,0.017298030395946063,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4426050/,Mycelium Protocol,,says nothing,,,,0.002764664217080524,0.028027846319345573,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3285550/,Nightfall Protocol,,says nothing,,,,0.8355720757902264,0.016694154982647102,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4191520/,Obsolete - Salvation Protocol,,says nothing,,,,0.006799033413447194,0.00687756366396768,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3848240/,Omega Protocol,,says nothing,,,,0.9626364134335746,0.05053811641035435,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3501240/,Oracle: Pythia Protocol,,says nothing,,,,0.009661627384227808,0.04021373069270033,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5097690/,Missing Protocol,,says nothing,,,,0.6142044900037101,0.017298030395946063,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4426050/,Mycelium Protocol,,says nothing,,,,0.002764664217080524,0.028027846319345573,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3285550/,Nightfall Protocol,,says nothing,,,,0.8355720757902264,0.016694154982647102,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4191520/,Obsolete - Salvation Protocol,,says nothing,,,,0.006799033413447194,0.00687756366396768,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3848240/,Omega Protocol,,says nothing,,,,0.9626364134335746,0.05053811641035435,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3501240/,Oracle: Pythia Protocol,,says nothing,,,,0.009661627384227808,0.04021373069270033,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4882560/,OVERHEAT PROTOCOL,,declares AI,,,,0.02720400481307227,0.01104752874842972,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5580370/,Package Protocol,,says nothing,,,,0.01158017931174872,0.016370054091909402,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4265840/,Payback Protocol,,says nothing,,,,0.0031070153350446265,0.02394558888052536,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4174520/,Perspective Protocol,,says nothing,,,,0.0541445564015362,0.016882932267764467,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4452210/,Pigeon Protocol 2,,says nothing,,,,0.003165245001982857,0.03195198591283028,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5580370/,Package Protocol,,says nothing,,,,0.01158017931174872,0.016370054091909402,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4265840/,Payback Protocol,,says nothing,,,,0.0031070153350446265,0.02394558888052536,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4174520/,Perspective Protocol,,says nothing,,,,0.0541445564015362,0.016882932267764467,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4452210/,Pigeon Protocol 2,,says nothing,,,,0.003165245001982857,0.03195198591283028,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4375520/,PlanetForge Protocol,,declares AI,,,,0.07468124296649271,0.10352088535419793,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3761960/,Plunder Protocol,,says nothing,,,,0.3078578632102412,0.04456450701769478,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4184850/,Pressure Protocol,,says nothing,,,,0.0030443509628526803,0.00929841375617804,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4605570/,Probation Protocol,,says nothing,,,,0.006200825126320054,0.006792888045501929,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4725240/,Protocol 73: The Zenith,,says nothing,,,,0.8036827112055605,0.1519582731422233,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3761960/,Plunder Protocol,,says nothing,,,,0.3078578632102412,0.04456450701769478,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4184850/,Pressure Protocol,,says nothing,,,,0.0030443509628526803,0.00929841375617804,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4605570/,Probation Protocol,,says nothing,,,,0.006200825126320054,0.006792888045501929,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4725240/,Protocol 73: The Zenith,,says nothing,,,,0.8036827112055605,0.1519582731422233,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4786880/,PROTOCOL BOUND,,declares AI,,,,0.08182456822090237,0.02277560120859248,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/663570/,Protocol Rift,,declares AI,,,,0.9998098654512676,0.5576501930162358,True,stable_diffusion,classified,,
-Steam,https://store.steampowered.com/app/4091540/,Protocol Zero,,says nothing,,,,0.3476154084941295,0.032806250778109045,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4091540/,Protocol Zero,,says nothing,,,,0.3476154084941295,0.032806250778109045,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4897710/,Protocol: Assimilation,,declares AI,,,,0.8742987367841591,0.057052427389557854,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5060610/,Protocol: Best of Luck,,says nothing,,,,0.20369512032700027,0.020019039632815684,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3219400/,Protocol: First Attack,,says nothing,,,,0.7269461867097825,0.01631046304398082,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5260800/,Protocol: Genesis,,says nothing,,,,0.058211150271811216,0.034865633156955546,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3710560/,Protocol: Terminate,,says nothing,,,,0.21159059502595676,0.03609314686674851,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2484830/,Protocole : Hedera,,says nothing,,,,0.004318586369330081,0.04060517229769873,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2121220/,Psion Protocol,,says nothing,,,,0.0005812346050838722,0.012517366398691943,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5060610/,Protocol: Best of Luck,,says nothing,,,,0.20369512032700027,0.020019039632815684,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3219400/,Protocol: First Attack,,says nothing,,,,0.7269461867097825,0.01631046304398082,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/5260800/,Protocol: Genesis,,says nothing,,,,0.058211150271811216,0.034865633156955546,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3710560/,Protocol: Terminate,,says nothing,,,,0.21159059502595676,0.03609314686674851,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2484830/,Protocole : Hedera,,says nothing,,,,0.004318586369330081,0.04060517229769873,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2121220/,Psion Protocol,,says nothing,,,,0.0005812346050838722,0.012517366398691943,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5170270/,PURGE://PROTOCOL,,declares AI,,,,0.0010579960766480346,0.015252786954521069,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4359620/,Ragnarök Protocol,,says nothing,,,,0.019972066595322132,0.0165787738719296,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4359620/,Ragnarök Protocol,,says nothing,,,,0.019972066595322132,0.0165787738719296,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4693140/,Rebirth: Denied Protocol,,declares AI,,,,0.398210501917569,0.12740581092603792,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4540900/,Reclaim: Earth Protocol,,declares AI,,,,0.022366801948907857,0.061056892100481125,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4788420/,Redline Protocol,,declares AI,,,,0.257438774468541,0.30849611882343025,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5243880/,Redundant Witness Protocol: Two-Player Horror,,says nothing,,,,0.02843264013327839,0.05375459806493959,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4011830/,Reikoneo: Purge Protocol,,says nothing,,,,0.051464859477739905,0.023164370995353536,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2201470/,Remnant Protocol,,says nothing,,,,0.9998856413456284,0.3438792691726118,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4171430/,Route Protocol,,says nothing,,,,0.9848669798922072,0.030792813849362746,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4498270/,SAMOPAL Protocol,,says nothing,,,,0.003210031941199673,0.02727991257111729,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3831970/,Sanity Protocol,,says nothing,,,,0.08154617416411448,0.05653393524462364,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5629970/,SCP: Containment Protocol,,says nothing,,,,0.018760653827841228,0.02864565877674253,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5243880/,Redundant Witness Protocol: Two-Player Horror,,says nothing,,,,0.02843264013327839,0.05375459806493959,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4011830/,Reikoneo: Purge Protocol,,says nothing,,,,0.051464859477739905,0.023164370995353536,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2201470/,Remnant Protocol,,says nothing,,,,0.9998856413456284,0.3438792691726118,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4171430/,Route Protocol,,says nothing,,,,0.9848669798922072,0.030792813849362746,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4498270/,SAMOPAL Protocol,,says nothing,,,,0.003210031941199673,0.02727991257111729,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3831970/,Sanity Protocol,,says nothing,,,,0.08154617416411448,0.05653393524462364,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5629970/,SCP: Containment Protocol,,says nothing,,,,0.018760653827841228,0.02864565877674253,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4581700/,SCP: Dead Letter Protocol,,declares AI,,,,0.9821817991472466,0.08721209704196806,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4113430/,SECTOR GRID: Efficiency Protocol,,declares AI,,,,0.09310811287774952,0.007376492214644308,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3581730/,SHADE Protocol,,says nothing,,,,0.0018180304525924349,0.0058420077839539735,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5308830/,Siege Protocol,,says nothing,,,,0.005472717463075563,0.0465028715910924,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2471490/,SLINGSHOT PROTOCOL,,says nothing,,,,0.12151550844452996,0.05090472438083181,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3635540/,Spectral Protocol,,says nothing,,,,0.6479879155287228,0.09588903973869047,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3581730/,SHADE Protocol,,says nothing,,,,0.0018180304525924349,0.0058420077839539735,False,unknown,abstained,steam_silent_all,
+Steam,https://store.steampowered.com/app/5308830/,Siege Protocol,,says nothing,,,,0.005472717463075563,0.0465028715910924,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2471490/,SLINGSHOT PROTOCOL,,says nothing,,,,0.12151550844452996,0.05090472438083181,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3635540/,Spectral Protocol,,says nothing,,,,0.6479879155287228,0.09588903973869047,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/5566680/,Star Hook Protocol,,declares AI,,,,0.9607270738843798,0.12645526363549894,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4111730/,Stellarvoid: Cold Protocol,,says nothing,,,,0.01821185791886498,0.017545704524527576,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4372340/,Sticky Sticky: Surplus Protocol,,says nothing,,,,0.01692394055863086,0.02138862020186992,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4111730/,Stellarvoid: Cold Protocol,,says nothing,,,,0.01821185791886498,0.017545704524527576,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4372340/,Sticky Sticky: Surplus Protocol,,says nothing,,,,0.01692394055863086,0.02138862020186992,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4560760/,Subject Zero : Benzene Protocol,,declares AI,,,,0.015663295513274,0.010712731644516237,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1146070/,Terminal Protocol,,says nothing,,,,0.022324048515610515,0.09194595738088847,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/1146070/,Terminal Protocol,,says nothing,,,,0.022324048515610515,0.09194595738088847,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4703270/,The Acorn Protocol,,declares AI,,,,0.7316402000240336,0.09812238830422648,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4845240/,The Astra Protocol,,says nothing,,,,0.024206935456419817,0.019645621970703558,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4845240/,The Astra Protocol,,says nothing,,,,0.024206935456419817,0.019645621970703558,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3491080/,The Bicameral Protocol,,declares AI,,,,0.21484414877131425,0.4006946845596388,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4232730/,The Blindside Protocol,,declares AI,,,,0.9834630401113796,0.09160453456809395,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1874860/,THE DESCENT PROTOCOL.,,says nothing,,,,0.2676936549936684,0.017680473419611244,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4135540/,The Elevator Protocol,,says nothing,,,,0.029780487939055408,0.05884220106051637,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3115320/,The Exit Protocol,,says nothing,,,,0.5284683051361831,0.09662868479931368,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4771140/,The Fool Protocol,,says nothing,,,,0.0017287796574189708,0.017903122190791283,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5331780/,The Friendship Protocol,,says nothing,,,,0.06269176171810571,0.08531192982485931,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/1874860/,THE DESCENT PROTOCOL.,,says nothing,,,,0.2676936549936684,0.017680473419611244,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4135540/,The Elevator Protocol,,says nothing,,,,0.029780487939055408,0.05884220106051637,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3115320/,The Exit Protocol,,says nothing,,,,0.5284683051361831,0.09662868479931368,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4771140/,The Fool Protocol,,says nothing,,,,0.0017287796574189708,0.017903122190791283,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5331780/,The Friendship Protocol,,says nothing,,,,0.06269176171810571,0.08531192982485931,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5150730/,The Judge’s Quandary: Chimera Protocol,,declares AI,,,,0.9994599562205794,0.0669069901460452,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4630190/,The Last Leukocyte: Immune Protocol,,declares AI,,,,0.06584763765284392,0.1739443053025485,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2668670/,The Phoenix Protocol,,says nothing,,,,0.006629939916877838,0.03959651035476105,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1686090/,The Revenant Protocol,,says nothing,,,,0.013467933961341744,0.03318703003560359,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3818300/,The Switch Protocol,,says nothing,,,,0.9770671212847593,0.015999465574106482,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4416100/,The Twilight Hour Protocol,,says nothing,,,,0.006880380260516592,0.019601954028814823,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/2668670/,The Phoenix Protocol,,says nothing,,,,0.006629939916877838,0.03959651035476105,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1686090/,The Revenant Protocol,,says nothing,,,,0.013467933961341744,0.03318703003560359,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3818300/,The Switch Protocol,,says nothing,,,,0.9770671212847593,0.015999465574106482,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4416100/,The Twilight Hour Protocol,,says nothing,,,,0.006880380260516592,0.019601954028814823,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4810660/,Urban Protocol,,declares AI,,,,0.3303718227048543,0.013196852976291992,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5521070/,Verdant Protocol,,declares AI,,,,0.8924815349630794,0.46481592901301,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3805790/,VIEWPORT: The A.R.K. Protocol,,says nothing,,,,0.01898727137945176,0.06055704571297469,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3536970/,Vortex Protocol,,says nothing,,,,0.24060308845418543,0.04897985328128462,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3805790/,VIEWPORT: The A.R.K. Protocol,,says nothing,,,,0.01898727137945176,0.06055704571297469,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3536970/,Vortex Protocol,,says nothing,,,,0.24060308845418543,0.04897985328128462,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5520900/,Wake Protocol,,declares AI,,,,0.09442069106385398,0.11432581329450082,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4204820/,WEB STORIES: Graveyard Protocol,,declares AI,,,,0.4860189094562641,0.061288379615956436,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4024590/,Whisper Protocol,,declares AI,,,,0.5328669755414469,0.006460188732537609,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1871940/,ZOA Protocol,,says nothing,,,,0.0009303873831806046,0.04648856803199458,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3937480/,Zombie Protocol,,says nothing,,,,0.9993145907865648,0.029000264929200104,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/34010/,Alpha Protocol,2010,says nothing,,,,0.008523499771456711,0.01281430512056253,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/425760/,EGO Protocol,2015,says nothing,,,,0.00034263729582409,0.05656507143395437,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/325790/,Fallen: A2P Protocol,2015,says nothing,,,,4.683877355520341e-05,0.031131179757353834,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/664440/,Cognizant Protocol,2017,says nothing,,,,0.9260446960111032,0.012539692769980834,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/659040/,Intrusion Protocol,2017,says nothing,,,,0.010871765324269525,0.02478368439576328,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1285010/,Cyber Protocol,2018,says nothing,,,,0.004279857908414913,0.015011705869346461,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/724490/,Protocol,2018,says nothing,,,,0.005205008904612721,0.0901000739076181,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/979640/,Cepheus Protocol,2020,says nothing,,,,0.005887404604182321,0.11239106534625284,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1440890/,Fear Protocol: Codename Omega Starring Agent Jack Banger,2020,says nothing,,,,0.0045550134193799285,0.013981853541862843,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1377060/,nightmAR Protocol,2020,says nothing,,,,0.008645587174438304,0.024484571069034154,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1328530/,Quantum Protocol,2020,says nothing,,,,0.001967189529796689,0.03249230423947964,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1107750/,Faraday Protocol,2021,says nothing,,,,0.0057219539229866065,0.06049790548657565,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1686620/,Fear Protocol: Shadow Paradigm,2021,says nothing,,,,0.003748345157212608,0.023511061785472607,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1162700/,Midnight Protocol,2021,says nothing,,,,0.005600305241751757,0.01078947772244149,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2026750/,Astra Protocol 2,2022,says nothing,,,,0.03362215741449574,0.015659298546503747,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1707120/,Cepheus Protocol Anthology Season 1,2022,says nothing,,,,0.004499847261037985,0.021856159131837218,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1882830/,Nuts Protocol,2022,says nothing,,,,0.00028751965799970406,0.016421143356673412,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2076430/,Protocol Xeno,2022,says nothing,,,,0.006260243404287068,0.01758211432123962,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1544020/,The Callisto Protocol,2022,says nothing,,,,0.019090667763838547,0.07107827457890634,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2065100/,The Empanada Protocol,2022,says nothing,,,,0.0058736622547838485,0.006572635502535145,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2072480/,Virus Protocol,2022,says nothing,,,,0.05004931845401019,0.03032861954829497,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2657510/,Defense Protocol,2023,says nothing,,,,0.007324330403741594,0.015474460362364046,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2671460/,Paper Protocol,2023,says nothing,,,,0.005791268639731031,0.021159187997414838,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2327660/,Pigeon Protocol,2023,says nothing,,,,0.0007004901715557431,0.023447404254884254,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2086190/,Protocol Aftertime,2023,says nothing,,,,0.012534031452123312,0.06727352800399491,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2295220/,Protocol null,2023,says nothing,,,,0.009651689573742316,0.03044362984671455,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1878460/,Protocol: Children of War,2023,says nothing,,,,0.013152225694519784,0.01743933173920424,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2187130/,Rabat Protocol:Metal Rhapsody,2023,says nothing,,,,0.007517174954220363,0.04747500724768712,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2095290/,Theseus Protocol,2023,says nothing,,,,0.003366634310153509,0.04999683800758418,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/696370/,BROKE PROTOCOL,2024,says nothing,,,,5.184479817311255e-06,0.05807249120567076,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2780980/,LOCKDOWN Protocol,2024,says nothing,,,,0.0009027114062566552,0.07416351329724999,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3061540/,NEXUS PROTOCOL,2024,says nothing,,,,0.3935705482972408,0.007788572807935664,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2946170/,Pitfall Protocol,2024,says nothing,,,,0.025883338998972407,0.0220261734874832,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1099790/,PROTOCOL 11 – Episode 1,2024,says nothing,,,,0.029514232482116418,0.047606197510505044,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2116690/,Protocol Delta,2024,says nothing,,,,0.005523399713844707,0.023736107025579208,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2935290/,Protocol Five,2024,says nothing,,,,0.08375445144795256,0.015570216043329173,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/1871940/,ZOA Protocol,,says nothing,,,,0.0009303873831806046,0.04648856803199458,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3937480/,Zombie Protocol,,says nothing,,,,0.9993145907865648,0.029000264929200104,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/34010/,Alpha Protocol,2010,says nothing,,,,0.008523499771456711,0.01281430512056253,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/425760/,EGO Protocol,2015,says nothing,,,,0.00034263729582409,0.05656507143395437,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/325790/,Fallen: A2P Protocol,2015,says nothing,,,,4.683877355520341e-05,0.031131179757353834,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/664440/,Cognizant Protocol,2017,says nothing,,,,0.9260446960111032,0.012539692769980834,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/659040/,Intrusion Protocol,2017,says nothing,,,,0.010871765324269525,0.02478368439576328,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1285010/,Cyber Protocol,2018,says nothing,,,,0.004279857908414913,0.015011705869346461,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/724490/,Protocol,2018,says nothing,,,,0.005205008904612721,0.0901000739076181,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/979640/,Cepheus Protocol,2020,says nothing,,,,0.005887404604182321,0.11239106534625284,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1440890/,Fear Protocol: Codename Omega Starring Agent Jack Banger,2020,says nothing,,,,0.0045550134193799285,0.013981853541862843,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1377060/,nightmAR Protocol,2020,says nothing,,,,0.008645587174438304,0.024484571069034154,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1328530/,Quantum Protocol,2020,says nothing,,,,0.001967189529796689,0.03249230423947964,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1107750/,Faraday Protocol,2021,says nothing,,,,0.0057219539229866065,0.06049790548657565,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1686620/,Fear Protocol: Shadow Paradigm,2021,says nothing,,,,0.003748345157212608,0.023511061785472607,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1162700/,Midnight Protocol,2021,says nothing,,,,0.005600305241751757,0.01078947772244149,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2026750/,Astra Protocol 2,2022,says nothing,,,,0.03362215741449574,0.015659298546503747,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1707120/,Cepheus Protocol Anthology Season 1,2022,says nothing,,,,0.004499847261037985,0.021856159131837218,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1882830/,Nuts Protocol,2022,says nothing,,,,0.00028751965799970406,0.016421143356673412,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2076430/,Protocol Xeno,2022,says nothing,,,,0.006260243404287068,0.01758211432123962,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1544020/,The Callisto Protocol,2022,says nothing,,,,0.019090667763838547,0.07107827457890634,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2065100/,The Empanada Protocol,2022,says nothing,,,,0.0058736622547838485,0.006572635502535145,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2072480/,Virus Protocol,2022,says nothing,,,,0.05004931845401019,0.03032861954829497,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2657510/,Defense Protocol,2023,says nothing,,,,0.007324330403741594,0.015474460362364046,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2671460/,Paper Protocol,2023,says nothing,,,,0.005791268639731031,0.021159187997414838,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2327660/,Pigeon Protocol,2023,says nothing,,,,0.0007004901715557431,0.023447404254884254,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2086190/,Protocol Aftertime,2023,says nothing,,,,0.012534031452123312,0.06727352800399491,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2295220/,Protocol null,2023,says nothing,,,,0.009651689573742316,0.03044362984671455,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1878460/,Protocol: Children of War,2023,says nothing,,,,0.013152225694519784,0.01743933173920424,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2187130/,Rabat Protocol:Metal Rhapsody,2023,says nothing,,,,0.007517174954220363,0.04747500724768712,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2095290/,Theseus Protocol,2023,says nothing,,,,0.003366634310153509,0.04999683800758418,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/696370/,BROKE PROTOCOL,2024,says nothing,,,,5.184479817311255e-06,0.05807249120567076,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2780980/,LOCKDOWN Protocol,2024,says nothing,,,,0.0009027114062566552,0.07416351329724999,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3061540/,NEXUS PROTOCOL,2024,says nothing,,,,0.3935705482972408,0.007788572807935664,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2946170/,Pitfall Protocol,2024,says nothing,,,,0.025883338998972407,0.0220261734874832,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1099790/,PROTOCOL 11 – Episode 1,2024,says nothing,,,,0.029514232482116418,0.047606197510505044,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2116690/,Protocol Delta,2024,says nothing,,,,0.005523399713844707,0.023736107025579208,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2935290/,Protocol Five,2024,says nothing,,,,0.08375445144795256,0.015570216043329173,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/2938200/,Strike Protocol,2024,declares AI,,,,3.0559170537815454e-05,0.04132390860588048,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2840250/,ZERO PROTOCOL,2024,says nothing,,,,0.5385100334503524,0.022634137430292092,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/2840250/,ZERO PROTOCOL,2024,says nothing,,,,0.5385100334503524,0.022634137430292092,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/3878860/,Aegis Protocol,2025,declares AI,,,,0.2853860819960032,0.10784897585763674,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3716650/,Antivirus PROTOCOL,2025,says nothing,,,,0.026477480257238156,0.008137301801335026,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3716650/,Antivirus PROTOCOL,2025,says nothing,,,,0.026477480257238156,0.008137301801335026,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4061580/,ARIA-404: Labyrinth Protocol,2025,declares AI,,,,0.9999593125401864,0.32536161080152726,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3292780/,Atlas Protocol - Escape Room,2025,says nothing,,,,0.01540429802264563,0.03315722331435567,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3575840/,Backrooms Escape Protocol,2025,says nothing,,,,0.015555037035037567,0.03670857773033912,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3681810/,Blue Protocol: Star Resonance,2025,says nothing,,,,0.005096859504600374,0.1004313446810654,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3292780/,Atlas Protocol - Escape Room,2025,says nothing,,,,0.01540429802264563,0.03315722331435567,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3575840/,Backrooms Escape Protocol,2025,says nothing,,,,0.015555037035037567,0.03670857773033912,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3681810/,Blue Protocol: Star Resonance,2025,says nothing,,,,0.005096859504600374,0.1004313446810654,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3780060/,Countryballs: Power Protocol,2025,declares AI,,,,0.0061549049699055,0.0424876100458081,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/3778410/,DECON Protocol,2025,declares AI,,,,0.860069656921724,0.6159615438673179,True,unknown,abstained,,
 Steam,https://store.steampowered.com/app/2629280/,Dread Protocol,2025,declares AI,,,,0.012056849127736254,0.036305745727831275,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3787520/,Echo Protocol: Escape Room,2025,says nothing,,,,0.06282358837558728,0.024382916161007177,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3787520/,Echo Protocol: Escape Room,2025,says nothing,,,,0.06282358837558728,0.024382916161007177,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3929110/,EGO :: Exit Protocol,2025,declares AI,,,,0.24230147977337668,0.03001665339519667,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/3715670/,Escape Protocol: Hospital,2025,declares AI,,,,0.6163083479813535,0.05590963397266249,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3367500/,Fish Stick Protocol,2025,says nothing,,,,0.0017885174144197146,0.037029886933938765,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3288450/,Frontline Protocol,2025,says nothing,,,,0.03171168119105911,0.006536398816843575,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3726440/,HAL Protocol,2025,says nothing,,,,0.04198757064118773,0.013426159108295867,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3973560/,Moonfall – Protocol,2025,says nothing,,,,0.05794381917240384,0.04538805263195025,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1605250/,Moros Protocol,2025,says nothing,,,,0.001157832591751894,0.052876716825700144,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3367500/,Fish Stick Protocol,2025,says nothing,,,,0.0017885174144197146,0.037029886933938765,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3288450/,Frontline Protocol,2025,says nothing,,,,0.03171168119105911,0.006536398816843575,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3726440/,HAL Protocol,2025,says nothing,,,,0.04198757064118773,0.013426159108295867,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3973560/,Moonfall – Protocol,2025,says nothing,,,,0.05794381917240384,0.04538805263195025,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1605250/,Moros Protocol,2025,says nothing,,,,0.001157832591751894,0.052876716825700144,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3466130/,Obscura Protocol,2025,declares AI,,,,0.3748755433721214,0.02532241032812629,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4082940/,Panic Protocol,2025,says nothing,,,,0.012648060353880212,0.02086905939737693,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3617470/,Paradox Protocol,2025,says nothing,,,,0.02612112025524364,0.008532855691705855,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4082940/,Panic Protocol,2025,says nothing,,,,0.012648060353880212,0.02086905939737693,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3617470/,Paradox Protocol,2025,says nothing,,,,0.02612112025524364,0.008532855691705855,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3133710/,Pilgrim: Descent Protocol,2025,declares AI,,,,0.9599775226519868,0.11226571685329803,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3757130/,Pinsky Protocol,2025,says nothing,,,,0.9964300292841768,0.19331159958858452,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3757130/,Pinsky Protocol,2025,says nothing,,,,0.9964300292841768,0.19331159958858452,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/3603690/,Pool Protocol: Loop,2025,declares AI,,,,0.02428176679801375,0.01233091948763165,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/3846410/,Protocol Aegirum,2025,declares AI,,,,0.998448488175788,0.09837318874502392,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3689000/,Protocol Meltdown,2025,says nothing,,,,0.05834683945685232,0.00770949207581584,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3703660/,Protocol Nadir,2025,says nothing,,,,0.017499467740547805,0.05972696023693983,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4213730/,Protocol X,2025,says nothing,,,,0.9853953724707448,0.16615440499670178,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4386250/,Protocol: Umbra,2025,says nothing,,,,0.4769917650458358,0.028194010923615554,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3689000/,Protocol Meltdown,2025,says nothing,,,,0.05834683945685232,0.00770949207581584,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3703660/,Protocol Nadir,2025,says nothing,,,,0.017499467740547805,0.05972696023693983,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4213730/,Protocol X,2025,says nothing,,,,0.9853953724707448,0.16615440499670178,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4386250/,Protocol: Umbra,2025,says nothing,,,,0.4769917650458358,0.028194010923615554,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4589350/,RED PROTOCOL.,2025,declares AI,,,,0.3979916116654703,0.07675786652266477,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/3867650/,Retroid: Cartridge Protocol,2025,declares AI,,,,0.012207676345353077,0.13101502576562338,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3019710/,Rogue Robot: Escape Protocol,2025,says nothing,,,,0.00042342722355434705,0.03066876450030827,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3358680/,Salvage Protocol,2025,says nothing,,,,0.020288138378434465,0.027558139788814502,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3222150/,SCP: Destruction Protocol,2025,says nothing,,,,0.8944842623090017,0.025570411486641992,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3735870/,SHADOW PROTOCOL,2025,says nothing,,,,0.9968047834762146,0.23965688745382,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3342810/,SPIN Protocol,2025,says nothing,,,,0.11525127206286144,0.004723557390145911,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3342480/,Terram Reduc Protocol,2025,says nothing,,,,0.02108962091946187,0.031266913537358255,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3019710/,Rogue Robot: Escape Protocol,2025,says nothing,,,,0.00042342722355434705,0.03066876450030827,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3358680/,Salvage Protocol,2025,says nothing,,,,0.020288138378434465,0.027558139788814502,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3222150/,SCP: Destruction Protocol,2025,says nothing,,,,0.8944842623090017,0.025570411486641992,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3735870/,SHADOW PROTOCOL,2025,says nothing,,,,0.9968047834762146,0.23965688745382,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3342810/,SPIN Protocol,2025,says nothing,,,,0.11525127206286144,0.004723557390145911,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3342480/,Terram Reduc Protocol,2025,says nothing,,,,0.02108962091946187,0.031266913537358255,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3822180/,The Amygdala Protocol,2025,declares AI,,,,0.9859666583687764,0.03146919641331972,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3671520/,The Anomaly Protocol,2025,says nothing,,,,0.02458173421013361,0.006476331689157881,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3763740/,The Artifact Protocol,2025,says nothing,,,,0.917824995370954,0.07484303967647245,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4683620/,The Cloudvale Protocol,2025,says nothing,,,,0.02677759610694759,0.021546407450535033,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3671520/,The Anomaly Protocol,2025,says nothing,,,,0.02458173421013361,0.006476331689157881,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3763740/,The Artifact Protocol,2025,says nothing,,,,0.917824995370954,0.07484303967647245,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4683620/,The Cloudvale Protocol,2025,says nothing,,,,0.02677759610694759,0.021546407450535033,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3985350/,The Dark Protocol,2025,declares AI,,,,0.26364003136079717,0.03472971108709259,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3520940/,The Outbreak Protocol,2025,says nothing,,,,0.07724690622612644,0.012693490774257013,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3648450/,White Room Protocol,2025,says nothing,,,,0.9998080159118612,0.09430258640918872,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3499410/,Yami Protocol,2025,says nothing,,,,0.05340729798387127,0.044601727764907104,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3520940/,The Outbreak Protocol,2025,says nothing,,,,0.07724690622612644,0.012693490774257013,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3648450/,White Room Protocol,2025,says nothing,,,,0.9998080159118612,0.09430258640918872,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3499410/,Yami Protocol,2025,says nothing,,,,0.05340729798387127,0.044601727764907104,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5343140/,A.M.B.E.R. PROTOCOL,2026,declares AI,,,,0.9134998856933428,0.08599351854218064,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4368870/,AI Protocol,2026,says nothing,,,,0.1526835119638889,0.02746376706336664,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4368870/,AI Protocol,2026,says nothing,,,,0.1526835119638889,0.02746376706336664,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/5025120/,Ashes Protocol,2026,declares AI,,,,0.9311587328871342,0.08383084108678836,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/3727420/,Astro Protocol,2026,declares AI,,,,0.0025728641388900165,0.03674169908587531,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4231220/,Augment Protocol,2026,says nothing,,,,0.21865193450864032,0.29471685359552197,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4231220/,Augment Protocol,2026,says nothing,,,,0.21865193450864032,0.29471685359552197,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5174580/,BANNER PROTOCOL,2026,declares AI,,,,0.703016913314923,0.2763358621498084,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5063980/,Banshee Protocol,2026,declares AI,,,,0.005355140639850173,0.008898803520647213,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4401130/,Beat Sentient Protocol,2026,says nothing,,,,0.9998329414120594,0.4008337433125531,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4526530/,Biohazard Protocol,2026,says nothing,,,,0.025792537312239645,0.032826654660912634,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4401130/,Beat Sentient Protocol,2026,says nothing,,,,0.9998329414120594,0.4008337433125531,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4526530/,Biohazard Protocol,2026,says nothing,,,,0.025792537312239645,0.032826654660912634,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5637490/,Black Box Protocol,2026,declares AI,,,,0.7964132659631232,0.07622180604440845,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4811540/,Blackstrike Protocol,2026,declares AI,,,,0.9996111739511724,0.1518267926139783,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5507200/,Breeder Protocol,2026,says nothing,,,,0.9993145876174688,0.5906159945457884,True,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5507200/,Breeder Protocol,2026,says nothing,,,,0.9993145876174688,0.5906159945457884,True,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4738630/,Code Brown: Protocol,2026,declares AI,,,,0.0017971802474835651,0.04440348244203865,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5460630/,Crash Protocol: The Wrong Directive,2026,declares AI,,,,0.9095678502518044,0.08141748359631906,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4846630/,Cyber Neon: Core Protocol,2026,declares AI,,,,0.998814286316932,0.06383352440920569,False,unknown,abstained,,
@@ -237,157 +237,157 @@ Steam,https://store.steampowered.com/app/5114890/,Deep Core Protocol,2026,declar
 Steam,https://store.steampowered.com/app/4054200/,Deliverance Protocol: Ironrot,2026,declares AI,,,,0.05925834669441576,0.030805575067923453,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4096240/,Delta 4 Terminal Protocol,2026,declares AI,,,,0.25015547015350176,0.006490456309057528,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4798960/,Demon Protocol,2026,declares AI,,,,0.999661694576816,0.138039128716712,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3438130/,Dynasty Protocol,2026,says nothing,,,,0.023710817334258165,0.020103778112755943,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3438130/,Dynasty Protocol,2026,says nothing,,,,0.023710817334258165,0.020103778112755943,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/3885300/,Echo Protocol,2026,declares AI,,,,0.0062409283404999665,0.020076345140756634,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4216540/,Eclipse Protocol 2130,2026,declares AI,,,,0.995281820925225,0.06427869589891931,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4244990/,Eskadrila X - Rift Protocol,2026,says nothing,,,,0.19068379522441725,0.12450826626450648,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4244990/,Eskadrila X - Rift Protocol,2026,says nothing,,,,0.19068379522441725,0.12450826626450648,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5629820/,Flood Control Protocol,2026,declares AI,,,,0.034650371696686784,0.026806367119944687,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4825810/,Flora Protocol,2026,declares AI,,,,0.07873459190568124,0.018353126011174958,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4521280/,Fogline protocol,2026,declares AI,,,,0.9927161814753992,0.04920994298490016,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4307420/,FORENSIC - M.E. Protocol,2026,declares AI,,,,0.23877207730471117,0.008109776547077098,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5012620/,Frontier Protocol,2026,declares AI,,,,0.05997038688227422,0.0349739518514368,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5297720/,G.D.F. PHALANX: Missile Defense Protocol,2026,declares AI,,,,0.016247105339816423,0.010752551803721797,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5176950/,Glitch Protocol,2026,says nothing,,,,0.04653999175844498,0.01860022298067128,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5176950/,Glitch Protocol,2026,says nothing,,,,0.04653999175844498,0.01860022298067128,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4500270/,Global Protocol: New World Order,2026,declares AI,,,,0.9963330566595776,0.15822066613465227,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4172520/,Gray Protocol,2026,says nothing,,,,0.009637486979744245,0.006740300475039924,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4172520/,Gray Protocol,2026,says nothing,,,,0.009637486979744245,0.006740300475039924,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4586320/,Grimwatch: Mutation Protocol,2026,declares AI,,,,0.7419479112849208,0.1732183718806182,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4096900/,Guard Protocol,2026,says nothing,,,,0.3541624941466838,0.045248609128541804,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4588890/,Hack Protocol,2026,says nothing,,,,0.02419933134987276,0.018832081890660487,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4096900/,Guard Protocol,2026,says nothing,,,,0.3541624941466838,0.045248609128541804,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4588890/,Hack Protocol,2026,says nothing,,,,0.02419933134987276,0.018832081890660487,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4708030/,Hamstr Protocol,2026,declares AI,,,,0.04100148509778543,0.23521496111976606,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4596860/,Idle Protocol,2026,declares AI,,,,0.8425936699165557,0.013519535846956407,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4674560/,Immunity Protocol,2026,says nothing,,,,0.011785270061124108,0.051253652044042364,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3908940/,Inferno Protocol,2026,says nothing,,,,0.05155140729590133,0.06592090257332503,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2628810/,Instar Ecdysis: Protocol Limos,2026,says nothing,,,,0.012415035382565732,0.02530068508660557,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4586620/,Invasion Protocol,2026,says nothing,,,,0.999832918349174,0.12237562061609508,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4674560/,Immunity Protocol,2026,says nothing,,,,0.011785270061124108,0.051253652044042364,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3908940/,Inferno Protocol,2026,says nothing,,,,0.05155140729590133,0.06592090257332503,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2628810/,Instar Ecdysis: Protocol Limos,2026,says nothing,,,,0.012415035382565732,0.02530068508660557,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4586620/,Invasion Protocol,2026,says nothing,,,,0.999832918349174,0.12237562061609508,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4579930/,Kepler Protocol,2026,declares AI,,,,0.024879344066019115,0.031430987902411965,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5557190/,King's Aegis Protocol,2026,declares AI,,,,0.2627527334941905,0.025883056546531183,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5063210/,Last Bastion Protocol,2026,declares AI,,,,0.0014581717387853075,0.016434361486200116,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4887830/,Liminal Protocol,2026,declares AI,,,,0.004166935275328141,0.09693710783188529,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4981220/,Loop Defense: Acquisition Protocol,2026,says nothing,,,,0.0458156461480887,0.014991894684694656,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4256070/,Mayday Protocol,2026,says nothing,,,,0.13030148907681222,0.03640371053266313,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4981220/,Loop Defense: Acquisition Protocol,2026,says nothing,,,,0.0458156461480887,0.014991894684694656,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4256070/,Mayday Protocol,2026,says nothing,,,,0.13030148907681222,0.03640371053266313,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5408700/,MERDAN: Night Protocol,2026,declares AI,,,,0.08637525409133766,0.017632882155457674,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4798230/,Mesozoic Protocol,2026,declares AI,,,,0.9901283672741542,0.0977463801722197,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5167940/,Mycelium Protocol: Prologue,2026,says nothing,,,,0.011533300859171257,0.058404121356445224,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4813130/,NECHTO: Infection Protocol,2026,says nothing,,,,0.1291047832688823,0.020329572991784367,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4847520/,Neon Protocol: Nightdome,2026,says nothing,,,,0.008724781477730334,0.019265676798264072,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5167940/,Mycelium Protocol: Prologue,2026,says nothing,,,,0.011533300859171257,0.058404121356445224,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4813130/,NECHTO: Infection Protocol,2026,says nothing,,,,0.1291047832688823,0.020329572991784367,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4847520/,Neon Protocol: Nightdome,2026,says nothing,,,,0.008724781477730334,0.019265676798264072,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4799200/,Neophyte Protocol,2026,declares AI,,,,0.7658346901429056,0.07477400884352046,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5061380/,New Dawn Protocol,2026,declares AI,,,,0.03786904395463567,0.013642338464175976,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4478700/,Nightwatch Protocol,2026,says nothing,,,,0.028166753776352176,0.004287146059252664,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4478700/,Nightwatch Protocol,2026,says nothing,,,,0.028166753776352176,0.004287146059252664,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4278550/,Niji Protocol,2026,declares AI,,,,0.391948939940247,0.03683818451375184,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4514420/,NODE: PROTOCOL,2026,declares AI,,,,0.027748146828810542,0.04067987731012182,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5042030/,North Bay Protocol,2026,declares AI,,,,0.9953848558643194,0.44200158846474885,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5005580/,Nova Protocol,2026,says nothing,,,,0.0171916843981697,0.1252088087795798,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4151560/,NULL SECTOR: LAST PROTOCOL,2026,says nothing,,,,0.993463923585888,0.09093390462155053,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5005580/,Nova Protocol,2026,says nothing,,,,0.0171916843981697,0.1252088087795798,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4151560/,NULL SECTOR: LAST PROTOCOL,2026,says nothing,,,,0.993463923585888,0.09093390462155053,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4782420/,Nullbreak Protocol,2026,declares AI,,,,0.9185860334448238,0.08816670597739315,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3520420/,Nullpoint Protocol,2026,says nothing,,,,0.005098075062617101,0.049682993530589394,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4728140/,Observation Protocol,2026,says nothing,,,,0.026616659912059137,0.003989767498899432,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4105010/,Oort Protocol: Perihelion,2026,says nothing,,,,0.027182062051764735,0.00817110022837553,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3520420/,Nullpoint Protocol,2026,says nothing,,,,0.005098075062617101,0.049682993530589394,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4728140/,Observation Protocol,2026,says nothing,,,,0.026616659912059137,0.003989767498899432,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4105010/,Oort Protocol: Perihelion,2026,says nothing,,,,0.027182062051764735,0.00817110022837553,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5542550/,OVERCLOCK: Neon Survival Protocol,2026,declares AI,,,,0.0051322643711736015,0.026660437084759674,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4466070/,Overclocked Arena: Instability Protocol,2026,declares AI,,,,0.9997298626377228,0.03424069615120994,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5136350/,Overflow Protocol,2026,says nothing,,,,0.012943771723568412,0.007092144195956366,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3268890/,Ozersk Protocol,2026,says nothing,,,,0.0013670492499804684,0.06271777463987097,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5136350/,Overflow Protocol,2026,says nothing,,,,0.012943771723568412,0.007092144195956366,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3268890/,Ozersk Protocol,2026,says nothing,,,,0.0013670492499804684,0.06271777463987097,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4645130/,Paragon Protocol: V X V,2026,declares AI,,,,0.00010445732915383276,0.006119544310343427,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4944330/,Parallel Photon Protocol,2026,declares AI,,,,0.02847283051367159,0.08486213621240755,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4793980/,Pest Protocol,2026,says nothing,,,,0.0048329990475716325,0.019684259522833706,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4793980/,Pest Protocol,2026,says nothing,,,,0.0048329990475716325,0.019684259522833706,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5083960/,Pixel Nightshift: The Vesta Protocol,2026,declares AI,,,,0.9580772073699276,0.04143396770846401,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4979840/,Plasma Protocol,2026,says nothing,,,,0.08215679029564539,0.01616470275668368,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4979840/,Plasma Protocol,2026,says nothing,,,,0.08215679029564539,0.01616470275668368,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4278160/,Prime Protocol,2026,declares AI,,,,0.9993145535063042,0.6917107545395567,True,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4250500/,Protocol 86: Chernobyl,2026,declares AI,,,,0.026235618711899136,0.0390254576032789,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4656410/,Protocol : Kill Switch,2026,says nothing,,,,0.9828369599321852,0.04957533943432844,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4656410/,Protocol : Kill Switch,2026,says nothing,,,,0.9828369599321852,0.04957533943432844,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4230660/,Protocol Nightmare,2026,declares AI,,,,0.07867689971200868,0.06658899329663742,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4557920/,Protocol Omega: Resist and Survive,2026,says nothing,,,,0.03273250671949983,0.03233822881195709,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3987350/,Protocol Paradox,2026,says nothing,,,,0.008973441500715686,0.02459505794417538,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4557920/,Protocol Omega: Resist and Survive,2026,says nothing,,,,0.03273250671949983,0.03233822881195709,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3987350/,Protocol Paradox,2026,says nothing,,,,0.008973441500715686,0.02459505794417538,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4298100/,Protocol Solari: Escape Room,2026,declares AI,,,,0.014909080898794167,0.022969253584549112,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5396300/,Protocol Z,2026,declares AI,,,,0.004027167595538845,0.003683847062925519,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5149950/,PROTOCOL: NOAH,2026,declares AI,,,,0.7534273259000299,0.39423111668941097,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4979000/,PROTOCOL: VOID,2026,says nothing,,,,0.9831911699997778,0.1017204034887546,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4979000/,PROTOCOL: VOID,2026,says nothing,,,,0.9831911699997778,0.1017204034887546,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4425320/,Protocol:Chrono,2026,declares AI,,,,0.9400329503018712,0.1316902745437314,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4698020/,Relay Protocol,2026,declares AI,,,,0.9995564434089078,0.07666732746460948,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/3716110/,ROOTKIT://死 (ROOTKIT PROTOCOL DEATH),2026,declares AI,,,,0.08694956752079341,0.04392877080169086,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4661340/,SableSyn Protocol,2026,declares AI,,,,0.008247145120819106,0.03476509676442357,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4805600/,Scavenge Protocol,2026,declares AI,,,,0.02649280176772476,0.03553082842061765,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4288200/,Scrap Protocol,2026,says nothing,,,,0.0039973321646584155,0.024486752996953666,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4288200/,Scrap Protocol,2026,says nothing,,,,0.0039973321646584155,0.024486752996953666,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4402450/,Sigma Protocol,2026,declares AI,,,,0.4587830942368237,0.07523619794739926,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4916190/,Silent Protocol,2026,says nothing,,,,0.007720063570109022,0.0147769288922405,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4916190/,Silent Protocol,2026,says nothing,,,,0.007720063570109022,0.0147769288922405,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4434730/,Skybreaker: Rebuild Protocol,2026,declares AI,,,,0.9999175834801808,0.6841087763493087,True,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4516900/,Smile Protocol,2026,declares AI,,,,0.06408945317425448,0.02415323477341275,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4250370/,Sol Protocol,2026,says nothing,,,,0.0018813930175548652,0.02794593056351913,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4250370/,Sol Protocol,2026,says nothing,,,,0.0018813930175548652,0.02794593056351913,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4839460/,Stardust Protocol,2026,declares AI,,,,0.9993296292195024,0.11898936562960566,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1946440/,Starfall Protocol,2026,says nothing,,,,0.005585104154037352,0.02958986519136762,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/1946440/,Starfall Protocol,2026,says nothing,,,,0.005585104154037352,0.02958986519136762,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5544950/,Starward Protocol,2026,declares AI,,,,0.2737907454960263,0.11191540301906187,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5438460/,STASIS PROTOCOL,2026,declares AI,,,,0.14349674536394327,0.007382829155361438,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4861070/,Sweep Protocol,2026,says nothing,,,,0.02076091650089936,0.0076550779699681385,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4861070/,Sweep Protocol,2026,says nothing,,,,0.02076091650089936,0.0076550779699681385,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/3875520/,Synthellia: Awakening Protocol,2026,declares AI,,,,0.22723120709755248,0.10439260617267831,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5575750/,TENANT PROTOCOL,2026,declares AI,,,,0.06882204754178597,0.07697327004075775,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5467480/,The Cat Protocol,2026,declares AI,,,,0.9998329458108984,0.5638196209599821,True,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3938600/,The End Protocol 终焉协议,2026,says nothing,,,,0.02466920666164175,0.015357269200741605,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4141640/,The Fury Protocol,2026,says nothing,,,,0.004560486581878703,0.0023891603954083697,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3938600/,The End Protocol 终焉协议,2026,says nothing,,,,0.02466920666164175,0.015357269200741605,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4141640/,The Fury Protocol,2026,says nothing,,,,0.004560486581878703,0.0023891603954083697,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4466800/,The Ghost Protocol: Echoes of Steel,2026,declares AI,,,,0.18555144696633025,0.040379881695064006,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5102360/,THE OCCULT PROTOCOL,2026,says nothing,,,,0.999517611221316,0.11918670067529212,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5102360/,THE OCCULT PROTOCOL,2026,says nothing,,,,0.999517611221316,0.11918670067529212,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4886900/,The Override Protocol,2026,declares AI,,,,0.9949328875924182,0.08982439170081274,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4436880/,The Silent Expedition Echo Protocol,2026,says nothing,,,,0.020266312224752125,0.04446400134364047,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4287530/,The subject: Protocol zero,2026,says nothing,,,,0.6074517577454506,0.023583838982809413,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4436880/,The Silent Expedition Echo Protocol,2026,says nothing,,,,0.020266312224752125,0.04446400134364047,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4287530/,The subject: Protocol zero,2026,says nothing,,,,0.6074517577454506,0.023583838982809413,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4471000/,Tower Defense Ultimate: Crashfall Protocol,2026,declares AI,,,,0.9999592991441272,0.3777789249667318,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3610280/,Twilight Protocol,2026,says nothing,,,,0.9209515042596096,0.05701225941306901,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4178200/,V.A.U.L.T. PROTOCOL,2026,says nothing,,,,0.15159362500025436,0.06437836279114072,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4824310/,Vermin Protocol,2026,says nothing,,,,0.7253626262847691,0.022015575651702108,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3478560/,Void Future: Hacking Protocol,2026,says nothing,,,,0.011508317142708831,0.01201530500555817,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3610280/,Twilight Protocol,2026,says nothing,,,,0.9209515042596096,0.05701225941306901,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4178200/,V.A.U.L.T. PROTOCOL,2026,says nothing,,,,0.15159362500025436,0.06437836279114072,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/4824310/,Vermin Protocol,2026,says nothing,,,,0.7253626262847691,0.022015575651702108,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/3478560/,Void Future: Hacking Protocol,2026,says nothing,,,,0.011508317142708831,0.01201530500555817,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4983860/,Wayfarer Protocol,2026,declares AI,,,,0.0731352752516139,0.024123067012905605,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5518650/,WHUCK Protocol,2026,declares AI,,,,0.006947143096850353,0.01707163079509917,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3174500/,Winter Survivor Protocol,2026,says nothing,,,,0.0018446564125280363,0.002996213032155134,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4138940/,Zero One Protocol,2026,says nothing,,,,0.015459145820937902,0.016168138259909936,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3174500/,Winter Survivor Protocol,2026,says nothing,,,,0.0018446564125280363,0.002996213032155134,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4138940/,Zero One Protocol,2026,says nothing,,,,0.015459145820937902,0.016168138259909936,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5235560/,Zombie Day Protocol,2026,declares AI,,,,0.999584872182634,0.09478305012836082,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4389810/,Zoo Protocol,2026,says nothing,,,,0.1966413425860923,0.050359059923135586,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4252150/,白色协议 The White: Protocol,2026,says nothing,,,,0.0119545112052111,0.027322171182230952,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/1171340/,A.I.M. War Protocol,2027,says nothing,,,,0.004152784204998387,0.14149676417437762,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4389810/,Zoo Protocol,2026,says nothing,,,,0.1966413425860923,0.050359059923135586,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4252150/,白色协议 The White: Protocol,2026,says nothing,,,,0.0119545112052111,0.027322171182230952,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/1171340/,A.I.M. War Protocol,2027,says nothing,,,,0.004152784204998387,0.14149676417437762,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5736560/,Agent Combat Protocol,2027,declares AI,,,,0.005521346771415881,0.010750981493684992,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5520610/,Archive Protocol,2027,declares AI,,,,0.9505927410662522,0.09770276090732528,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4277550/,Break Protocol,2027,says nothing,,,,0.011656236701324348,0.02091203179386752,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5547480/,Breaking Protocol,2027,says nothing,,,,0.012915577672010964,0.24569248539319113,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4277550/,Break Protocol,2027,says nothing,,,,0.011656236701324348,0.02091203179386752,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5547480/,Breaking Protocol,2027,says nothing,,,,0.012915577672010964,0.24569248539319113,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/5791180/,Cadaverium Protocol 1994,2027,declares AI,,,,0.9963331616493944,0.02019813823442863,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4826860/,Cargo Protocol: Cyberpunk Trains,2027,says nothing,,,,0.00500590130032944,0.03166299913987636,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3419510/,CE-III Protocol: Last Drop,2027,says nothing,,,,0.32888407546594056,0.13312153736474186,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5001150/,Chaos Protocol,2027,says nothing,,,,0.18539558098995224,0.02666490433314011,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/4826860/,Cargo Protocol: Cyberpunk Trains,2027,says nothing,,,,0.00500590130032944,0.03166299913987636,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3419510/,CE-III Protocol: Last Drop,2027,says nothing,,,,0.32888407546594056,0.13312153736474186,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/5001150/,Chaos Protocol,2027,says nothing,,,,0.18539558098995224,0.02666490433314011,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4604230/,ConOps21: Subversion Protocol,2027,declares AI,,,,0.7474215685971743,0.09108716280091814,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3846690/,Contact Protocol,2027,says nothing,,,,0.19767770967744533,0.047676674242552265,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3634300/,Contagion Protocol,2027,says nothing,,,,0.004474180479128335,0.05132566688553014,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4459720/,Cyber Demon Protocol,2027,says nothing,,,,0.00696877473887731,0.014937328720402257,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5090620/,Deadship Protocol,2027,says nothing,,,,0.062244029781727626,0.3538775615750025,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4534680/,Decommission Protocol,2027,says nothing,,,,0.02598134747866993,0.02998611191413336,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5183760/,Duo Escape: Eden Protocol,2027,says nothing,,,,0.5099242087372229,0.15228938393826894,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3846690/,Contact Protocol,2027,says nothing,,,,0.19767770967744533,0.047676674242552265,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3634300/,Contagion Protocol,2027,says nothing,,,,0.004474180479128335,0.05132566688553014,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4459720/,Cyber Demon Protocol,2027,says nothing,,,,0.00696877473887731,0.014937328720402257,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5090620/,Deadship Protocol,2027,says nothing,,,,0.062244029781727626,0.3538775615750025,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4534680/,Decommission Protocol,2027,says nothing,,,,0.02598134747866993,0.02998611191413336,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5183760/,Duo Escape: Eden Protocol,2027,says nothing,,,,0.5099242087372229,0.15228938393826894,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/5363900/,Emergent Protocol,2027,declares AI,,,,0.33167739457430645,0.09367653324151778,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4225990/,Engagement Protocol,2027,declares AI,,,,0.998022203438572,0.5614596385188492,True,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4679730/,Estancia Protocol Zero,2027,declares AI,,,,0.0038815394453792272,0.022217934414367063,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5421620/,Feramek Protocols,2027,declares AI,,,,0.031605848338345684,0.008247978798730904,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4664980/,Fox Two Protocol,2027,declares AI,,,,0.9807610307182858,0.04559748063621544,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3706210/,Frost Protocol,2027,says nothing,,,,0.021520485004304264,0.13643408923601322,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3706210/,Frost Protocol,2027,says nothing,,,,0.021520485004304264,0.13643408923601322,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4641230/,Guardians of the Abyss: Rogue Protocol,2027,declares AI,,,,0.1887117260150511,0.06774843209411832,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2634870/,Hazard Protocol,2027,says nothing,,,,0.005901817512076721,0.07001026226555465,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/4841870/,Hephaestus Protocol,2027,says nothing,,,,0.5436740164987187,0.018170847879654384,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5033990/,Iteration Protocol,2027,says nothing,,,,0.039100919512193785,0.02287388963454485,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/2634870/,Hazard Protocol,2027,says nothing,,,,0.005901817512076721,0.07001026226555465,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/4841870/,Hephaestus Protocol,2027,says nothing,,,,0.5436740164987187,0.018170847879654384,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5033990/,Iteration Protocol,2027,says nothing,,,,0.039100919512193785,0.02287388963454485,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5609060/,Krevik Protocol,2027,declares AI,,,,0.01580487842455204,0.03005272132740057,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5410940/,Lobotomy Protocol,2027,says nothing,,,,0.040383018136594145,0.048511800742758765,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5152000/,MAGNUM Protocol,2027,says nothing,,,,0.00010705242157578445,0.005402524955557005,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5410940/,Lobotomy Protocol,2027,says nothing,,,,0.040383018136594145,0.048511800742758765,False,unknown,abstained,steam_silent_all,looks machine-made
+Steam,https://store.steampowered.com/app/5152000/,MAGNUM Protocol,2027,says nothing,,,,0.00010705242157578445,0.005402524955557005,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5135430/,Math Defense Protocol,2027,declares AI,,,,0.16193285825490264,0.05262379371990844,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5653170/,Meltdown Protocol,2027,says nothing,,,,0.0692337980750378,0.09436241326398105,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5653170/,Meltdown Protocol,2027,says nothing,,,,0.0692337980750378,0.09436241326398105,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4296320/,MYTRA: No Escape Protocol,2027,declares AI,,,,0.994564221622327,0.0724162518251411,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4998900/,Observation Protocol: The Observed,2027,declares AI,,,,0.5944928763386117,0.020097936929070432,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4608540/,OVERRIDE PROTOCOL,2027,declares AI,,,,0.8322541474454695,0.11199060839836716,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3522240/,Overrun Protocol,2027,says nothing,,,,0.2975304790894989,0.036344777693273045,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/2606690/,Protocol Non-Human,2027,says nothing,,,,0.00872074290068695,0.024162822157592818,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/739330/,PROTOCOL: Requiem,2027,says nothing,,,,0.18997075774517289,0.018650492916322876,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/3522240/,Overrun Protocol,2027,says nothing,,,,0.2975304790894989,0.036344777693273045,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/2606690/,Protocol Non-Human,2027,says nothing,,,,0.00872074290068695,0.024162822157592818,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/739330/,PROTOCOL: Requiem,2027,says nothing,,,,0.18997075774517289,0.018650492916322876,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4580270/,PROTOCOL: Zero-day,2027,declares AI,,,,0.996804854992172,0.03253936774334374,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4144860/,Ramen://protocol,2027,declares AI,,,,0.0013647487868609334,0.006466993774529222,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/2026710/,Regen Protocol,2027,declares AI,,,,0.8782103100390128,0.05602053595341814,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5577130/,SALUS Protocol,2027,says nothing,,,,0.00205482793400646,0.05184855346512376,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/3093510/,Schizophrenia: R.EM. Protocol,2027,says nothing,,,,0.005163224306609442,0.024399491757731418,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5577130/,SALUS Protocol,2027,says nothing,,,,0.00205482793400646,0.05184855346512376,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/3093510/,Schizophrenia: R.EM. Protocol,2027,says nothing,,,,0.005163224306609442,0.024399491757731418,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/5442870/,Spellriggers: Unification Protocol,2027,declares AI,,,,0.9999593292642058,0.8116136927362296,True,unknown,abstained,,
 Steam,https://store.steampowered.com/app/4577730/,Star Seed Protocol,2027,declares AI,,,,0.016061974588938488,0.002684782823332633,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5437300/,The Bastion Protocol,2027,says nothing,,,,0.18876977411326176,0.14942844534586447,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5437300/,The Bastion Protocol,2027,says nothing,,,,0.18876977411326176,0.14942844534586447,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/5326390/,The Core: Protocol,2027,declares AI,,,,0.999611042421736,0.060349704418343475,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/5809350/,The Last Call Protocol,2027,declares AI,,,,0.28512219277696893,0.023170254134124244,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5606370/,The Resilience Protocol,2027,says nothing,,,,0.18880978920501665,0.04150277425977595,False,unknown,abstained,,
-Steam,https://store.steampowered.com/app/5169100/,Xenon Protocol,2027,says nothing,,,,0.026178911644642925,0.03379686249396446,False,unknown,abstained,,
+Steam,https://store.steampowered.com/app/5606370/,The Resilience Protocol,2027,says nothing,,,,0.18880978920501665,0.04150277425977595,False,unknown,abstained,steam_silent_all,unsure
+Steam,https://store.steampowered.com/app/5169100/,Xenon Protocol,2027,says nothing,,,,0.026178911644642925,0.03379686249396446,False,unknown,abstained,steam_silent_all,looks machine-made
 Steam,https://store.steampowered.com/app/4697010/,KAELIS: Seraph Protocol,2028,declares AI,,,,0.0033978501772403513,0.13758824161611352,False,unknown,abstained,,
 Steam,https://store.steampowered.com/app/3155100/,AI Peace Protocol,2033,declares AI,,,,0.988237001171608,0.08038941268091436,False,unknown,abstained,,
 itch.io,https://chumnan.itch.io/abyss-protocol,Abyss Protocol,,says nothing,,,,0.9999593470071342,0.5600721665773363,True,unknown,abstained,silent_flagged_high,looks machine-made

@@ -315,7 +315,7 @@
     "Mesmer image results (itch results6, Steam results7)",
     "RAIW result files and summaries",
     "Estimates by eye (itch 280 borderline, Steam 240 silent)",
-    "docs/per-game-rows.csv and .json (what each detector scored each game, and the 280 itch estimates by eye; no covers or descriptions)"
+    "docs/per-game-rows.csv and .json (what each detector scored each game, and the estimates by eye; no covers or descriptions)"
   ],
   "redesign_notes": "The site is built from this file by generator/. Keep evidence-not-verdicts caveat with any detector figure. Pink/black poster palette; site form aesthetic is rose ink on white with blue pen."
 }
