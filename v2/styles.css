@@ -426,16 +426,46 @@
     color: var(--paper);
   }
 
-  /* One oval, one game */
+  /*
+    One oval, one game. A run of the same colour is one element holding one
+    letter per game. The letters have no size, only spacing, so they wrap into
+    rows of exact columns, and the oval is a background tile behind them.
+    Drawing thousands of separate elements froze phones.
+  */
   .ovals {
     --px: 10px;
     --py: 8px;
-    display: flex;
-    flex-wrap: wrap;
+    display: block;
+    font-size: 0;
+    letter-spacing: var(--px);
+    line-height: var(--py);
+    word-break: break-all;
     forced-color-adjust: none;
+    print-color-adjust: exact;
   }
 
-  .ovals i {
+  .ovals b {
+    padding-block: calc(var(--py) / 2);
+    background: radial-gradient(calc(var(--px) / 2 - 0.75px) calc(var(--py) / 2 - 0.75px), var(--fill, var(--pen)) calc(100% - 0.5px), transparent) 0 0 / var(--px) var(--py) repeat-x;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .ovals .is-before {
+    --fill: var(--ink);
+  }
+
+  .ovals b.is-empty,
+  .ovals.is-empty b {
+    background-image: radial-gradient(calc(var(--px) / 2 - 0.75px) calc(var(--py) / 2 - 0.75px), transparent calc(100% - 1.75px), var(--ring, var(--empty)) calc(100% - 1.5px) calc(100% - 0.5px), transparent);
+  }
+
+  /* The single ovals in a legend */
+  .legend .ovals {
+    display: flex;
+  }
+
+  .legend .ovals i {
     flex: none;
     inline-size: var(--px);
     block-size: var(--py);
@@ -444,12 +474,8 @@
     background: var(--fill, var(--pen)) padding-box;
   }
 
-  .ovals .is-before {
-    --fill: var(--ink);
-  }
-
-  .ovals .is-empty,
-  .ovals.is-empty i {
+  .legend .ovals .is-empty,
+  .legend .ovals.is-empty i {
     background: none;
     box-shadow: inset 0 0 0 1.25px var(--ring, var(--empty));
   }
@@ -547,9 +573,13 @@
     position: relative;
   }
 
-  .year .is-active {
+  .spot {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
     outline: 2px solid var(--ink);
     outline-offset: 1px;
+    pointer-events: none;
   }
 
   .pin {
@@ -557,6 +587,7 @@
     font-size: 0.875rem;
     font-style: normal;
     font-weight: 400;
+    letter-spacing: normal;
     line-height: 1.3;
     text-align: end;
     white-space: nowrap;
@@ -640,8 +671,9 @@
     }
 
     .year .ovals {
+      /* Upside down, so each column fills from the bottom */
       order: 2;
-      flex-wrap: wrap-reverse;
+      scale: 1 -1;
     }
 
     /* Timing mark, the black tick a form reader uses to find each column */
@@ -696,7 +728,8 @@
     .pin {
       display: block;
       position: absolute;
-      inset-block-end: -0.35rem;
+      scale: 1 -1;
+      inset-block-start: -0.35rem;
       inset-inline-end: calc(100% + var(--k, 0) * var(--px) + 2.1rem);
     }
 
@@ -784,20 +817,11 @@
     }
   }
 
-  /* The forms fill in once, left to right, when the page opens */
+  /* One fade when the page opens. It never redraws the ovals. */
   @media (prefers-reduced-motion: no-preference) {
-    .hero .year .ovals {
-      animation: fill-in 1.1s calc(var(--i, 0) * 45ms) cubic-bezier(0.3, 0, 0.2, 1) backwards;
+    .hero .years {
+      animation: appear 0.5s backwards;
     }
-
-    .hero .year .pin {
-      animation: appear 0.4s 1.6s backwards;
-    }
-  }
-
-  @keyframes fill-in {
-    from { clip-path: inset(100% -30rem 0 -30rem); }
-    to { clip-path: inset(-2rem -30rem -2rem -30rem); }
   }
 
   @keyframes appear {

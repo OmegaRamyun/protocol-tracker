@@ -166,32 +166,59 @@
     tip.setAttribute('aria-hidden', 'true');
     tip.hidden = true;
     figure.append(tip);
-    let active = null;
+    const spot = document.createElement('div');
+    spot.className = 'spot';
+    spot.setAttribute('aria-hidden', 'true');
+    spot.hidden = true;
+    figure.append(spot);
+    let active = '';
 
     const hide = () => {
-      active?.classList.remove('is-active');
-      active = null;
+      active = '';
       tip.hidden = true;
+      spot.hidden = true;
     };
 
+    // Which oval is under the pointer, from its row and column. On wide screens the columns fill from the bottom.
+    function find(e) {
+      const ovals = e.target.closest?.('.ovals');
+      const group = ovals?.closest('.year')?.querySelector('[data-year]')?.dataset.year;
+      if (!group) return null;
+      const style = getComputedStyle(ovals);
+      const wide = parseFloat(style.letterSpacing);
+      const tall = parseFloat(style.lineHeight);
+      const box = ovals.getBoundingClientRect();
+      const top = box.top + parseFloat(style.paddingTop);
+      const upward = style.scale === '1 -1';
+      const across = Math.floor((box.width + 0.5) / wide);
+      const column = Math.floor((e.clientX - box.left) / wide);
+      const row = Math.floor((upward ? box.bottom - e.clientY : e.clientY - top) / tall);
+      if (column < 0 || column >= across || row < 0) return null;
+      const left = box.left + column * wide;
+      const y = upward ? box.bottom - (row + 1) * tall : top + row * tall;
+      return { group, index: row * across + column, wide, tall, left, top: y, bottom: y + tall };
+    }
+
     const show = async (e) => {
-      const mark = e.target.closest('.ovals i');
-      if (!mark || mark === active) return;
-      active?.classList.remove('is-active');
-      active = mark;
-      mark.classList.add('is-active');
+      const at = find(e);
+      const key = at ? `${at.group} ${at.index}` : '';
+      if (key === active) return;
+      active = key;
+      if (!at) { hide(); return; }
       const { byYear } = await load();
-      if (mark !== active) return;
-      const group = mark.closest('.year').querySelector('[data-year]').dataset.year;
-      const game = byYear.get(group)?.[[...mark.parentElement.children].indexOf(mark)];
-      if (!game) return;
-      const [title, stores, , when = group] = game;
+      if (key !== active) return;
+      const game = byYear.get(at.group)?.[at.index];
+      if (!game) { hide(); return; }
+      const [title, stores, , when = at.group] = game;
       const name = document.createElement('strong');
       name.textContent = title;
       tip.replaceChildren(name, `${stores}, ${when.replace(/^No y/, 'no y').replace(/^Not/, 'not')}`);
       tip.hidden = false;
+      spot.hidden = false;
       const box = figure.getBoundingClientRect();
-      const at = mark.getBoundingClientRect();
+      spot.style.inlineSize = `${at.wide}px`;
+      spot.style.blockSize = `${at.tall}px`;
+      spot.style.transform = `translate(${at.left - box.left}px, ${at.top - box.top}px)`;
       const x = Math.max(0, Math.min(at.left - box.left + 16, box.width - tip.offsetWidth));
       const above = at.top - tip.offsetHeight - 10;
       const y = above < 0 ? at.bottom - box.top + 10 : above - box.top;
@@ -199,7 +226,7 @@
     };
 
     const tryShow = (e) => { show(e).catch(() => {}); };
-    years.addEventListener('pointerover', tryShow);
+    years.addEventListener('pointermove', tryShow, { passive: true });
     years.addEventListener('pointerdown', tryShow);
     figure.addEventListener('pointerleave', hide);
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hide(); });
