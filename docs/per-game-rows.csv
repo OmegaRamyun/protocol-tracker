@@ -1,4 +1,4 @@
-store,url,title,year,page_says,mesmer_text_score,mesmer_text_score_ai,mesmer_text_score_ai_then_edited,mesmer_cover_score,raiw_cover_score,raiw_cover_flagged,raiw_cover_source_guess,raiw_cover_result,picked_for_a_look,estimate_by_eye
+store,url,title,year,page_says,mesmer_text_score,mesmer_text_score_ai,mesmer_text_score_ai_edited,mesmer_cover_score,raiw_cover_score,raiw_cover_flagged,raiw_cover_source_guess,raiw_cover_result,picked_for_a_look,estimate_by_eye
 Steam,https://store.steampowered.com/app/4502440/,.synth_protocol,,says nothing,,,,0.09069507789436912,0.01808401765683395,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/2596110/,Aberration Protocol,,says nothing,,,,0.02699654833747062,0.007894564224582743,False,unknown,abstained,steam_silent_all,unsure
 Steam,https://store.steampowered.com/app/4973600/,Agon Protocol,,declares AI,,,,0.5942856194377711,0.06857726742429253,False,unknown,abstained,,
