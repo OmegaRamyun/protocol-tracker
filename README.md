@@ -5,7 +5,8 @@
 - **Live page:** https://omegaramyun.github.io/protocol-tracker/
 - **Methodology:** https://omegaramyun.github.io/protocol-tracker/methodology.html
 - **Research tables:** https://omegaramyun.github.io/protocol-tracker/research.html, with the source files in [`docs/`](docs/)
-- **Full write-up of the first count:** [*Mustache Protocol* and the Games Named "Protocol"](https://omegaramyun.github.io/protocol-tracker/writeup.html) (also as [`writeup.md`](writeup.md))
+- **Write-up:** [how the games were counted, from start to finish](https://omegaramyun.github.io/protocol-tracker/how-we-counted.html)
+- **Write-up of the first count:** [*Mustache Protocol* and the Games Named "Protocol"](https://omegaramyun.github.io/protocol-tracker/writeup.html) (also as [`writeup.md`](writeup.md))
 - **Earlier versions:** [Version 2, the recount](https://omegaramyun.github.io/protocol-tracker/v2/) and [Version 1, the first count](https://omegaramyun.github.io/protocol-tracker/v1/), kept as they were
 
 Google's *Mustache Protocol*, made with Henry Cavill for Movember, is the most visible Protocol game of 2026. The census asks how crowded that shelf already was.
@@ -53,7 +54,7 @@ That takes well under a second and prints the pages it changed. If the text asks
 | To change | Edit | Then |
 | :--- | :--- | :--- |
 | Numbers | The data files above | Nothing. The pages follow |
-| Wording or order of sections | `site/index.html`, `site/methodology.html`, `site/research.html`, `site/writeup.html` | Nothing |
+| Wording or order of sections | `site/index.html`, `site/methodology.html`, `site/research.html`, `site/how-we-counted.html`. `site/writeup.html` is the first write-up | Nothing |
 | Header, menu, footer | `site/shell.html` | Nothing |
 | Look | `styles.css` | Nothing |
 | How a figure is worked out or drawn | `generator/*.blood` | Rebuild the program, as below |

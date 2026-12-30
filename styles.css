@@ -767,33 +767,6 @@
     }
   }
 
-  /* Mustache Protocol */
-  .mustache {
-    padding: clamp(1.75rem, 5vw, 4rem);
-    background: var(--wash);
-  }
-
-  .mustache .split {
-    align-items: center;
-  }
-
-  .mustache-mark {
-    inline-size: min(100%, 23rem);
-    margin-inline: auto;
-    color: var(--ink);
-  }
-
-  .mustache + .section {
-    border-block-start: 0;
-  }
-
-  @media (max-width: 860px) {
-    .mustache-mark {
-      inline-size: 10rem;
-      margin-inline: 0;
-    }
-  }
-
   /* Tables */
   .table {
     inline-size: 100%;
