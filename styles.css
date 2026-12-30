@@ -1723,7 +1723,7 @@
     max-inline-size: 68ch;
   }
 
-  .method .answer ul {
+  .method .answer :is(ul, ol) {
     max-inline-size: 68ch;
     padding-inline-start: 1.2rem;
   }

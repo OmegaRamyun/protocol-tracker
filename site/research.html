@@ -4,7 +4,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
     <header class="doc-head">
       <h1 id="main-heading" tabindex="-1">Research tables</h1>
       <p class="lede">Every result behind version 3, by release year and by what each store page declares.</p>
-      <p>Scores run from 0 (reads human) to 1 (reads machine). They are what a detector returned, not proof of how a game was made. <a href="methodology.html#detectors">How the detectors were used</a></p>
+      <p>Scores run from 0 (reads human) to 1 (reads machine). A score is only what a detector returned, and it doesn&rsquo;t prove how a game was made. <a href="methodology.html#detectors">How the detectors were used</a></p>
     </header>
 
     <section class="method" id="text" aria-labelledby="text-h">
@@ -16,7 +16,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
           {{text.year}}
           <p>Medians for each year and declaration together. Older silent games pull the overall &ldquo;nothing declared&rdquo; score down.</p>
           {{text.cross}}
-          <p>Given one game that declares AI and one that doesn&rsquo;t, the score puts them in the right order {{v3: itch_copy_by_declaration > auc_disclosed_vs_rest | pct}} of the time. Against &ldquo;No AI&rdquo; games alone it&rsquo;s {{v3: itch_copy_by_declaration > auc_disclosed_vs_no_ai | pct}}. Guessing would get 50%.</p>
+          <p>If you take one game that declares AI and one that doesn&rsquo;t, the score puts them in the right order {{v3: itch_copy_by_declaration > auc_disclosed_vs_rest | pct}} of the time. Against &ldquo;No AI&rdquo; games alone it&rsquo;s {{v3: itch_copy_by_declaration > auc_disclosed_vs_no_ai | pct}}. Guessing would get 50%.</p>
         </div>
       </div>
     </section>
@@ -87,7 +87,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
             </table>
           </div>
           <p>On Steam, {{steam.looked}} of the {{steam.silent}} games that don&rsquo;t declare AI: {{judge: steam_silent > looks_machine_made}} look machine-made, {{judge: steam_silent > unsure}} are unsure and none look human-made.</p>
-          <p>With the games that declare AI, that makes {{steam.eye.pct}}% on Steam and {{itch.eye.pct}}% on itch.io, where most games were never looked at. The {{itch.low}}% to {{itch.high}}% for itch.io is <a href="methodology.html#estimates">judged by eye</a>, not measured.</p>
+          <p>With the games that declare AI, that makes {{steam.eye.pct}}% on Steam and {{itch.eye.pct}}% on itch.io, where most games were never looked at. Extending it to them with their Mesmer scores gives {{itch.low}}% to {{itch.high}}%. <a href="methodology.html#estimates">How the estimates were built</a></p>
         </div>
       </div>
     </section>

@@ -5,7 +5,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="hero-grid">
         <div class="hero-copy">
           <h1 id="main-heading" tabindex="-1">{{total}} games <br>named &ldquo;Protocol&rdquo;</h1>
-          <p class="lede">Counted on {{census.date}}. Of the {{dated}} with a known release year, {{surge}} came out in {{surge.or}}. {{declared}} of the {{pages.read}} store pages we read declare AI, and that&rsquo;s only the ones that say so.</p>
+          <p class="lede">We counted these on {{census.date}}. {{surge}} of the {{dated}} with a known release year came out in {{surge.or}}, and {{declared}} of the {{pages.read}} store pages we read declare AI. That only covers the ones that say so.</p>
           <p class="actions">
             <a class="button button-filled" href="#ai">See what version 3 found</a>
             <a href="#explorer">Search all {{total}} titles</a>
@@ -26,8 +26,8 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       </div>
 
       <div class="count-notes note">
-        <p>The first count, on {{stats: baseline > date | date}}, found {{stats: baseline > count | int}}. Most of the games added since were already online then. <a href="#growth">How the count grew</a></p>
-        <p>{{total}} is a floor, not a total. About one in ten itch.io games doesn&rsquo;t have the word in its address, and those are hard to find. <a href="methodology.html#limits">Known limits</a></p>
+        <p>Our first count, on {{stats: baseline > date | date}}, found {{stats: baseline > count | int}}. Most of the games we&rsquo;ve added since were already online back then. <a href="#growth">How the count grew</a></p>
+        <p>The real total is probably higher than {{total}}, because about one in ten itch.io games doesn&rsquo;t have the word in its address and those are hard to find. <a href="methodology.html#limits">Known limits</a></p>
       </div>
     </section>
 
@@ -35,9 +35,9 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split">
         <div class="split-text">
           <h2 id="ai-heading" tabindex="-1">Disclosed is the floor</h2>
-          <p>We read {{steam.all}} Protocol games on Steam, and {{steam.yes}} declare AI. Then a person looked at {{steam.looked}} of the {{steam.silent}} that don&rsquo;t, and thought {{steam.eye}} more looked machine-made.</p>
-          <p>On itch.io, {{itch.yes}} of {{itch.all}} pages declare it. Adding the {{itch.eye}} others that looked machine-made to a person brings it to {{itch.eye.pct}}%. Most were never looked at, so we put the real share at {{itch.low}}% to {{itch.high}}%. That range is judged by eye, not measured.</p>
-          <p class="aside">A detector score or an estimate by eye is evidence, not a verdict. Neither one shows how a game was made.</p>
+          <p>We read the store pages of {{steam.all}} Protocol games on Steam, and {{steam.yes}} declare AI. One person then went through {{steam.looked}} of the {{steam.silent}} that don&rsquo;t and thought another {{steam.eye}} looked machine-made.</p>
+          <p>On itch.io, {{itch.yes}} of {{itch.all}} pages declare it. Nobody has looked at most of the others, so we estimated them from the games with similar Mesmer scores that somebody did look at. That comes out at {{itch.low}}% to {{itch.high}}%.</p>
+          <p class="aside">A detector score is evidence and so is an estimate by eye, but neither one shows how a game was made.</p>
           <p class="note"><a href="methodology.html#estimates">How the estimates were built</a></p>
         </div>
         <div>
@@ -48,10 +48,15 @@ description: A count of {{total}} video games with Protocol in the title. See wh
             <span class="key"><span class="ovals" aria-hidden="true"><i class="is-form"></i></span>{{steam.eye}} don&rsquo;t, but look machine-made</span>
             <span class="key"><span class="ovals is-empty" aria-hidden="true"><i></i></span>{{judge: steam_silent > unsure}} don&rsquo;t, and we couldn&rsquo;t tell</span>
           </div>
-          <h3 class="chart-title" id="floor-title">Share of games with AI</h3>
-          <table class="table bars" aria-labelledby="floor-title">
+          <h3 class="chart-title" id="steam-share-title">AI on Steam</h3>
+          <table class="table bars" aria-labelledby="steam-share-title">
             <tbody>
-{{floor.bars}}            </tbody>
+{{steam.bars}}            </tbody>
+          </table>
+          <h3 class="chart-title" id="itch-share-title">AI on itch.io</h3>
+          <table class="table bars" aria-labelledby="itch-share-title">
+            <tbody>
+{{itch.bars}}            </tbody>
           </table>
         </div>
       </div>
@@ -59,35 +64,28 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split" id="ai-disclosure">
         <div class="split-text">
           <h3>{{ai.year.pct}}% of {{ai.year}} Steam Protocol games disclose AI</h3>
-          <p>Steam asks developers to declare AI-made content that players will see or hear. {{ai.year.yes}} of the {{ai.year.all}} Protocol games dated {{ai.year}} there do.</p>
+          <p>Steam asks developers to declare AI-made content that players will see or hear, and {{ai.year.yes}} of the {{ai.year.all}} Protocol games dated {{ai.year}} there do.</p>
           <p>{{ai.compare}}</p>
-          <p class="note">Developers report this themselves, and a missing notice proves nothing. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
+          <p class="note">Developers report this themselves, so a page without a notice proves nothing. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
         </div>
         <div>
-          <h3 class="chart-title" id="ai-table-title">Share of games that disclose AI</h3>
-          <table class="table bars" aria-labelledby="ai-table-title">
-            <tbody>
-{{ai.benchmarks}}            </tbody>
-          </table>
-          <details class="more">
-            <summary>Protocol games by release year</summary>
-            <div class="table-scroll">
-              <table>
-                <thead><tr><th scope="col">Released</th><th scope="col" class="num" colspan="2">Steam</th><th scope="col" class="num" colspan="2">itch.io, pages with a cover</th></tr></thead>
-                <tbody>
+          <h3 class="chart-title" id="ai-table-title">Games that disclose AI, by release year</h3>
+          <div class="table-scroll">
+            <table aria-labelledby="ai-table-title">
+              <thead><tr><th scope="col">Released</th><th scope="col" class="num" colspan="2">Steam</th><th scope="col" class="num" colspan="2">itch.io, pages with a cover</th></tr></thead>
+              <tbody>
 {{ai.byyear}}                </tbody>
-              </table>
-            </div>
-            <p class="note">Counting every itch.io page from {{ai.year}}, with a cover or not, it&rsquo;s {{itch.year.yes}} of {{itch.year.all}}, or {{itch.year.pct}}%.</p>
-          </details>
+            </table>
+          </div>
+          <p class="note">Counting every itch.io page from {{ai.year}}, with a cover or not, it&rsquo;s {{itch.year.yes}} of {{itch.year.all}}, or {{itch.year.pct}}%.</p>
         </div>
       </div>
 
       <div class="split" id="copy">
         <div class="split-text">
           <h3>The copy cliff</h3>
-          <p>We ran the store descriptions through an AI-text detector, which scores them from 0 (reads human) to 1 (reads machine). Until 2023, the typical score is low. Steam jumps in 2024 and itch.io in 2025.</p>
-          <p class="note">The early Steam years are only 7 to 14 games each. <a href="research.html#text">Every score by year</a></p>
+          <p>We ran the store descriptions through an AI-text detector that scores them from 0 (reads human) to 1 (reads machine). The typical score stays low through 2023, then Steam&rsquo;s jumps in 2024 and itch.io&rsquo;s does the same a year later.</p>
+          <p class="note">Steam&rsquo;s early years only have 7 to 14 games each. <a href="research.html#text">Every score by year</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="cliff-title">Median detector score by release year</h3>
@@ -103,8 +101,8 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split" id="protest">
         <div class="split-text">
           <h3>The lady doth Protocol too much</h3>
-          <p>On itch.io, a developer can also declare &ldquo;No AI&rdquo;. Those descriptions score {{v3: itch_copy_by_declaration > no_ai_declared > median | 3}}, not far from the games that admit it. Games that say nothing score {{v3: itch_copy_by_declaration > silent > median | 3}}.</p>
-          <p>Age explains a lot of that. Of the {{v3: itch_copy_by_declaration > silent > n}} silent games, {{protest.old}} are from before 2025. Among newer games, the silent ones score higher than the ones that say &ldquo;No AI&rdquo;.</p>
+          <p>Developers on itch.io can also declare &ldquo;No AI&rdquo;. The descriptions on those pages score {{v3: itch_copy_by_declaration > no_ai_declared > median | 3}}, which isn&rsquo;t far off the games that admit it, while the games that say nothing score {{v3: itch_copy_by_declaration > silent > median | 3}}.</p>
+          <p>A lot of that is down to age, since {{protest.old}} of the {{v3: itch_copy_by_declaration > silent > n}} silent games are from before 2025. Look only at newer games and the silent ones score higher than the ones that say &ldquo;No AI&rdquo;.</p>
           <p class="note">None of this shows that any one &ldquo;No AI&rdquo; label is false.</p>
         </div>
         <div>
@@ -125,8 +123,8 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split" id="covers">
         <div class="split-text">
           <h3>Covers match the label better</h3>
-          <p>An image detector flags about half the covers of itch.io games that declare AI. For the rest, it flags about one in five, whether they say &ldquo;No AI&rdquo; or nothing.</p>
-          <p class="note">This detector is known to flag about 38% of human paintings, so only the gap between groups means anything. A second, stricter one found the same pattern. <a href="research.html#covers">Both detectors, by year</a></p>
+          <p>An image detector flags about half the covers of itch.io games that declare AI. It flags about one in five of the others, whether the page says &ldquo;No AI&rdquo; or nothing at all.</p>
+          <p class="note">This detector is known to flag about 38% of human paintings too, so the only thing worth reading here is the gap between groups. We ran a second, stricter one and it found the same pattern. <a href="research.html#covers">Both detectors, by year</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="covers-title">Covers the detector scored 0.5 or more</h3>
@@ -140,8 +138,8 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split" id="judged">
         <div class="split-text">
           <h3>{{judged.total}} games estimated by eye</h3>
-          <p>One person looked at {{judge: itch_queue_rows}} itch.io games where the detectors disagreed or gave extreme scores, and at {{steam.looked}} of the {{steam.silent}} Steam games that don&rsquo;t declare AI. These are that person&rsquo;s estimates, not findings about any game. No Steam game from before 2023 looked machine-made to them.</p>
-          <p class="note">The itch.io games were picked because they were hard to call, so their shares don&rsquo;t apply to itch.io as a whole. <a href="methodology.html#judging">How the estimates were made</a></p>
+          <p>One person looked at {{judge: itch_queue_rows}} itch.io games where the detectors disagreed or gave extreme scores, and at {{steam.looked}} of the {{steam.silent}} Steam games that don&rsquo;t declare AI. This is what that person thought, and it doesn&rsquo;t prove anything about a particular game. None of the Steam games from before 2023 looked machine-made to them.</p>
+          <p class="note">We picked the itch.io games because they were hard to call, so you can&rsquo;t apply their shares to itch.io as a whole. <a href="methodology.html#judging">How the estimates were made</a></p>
         </div>
         <div>
           <div class="legend">
@@ -173,7 +171,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
         <div class="split-text">
           <h2 id="mustache-heading">It started with a mustache</h2>
           <p>On {{stats: mustache_protocol > live_date | date}}, Google released <cite>{{stats: mustache_protocol > title}}</cite>, a browser game made with {{stats: mustache_protocol > star}} for {{stats: mustache_protocol > cause}}. Google built it with {{stats: mustache_protocol > built_with}}. Until November 30, every play gave Movember ${{stats: mustache_protocol > donation_per_play_usd}}, up to ${{stats: mustache_protocol > donation_cap_usd | int}}.</p>
-          <p>Four days later, the first count found {{stats: baseline > count | int}} games already using the word. The public record doesn&rsquo;t say who picked the name: Cavill, Google&rsquo;s team or an AI tool.</p>
+          <p>Four days later, the first count found {{stats: baseline > count | int}} games already using the word. The public record doesn&rsquo;t say who picked the name. It could have been Cavill, Google&rsquo;s team or an AI tool.</p>
           <p><a href="{{root}}writeup.html">Read the full write-up</a></p>
         </div>
       </div>
@@ -184,7 +182,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
         <div class="split-text">
           <h2 id="control-heading">One word is outrunning fifteen like it</h2>
           <p>From 2019 to {{race.split}}, Steam released {{race.before}} &ldquo;Protocol&rdquo; games and {{race.official.before}} with any of fifteen other official words, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. Since 2025 it has released {{race.since}} and {{race.official.since}}.</p>
-          <p class="note">&ldquo;Directive&rdquo; grew too, with {{directive.before}} games before 2025 and {{directive.since}} since. Counted once, on {{race.counted}}. Steam search hides delisted games, so these run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
+          <p class="note">&ldquo;Directive&rdquo; grew too, with {{directive.before}} games before 2025 and {{directive.since}} since. We counted these once, on {{race.counted}}, and Steam search hides delisted games, so they run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="race-title">New Steam games with the word in the title</h3>
@@ -202,7 +200,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split">
         <div class="split-text">
           <h3>It&rsquo;s even keeping up with the fads</h3>
-          <p>In 2026 &ldquo;Protocol&rdquo; passed &ldquo;Backrooms&rdquo; and nearly matched &ldquo;Cozy&rdquo;. &ldquo;Idle&rdquo; and &ldquo;Survivors&rdquo; are still ahead. But those words tell you what you&rsquo;re buying. &ldquo;Protocol&rdquo; could be anything.</p>
+          <p>In 2026 &ldquo;Protocol&rdquo; passed &ldquo;Backrooms&rdquo; and nearly matched &ldquo;Cozy&rdquo;, though &ldquo;Idle&rdquo; and &ldquo;Survivors&rdquo; are still ahead. At least those words tell you what you&rsquo;re buying. A game called &ldquo;Protocol&rdquo; could be anything.</p>
         </div>
         <table class="table fads">
           <caption class="visually-hidden">New Steam games each year with a fad word in the title</caption>
@@ -215,8 +213,8 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split">
         <div class="split-text">
           <h3 id="itch-heading">It isn&rsquo;t just the words we picked</h3>
-          <p>So we counted every word. Between 2019 and 2024, 3,025 words were each used by at least 100 itch.io accounts. Since 2025, &ldquo;Protocol&rdquo; has risen sixth fastest of them all, to 5 times its old rate. The typical word didn&rsquo;t rise at all.</p>
-          <p class="note">Counted once, on December 22, 2026. &ldquo;Prop&rdquo;, &ldquo;Kit&rdquo; and &ldquo;Starter&rdquo; mostly name asset packs. With this many words, Protocol&rsquo;s place could be anywhere from 3rd to 12th by chance. <a href="methodology.html#itch-words">How it was counted</a></p>
+          <p>So we counted every word. At least 100 itch.io accounts used each of 3,025 words between 2019 and 2024, and only five of those have risen faster than &ldquo;Protocol&rdquo; since 2025. It&rsquo;s now at 5 times its old rate, while the typical word didn&rsquo;t rise at all.</p>
+          <p class="note">We counted these once, on December 22, 2026. &ldquo;Prop&rdquo;, &ldquo;Kit&rdquo; and &ldquo;Starter&rdquo; mostly name asset packs. With this many words, Protocol&rsquo;s place could be anywhere from 3rd to 12th by chance. <a href="methodology.html#itch-words">How it was counted</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="itch-title">The ten fastest-rising words on itch.io, per 10,000 accounts</h3>
@@ -233,8 +231,8 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split" id="patterns">
         <div class="split-text">
           <h3 id="partner-heading">Its favourite partners are {{partners.top}}</h3>
-          <p>{{partners.fresh}} have each turned up at least ten times since 2025, and never in a dated title before.</p>
-          <p class="note">Part of that is because there are more titles. The years 2025&ndash;{{census.year}} have about {{volume}} times as many dated titles ({{surge}}) as every year before ({{before}}).</p>
+          <p>{{partners.fresh}} have each turned up at least ten times since 2025, and none of them was in a dated title before that.</p>
+          <p class="note">Part of that is because there are more titles. The years 2025&ndash;{{census.year}} have {{surge}} dated ones, about {{volume}} times as many as every year before them put together ({{before}}).</p>
         </div>
         <table class="table partners">
           <caption class="visually-hidden">Words most often paired with Protocol in dated titles</caption>
@@ -259,7 +257,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split" id="favourites">
         <div class="split-text">
           <h3>A few we&rsquo;re glad we didn&rsquo;t miss</h3>
-          <p>All real, all on itch.io, all in the census.</p>
+          <p>These are all real games you can find on itch.io, and yes, they&rsquo;re in the census.</p>
         </div>
         <ul class="namesakes is-small" role="list">
           <li><strong><a href="https://violetpines.itch.io/block-pooper-7-the-poop-protocol">Block Pooper 7: The Poop Protocol</a></strong><span>2018</span></li>
@@ -278,9 +276,9 @@ description: A count of {{total}} video games with Protocol in the title. See wh
       <div class="split">
         <div class="split-text">
           <h2 id="growth-heading">From a naming joke to a flood</h2>
-          <p>The first counts relied on store search, and itch.io&rsquo;s stops at 54 results. For version 2 we went through its full list of 2.55 million pages, which doubled the count by adding {{v3: statistics > census > added_in_v2_recount_itch | int}} on itch.io and {{v3: statistics > census > added_in_v2_recount_steam}} on Steam. Version 3 adds {{added.word}} more.</p>
-          <p>The surge was still there after that check, but it&rsquo;s slowing. Dated games grew {{grew.first}} times from 2024 to 2025, then {{grew.second}} times from 2025 to 2026.</p>
-          <p>Games that declare AI don&rsquo;t explain all of it. Without them, itch.io still goes from {{without.2024}} games in 2024 to {{without.2025}} in 2025 and {{without.2026}} in 2026.</p>
+          <p>We started out with store search, but itch.io&rsquo;s stops at 54 results. For version 2 we went through its full list of 2.55 million pages instead, and that doubled the count by adding {{v3: statistics > census > added_in_v2_recount_itch | int}} on itch.io and {{v3: statistics > census > added_in_v2_recount_steam}} on Steam. Version 3 adds {{added.word}} more.</p>
+          <p>The surge was still there after all that, but it&rsquo;s slowing down. Dated games grew {{grew.first}} times from 2024 to 2025, then {{grew.second}} times from 2025 to 2026.</p>
+          <p>Games that declare AI don&rsquo;t explain all of it. Take them out and itch.io still goes from {{without.2024}} games in 2024 to {{without.2025}} in 2025 and {{without.2026}} in 2026.</p>
           <p class="note">That last count covers itch.io pages with a cover image. <a href="{{root}}v2/recount.html">What the recount found, in version 2</a></p>
         </div>
         <div>
@@ -294,7 +292,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
             <tbody>
 {{rates}}            </tbody>
           </table>
-          <p class="note">Counted once, on {{stats: itch_page_rate > counted | date}}. It includes pages that aren&rsquo;t games.</p>
+          <p class="note">We counted this once, on {{stats: itch_page_rate > counted | date}}, and it includes pages that aren&rsquo;t games.</p>
         </div>
       </div>
     </section>
@@ -364,7 +362,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
           <h2 id="sweep-heading">{{sweep.heading}}</h2>
         </div>
         <div class="split-text">
-          <p>{{sweep.when}} The search runs every six hours. Anything it finds is listed here and joins the count only after it has been checked.</p>
+          <p>{{sweep.when}} The search runs every six hours. Anything it finds gets listed here, but it doesn&rsquo;t join the count until it&rsquo;s been checked.</p>
           {{sweep.list}}
         </div>
       </div>
@@ -375,7 +373,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
         <div class="split-text">
           <h2 id="data-heading">Take the data and check it</h2>
           <p>Please credit &ldquo;The Protocol Census&rdquo; and link to this page.</p>
-          <p class="note">The census counts base games. It leaves out DLC, demos, bundles, soundtracks and apps that aren&rsquo;t games. <a href="methodology.html">Full methodology</a></p>
+          <p class="note">We only count base games, so DLC, demos, bundles, soundtracks and apps that aren&rsquo;t games are left out. <a href="methodology.html">Full methodology</a></p>
         </div>
         <div>
           <h3 class="chart-title">The AI research</h3>

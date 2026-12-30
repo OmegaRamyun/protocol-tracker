@@ -86,10 +86,10 @@
     }
   },
   "estimate_band": {
-    "itch_basis": "judged by eye",
+    "itch_basis": "Mesmer scores and hand judgement, worked out from docs/per-game-rows.csv",
     "itch_machine_involved_pct": [
-      55,
-      65
+      51,
+      62
     ],
     "steam_disclosed_floor_pct": 38.6,
     "steam_disclosed_or_looks_machine_made_pct": 51.5

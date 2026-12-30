@@ -328,16 +328,8 @@ pub fn band(score: str) -> u64 {
     if (std.num.parse_f64(score) ?? 0.0) >= 0.5 { 2 } else { 1 }
 }
 
-pub fn benchmark_bars(d: Data, mut rows: Vec<Bar>) fails { Missing } {
-    let list = at(d.stats, "ai_benchmarks")?
-    for i in 0..list.len() {
-        let p = f_at(list, "$i > percent")?
-        rows.push(Bar {
-            label: "All Steam games, ${text_at(list, "$i > period")?}",
-            detail: "<a href=\"${esc(text_at(list, "$i > url")?)}\">${esc(text_at(list, "$i > source")?)}</a>",
-            value: p, text: "${fixed(p, 1)}%",
-        })
-    }
+pub fn source_link(v: std.json.Value) -> str fails { Missing } {
+    "<a href=\"${esc(text_at(v, "url")?)}\">${esc(text_at(v, "source")?)}</a>"
 }
 
 pub fn rate_bars(d: Data) -> str fails { Missing } {
@@ -548,16 +540,22 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     if check.all != i_all || check.yes != i_yes || check.looked != looked || check.eye != i_eye {
         fail Missing { what: "match between docs/per-game-rows.csv and the published itch.io totals" }
     }
-    put(mut vars, "rows.low", fixed(check.low * 100.0 / i_all.to_f64(), 0))
-    put(mut vars, "rows.high", fixed(check.high * 100.0 / i_all.to_f64(), 0))
+    if fixed(check.low * 100.0 / i_all.to_f64(), 0) != "$low" || fixed(check.high * 100.0 / i_all.to_f64(), 0) != "$high" {
+        fail Missing { what: "match between the itch.io estimate and docs/per-game-rows.csv" }
+    }
+    put(mut vars, "rows.low", fixed(check.low, 0))
+    put(mut vars, "rows.high", fixed(check.high, 0))
+    put(mut vars, "itch.rest", thousands(i_all - i_yes))
     put(mut vars, "rows.all", thousands(d.rows.rows.len()))
     put(mut vars, "itch.looked", "$looked")
-    put(mut vars, "floor.bars", bars([
-        Bar { label: "Steam, declared", detail: "$s_yes of $s_all", value: s_yes.to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes, s_all)}%", tone: "is-pen" },
-        Bar { label: "Steam, declared or looks it", detail: "${s_yes + s_eye} of $s_known", value: (s_yes + s_eye).to_f64() * 100.0 / s_known.to_f64(), text: "${pct1(s_yes + s_eye, s_known)}%", tone: "is-form" },
-        Bar { label: "itch.io, declared", detail: "$i_yes of ${thousands(i_all)}", value: i_yes.to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes, i_all)}%", tone: "is-pen" },
-        Bar { label: "itch.io, declared or looks it", detail: "${i_yes + i_eye} of ${thousands(i_all)}, with only $looked of the rest looked at", value: (i_yes + i_eye).to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes + i_eye, i_all)}%", tone: "is-form" },
-        Bar { label: "itch.io, our estimate", detail: "Judged by eye, not measured", value: low.to_f64(), upto: high.to_f64(), text: "$low&ndash;$high%", tone: "is-form" },
+    let estimate = "Mesmer + Hand Judgement Estimate"
+    put(mut vars, "steam.bars", bars([
+        Bar { label: "Disclosed", detail: "$s_yes of $s_all", value: s_yes.to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes, s_all)}%", tone: "is-pen" },
+        Bar { label: estimate.clone(), detail: "${s_yes + s_eye} of $s_known", value: (s_yes + s_eye).to_f64() * 100.0 / s_known.to_f64(), text: "${pct1(s_yes + s_eye, s_known)}%", tone: "is-form" },
+    ].to_vec()))
+    put(mut vars, "itch.bars", bars([
+        Bar { label: "Disclosed", detail: "$i_yes of ${thousands(i_all)}", value: i_yes.to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes, i_all)}%", tone: "is-pen" },
+        Bar { label: estimate, detail: "${fixed(check.low, 0)} to ${fixed(check.high, 0)} of ${thousands(i_all)}", value: low.to_f64(), upto: high.to_f64(), text: "$low&ndash;$high%", tone: "is-form" },
     ].to_vec()))
 
     // The latest year the AI audit covers, against all of Steam
@@ -585,19 +583,16 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     let z_month = z_score(y_yes, y_all, f_at(month, "percent")?)
     let ahead = if z_ytd > 1.96 { "well above" } else { "close to" }
     let clause = if z_month < 1.96 {
-        "But it is not clearly ahead of ${text_at(month, "period")?} alone, when the rate reached ${fixed(f_at(month, "percent")?, 1)}%. With only $y_all games, a gap that small could be chance."
-    } else { "It is also ahead of ${text_at(month, "period")?} alone, when the rate reached ${fixed(f_at(month, "percent")?, 1)}%." }
-    put(mut vars, "ai.compare", "That is $ahead the ${fixed(f_at(ytd, "percent")?, 1)}% rate for all of Steam from ${text_at(ytd, "period")?}. $clause")
+        "It isn&rsquo;t clearly ahead of ${text_at(month, "period")?} alone, though, when the rate reached ${fixed(f_at(month, "percent")?, 1)}%. With only $y_all games, a gap that small could be chance."
+    } else { "It&rsquo;s also ahead of ${text_at(month, "period")?} alone, when the rate reached ${fixed(f_at(month, "percent")?, 1)}%." }
+    let early = at(d.stats, "ai_benchmarks > 2")?
+    put(mut vars, "ai.compare", "That&rsquo;s $ahead the ${fixed(f_at(ytd, "percent")?, 1)}% rate for all of Steam from ${text_at(ytd, "period")?} (${source_link(ytd)?}), and the ${fixed(f_at(early, "percent")?, 1)}% from ${text_at(early, "period")?} (${source_link(early)?}). $clause")
     put(mut vars, "ai.z.year", fixed(z_ytd, 1))
     put(mut vars, "ai.z.month", fixed(z_month, 2))
     put(mut vars, "ai.p.month", fixed(two_sided_p(z_month), 2))
     let y_share = y_yes.to_f64() * 100.0 / y_all.to_f64()
     put(mut vars, "ai.times.low", fixed(y_share / f_at(ytd, "percent")?, 2))
     put(mut vars, "ai.times.high", fixed(y_share / f_at(d.stats, "ai_benchmarks > 2 > percent")?, 2))
-    let rows = Vec.new<Bar>()
-    rows.push(Bar { label: "Protocol games on Steam, $ai_year", detail: "$y_yes of $y_all", value: y_share, text: "$y_pct%", tone: "is-pen" })
-    benchmark_bars(d, mut rows)?
-    put(mut vars, "ai.benchmarks", bars(rows))
     put(mut vars, "ai.byyear", declared_rows(d)?)
     for y in ["2024", "2025", "2026"] {
         let (yes, all) = declared_by_year(d, "results6", y)?
