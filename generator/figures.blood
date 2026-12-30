@@ -152,24 +152,6 @@ pub fn partner_rows(partners: Vec<Tally>, n: u64) -> str {
     move out
 }
 
-pub fn namesake_rows(c: Census, name: str, n: u64) -> str {
-    let out = ""
-    let shown: u64 = 0
-    // Oldest first, then the ones with no year.
-    for pass in 0..2u64 {
-        for step in 0..c.year + 100 {
-            if pass == 1 && step > 0 { break }
-            if pass == 0 && step < 1950 { continue }
-            for g in c.games {
-                if shown >= n || g.name != name || g.year != (if pass == 0 { step } else { 0u64 }) { continue }
-                out.push("          <li><strong>${esc(g.title)}</strong><span>${esc(std.text.join(g.stores, ", "))}, ${year_text(g).replace("No ", "no ").replace("Not ", "not ")}</span></li>\n")
-                shown += 1
-            }
-        }
-    }
-    move out
-}
-
 pub struct Table { head: Vec<str>, rows: Vec<Vec<str>> }
 
 pub fn Table.parse(text: str) -> Table {

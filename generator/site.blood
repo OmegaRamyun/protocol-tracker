@@ -534,20 +534,13 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "fads", fad_rows(t, counted - 5, counted)?)
     put(mut vars, "risers", risers(d.itch, 10)?)
 
-    // Partner words and shared titles
+    // Partner words
     let partners = c.partners(surge)
     put(mut vars, "partners", partner_rows(partners, 10))
     put(mut vars, "partners.top", list_words([title_case(partners[0].key), title_case(partners[1].key), title_case(partners[2].key)].to_vec()))
     let fresh = Vec.new<str>()
     for p in partners { if p.before == 0 && p.since >= 10 { fresh.push(title_case(p.key)) } }
     put(mut vars, "partners.fresh", list_words(fresh))
-    let repeats = c.repeats()
-    put(mut vars, "namesake", title_case(repeats[0].key))
-    put(mut vars, "namesake.count", capital(number_word(repeats[0].since)))
-    put(mut vars, "namesakes", namesake_rows(c, repeats[0].key, 12))
-    let others = Vec.new<str>()
-    for i in 1..repeats.len() { if repeats[i].since >= 8 { others.push("${title_case(repeats[i].key)} (${repeats[i].since})") } }
-    put(mut vars, "namesake.others", list_words(others))
 
     // AI, declared and estimated
     let s_yes = n_at(d.v3, "statistics > disclosure > steam > disclosed")?

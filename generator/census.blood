@@ -171,20 +171,6 @@ pub fn Census.added_since(c: Census, date: str) -> u64 {
     n
 }
 
-// Titles shared by more than one game, most used first.
-pub fn Census.repeats(c: Census) -> Vec<Tally> {
-    let counts = Map.new<str, u64>()
-    for g in c.games { counts.insert(g.name.clone(), (counts.lookup(g.name) ?? 0) + 1) }
-    let out = Vec.new<Tally>()
-    for (key, n) in counts.entries() {
-        if n > 1 { out.push(Tally { key: key.clone(), before: 0, since: n }) }
-    }
-    out.sort_by { (a: Tally, b: Tally) -> std.Ordering =>
-        if a.since != b.since { b.since.cmp(a.since) } else { a.key.cmp(b.key) }
-    }
-    move out
-}
-
 pub fn is_partner(word: str) -> bool {
     if std.text.char_count(word) < 2 { return false }
     match word {

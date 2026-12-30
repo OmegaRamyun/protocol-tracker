@@ -61,13 +61,6 @@ test "stores count each game once per store" {
     assert c.added_since("2026-12-22") == 1
 }
 
-test "the same name in any spelling is one name" {
-    let repeats = read_census(SMALL)?.repeats()
-    assert repeats.len() == 1
-    assert repeats[0].key == "echo protocol"
-    assert repeats[0].since == 2
-}
-
 test "partner words leave out Protocol itself, and count dated titles once" {
     let partners = read_census(SMALL)?.partners(2025)
     assert partners[0].key == "echo"
