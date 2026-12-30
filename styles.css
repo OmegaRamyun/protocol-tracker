@@ -414,7 +414,7 @@
   }
 
   .hero h1 {
-    font-size: min(8.3cqi, 4rem);
+    font-size: min(7.7cqi, 4rem);
   }
 
   .lede {
@@ -616,7 +616,7 @@
     }
   }
 
-  @container (min-width: 960px) {
+  @container (min-width: 1100px) {
     .hero-grid {
       display: grid;
     }
@@ -669,7 +669,7 @@
     }
   }
 
-  @container (min-width: 820px) and (max-width: 959.98px) {
+  @container (min-width: 820px) and (max-width: 1099.98px) {
     .stacks {
       margin-block-start: 1.5rem;
     }
