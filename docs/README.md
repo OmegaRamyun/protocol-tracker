@@ -10,6 +10,7 @@ For another agent/model redesigning the site. Start with `../census-v3.json` (ma
 - `disclosure-readme.md` — disclosure tooling readme.
 - `copypasta-and-prompts.md` — 1/4 posts + infographic prompts.
 - Posters: `../images/census-v3-post-1..4.jpg` (downloads on v3.html).
+- `per-game-rows.csv` / `per-game-rows.json` — sanitized per-game rows (1,934: itch.io 1,543 + Steam 391 disclosure lanes of 2,193 census): title, store, year, disclosure state, Mesmer text (itch, n=1,188), Mesmer image + RAIW (n=1,745), itch judging category/verdict (280) and Steam silent verdicts (239: 50 machine/189 unsure/0 human; one game was not given an estimate). No covers, no cover filenames, no descriptions. Blank = not scored, never zero.
 
-Not included (internal/large): raw covers, per-game detector rows, crawl corpora, Shade Protocol internal work (excluded by standing rule), judging queue CSV with URLs.
+Not included: raw covers (explicitly excluded), crawl corpora/descriptions, cover filenames.
 Caveats: detector scores are evidence, not verdicts; ~38% artwork FPR on Mesmer image; editable store assets; differing denominators.

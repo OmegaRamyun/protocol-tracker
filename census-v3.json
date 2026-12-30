@@ -311,7 +311,15 @@
     "Mesmer text results (itch results5, Steam detector run)",
     "Mesmer image results (itch results6, Steam results7)",
     "RAIW result files and summaries",
-    "Manual judging queues (itch 280 borderline, Steam 240 silent)"
+    "Manual judging queues (itch 280 borderline, Steam 240 silent)",
+    "docs/per-game-rows.csv (sanitized per-game detector/judging rows, no covers)"
   ],
-  "redesign_notes": "All numbers on v3.html come from this file. Keep evidence-not-verdicts caveat with any detector figure. Pink/black poster palette; site form aesthetic is rose ink on white with blue pen."
+  "redesign_notes": "All numbers on v3.html come from this file. Keep evidence-not-verdicts caveat with any detector figure. Pink/black poster palette; site form aesthetic is rose ink on white with blue pen.",
+  "data": {
+    "per_game_rows_csv": "docs/per-game-rows.csv",
+    "per_game_rows_json": "docs/per-game-rows.json",
+    "per_game_rows_count": 1934,
+    "per_game_rows_scope": "itch.io 1543 + Steam 391 disclosure lanes of 2193 census; sanitized, no covers/descriptions",
+    "docs_index": "docs/README.md"
+  }
 }
