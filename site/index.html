@@ -41,7 +41,8 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
     </section>
 
     <section class="section" id="favourites" aria-labelledby="favourites-heading">
-      <h2 id="favourites-heading" tabindex="-1">All of these are real</h2>
+      <h2 id="favourites-heading" tabindex="-1">We expected a few dozen</h2>
+      <p class="intro">This started as a joke. After Google&rsquo;s game we saw another one named Protocol, then another, then a dozen more. Four days in, we counted and found {{stats: baseline > count | int}}. We looked harder, and now it&rsquo;s {{total}}. These are all real.</p>
       <ul class="namesakes is-wall" role="list">
         <li><strong><a href="https://violetpines.itch.io/block-pooper-7-the-poop-protocol">Block Pooper 7: The Poop Protocol</a></strong><span>2018</span></li>
         <li><strong><a href="https://czila38.itch.io/cucumber-man-protocol">Cucumber man Protocol</a></strong><span>2026</span></li>
@@ -52,25 +53,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
         <li><strong><a href="https://store.steampowered.com/app/5235560/">Zombie Day Protocol</a></strong><span>2026</span></li>
         <li><strong><a href="https://david-hall.itch.io/protocol-2-electric-boogaloo">Protocol 2: Electric Boogaloo</a></strong><span>2017</span></li>
       </ul>
-      <p class="after">Every one is on itch.io or Steam. Google&rsquo;s fits right in.</p>
-    </section>
-
-    <section class="section" id="growth" aria-labelledby="growth-heading">
-      <div class="split">
-        <div class="split-text">
-          <h2 id="growth-heading" tabindex="-1">{{flood.old}} in eleven years. {{flood.now}} in one.</h2>
-          <p>The first number is 2010 to 2020. The second is {{ai.year}}, at about {{flood.pace}} a day. {{flood.more}}</p>
-          <p><strong>Did itch.io just get bigger?</strong> It did, so we took that out. Of every 10,000 pages made there in 2024, {{rate.before}} had the word in their address. In 2026 it was {{rate.now}}, {{rate.times}} times as many.</p>
-          <p><strong>Is it only the AI games?</strong> No. Leave out every one that declares AI, and the itch.io games we checked still go from {{without.2024}} in 2024 to {{without.2026}} in 2026.</p>
-        </div>
-        <div>
-          <h3 class="chart-title" id="rate-title">&ldquo;Protocol&rdquo; pages per 10,000 new itch.io pages</h3>
-          <table class="table bars by-year is-scaleless" aria-labelledby="rate-title">
-            <tbody>
-{{rates}}            </tbody>
-          </table>
-          <p class="note">Counted once, on {{stats: itch_page_rate > counted | date}}. It covers every itch.io page, games or not.</p>
-          <details class="more">
+      <details class="more">
             <summary>How our count grew from {{stats: baseline > count | int}} to {{total}}</summary>
             <p>Our count grew because we looked harder. Most of what we added after the first one was already online. Store search stops at 54 results on itch.io, so for version 2 we went through its full list of 2.55 million pages. That added {{v3: statistics > census > added_in_v2_recount_itch | int}} games, plus {{v3: statistics > census > added_in_v2_recount_steam}} on Steam, and we merged 13 duplicates. <a href="{{root}}v2/recount.html">What the recount found</a></p>
             <table class="table bars" aria-label="Games in the census">
@@ -78,44 +61,133 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
 {{history}}              </tbody>
             </table>
           </details>
+    </section>
+
+    <section class="section" id="growth" aria-labelledby="growth-heading">
+      <h2 id="growth-heading" tabindex="-1">Most of them just got here</h2>
+      <p class="beat">{{flood.old}} in eleven years. {{flood.now}} in one.</p>
+      <div class="split" id="patterns">
+        <div class="split-text">
+          <p>The first number is 2010 to 2020. The second is {{ai.year}}, at about {{flood.pace}} a day. {{flood.more}}</p>
+          <p>They even picked the same friends. {{partners.top}} lead the list: {{partners.jumps}}.</p>
+          <p>{{partners.fresh}} have each turned up at least ten times since 2025, and never in a dated title before that.</p>
+        </div>
+        <div>
+          <h3 class="chart-title" id="partner-heading">Words most often paired with Protocol</h3>
+          <table class="table partners">
+          <caption class="visually-hidden">Words most often paired with Protocol in dated titles</caption>
+          <thead>
+            <tr><th scope="col">Word</th><td></td><th scope="col" class="num">Before<br>2025</th><th scope="col" class="num">2025&ndash;<br>{{census.year}}</th></tr>
+          </thead>
+          <tbody>
+{{partners}}          </tbody>
+        </table>
+          <p class="note">Undated and unreleased games aren&rsquo;t in this table, so searching a word can find a few more.</p>
         </div>
       </div>
     </section>
 
-    <section class="section" id="ai" aria-labelledby="ai-heading">
+    <section class="section" id="word" aria-labelledby="control-heading">
+      <h2 id="control-heading" tabindex="-1">We tried to explain it away</h2>
       <div class="split">
         <div class="split-text">
-          <h2 id="ai-heading" tabindex="-1">{{ai.year.pct0}}% admit using AI. That&rsquo;s the floor.</h2>
-          <p>We checked {{ai.year.all}} Protocol games on Steam from {{ai.year}}, and {{ai.year.yes}} of them declare AI. That&rsquo;s {{ai.times}} times the rate for Steam as a whole, a gap too large to be chance.</p>
-          <p>Then one person looked at the other {{steam.year.silent}}, and {{steam.year.eye}} looked machine-made. That puts our estimate at {{steam.year.pct}}%.</p>
-          <p>On itch.io we checked {{itch.looked}} games by eye, picking the biggest conflicts and the most extreme scores. There were too many to check them all, so we used those results to estimate a range for games with similar scores. That puts {{ai.year}} at {{itch.year.low}}% to {{itch.year.high}}%. Adding RAIW, a third detector, gives the same range.</p>
-          <p class="aside">These are estimates for the whole group. They can&rsquo;t tell you how any one game was made.</p>
-          <p class="note"><a href="methodology.html#estimates">How the estimates were built</a></p>
+          <h3>Maybe itch.io just got bigger</h3>
+          <p>It did, so we took that out. Of every 10,000 pages made there in 2024, {{rate.before}} had the word in their address. In 2026 it was {{rate.now}}, {{rate.times}} times as many.</p>
         </div>
         <div>
-          <h3 class="chart-title" id="steam-share-title">Protocol games from {{ai.year}} vs all of Steam</h3>
+          <h4 class="chart-title" id="rate-title">&ldquo;Protocol&rdquo; pages per 10,000 new itch.io pages</h4>
+          <table class="table bars by-year is-scaleless" aria-labelledby="rate-title">
+            <tbody>
+{{rates}}            </tbody>
+          </table>
+          <p class="note">Counted once, on {{stats: itch_page_rate > counted | date}}. It covers every itch.io page, games or not.</p>
+        </div>
+      </div>
+
+      <div class="split" id="controls">
+        <div class="split-text">
+          <h3>Maybe every serious word is up</h3>
+          <p>We tried fifteen more, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. From 2019 to {{race.split}} it was close: {{race.before}} Protocol games on Steam, and {{race.official.before}} for the fifteen combined. Since 2025 it&rsquo;s {{race.since}} against {{race.official.since}}.</p>
+          <p class="note">A few of the fifteen grew as fast, but from almost nothing. &ldquo;Directive&rdquo; went from {{directive.before}} games to {{directive.since}}. Counted on {{race.counted}} with Steam search, which hides delisted games, so these run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
+        </div>
+        <div>
+          <h4 class="chart-title" id="race-title">New Steam games with the word in the title</h4>
+          <div class="legend"><span class="key"><span class="ovals" aria-hidden="true"><i></i></span>Protocol</span><span class="key"><span class="ovals" aria-hidden="true"><i class="is-before"></i></span>Fifteen official words combined</span></div>
+          <table class="table race" aria-labelledby="race-title">
+            <thead>
+              <tr><th scope="col">Year</th><td></td><th scope="col" class="num">Protocol</th><th scope="col" class="num">Fifteen<br>words</th></tr>
+            </thead>
+            <tbody>
+{{race}}            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="split-text">
+          <h3 id="itch-heading">Maybe we picked the wrong words</h3>
+          <p>So we counted every word. Of the 3,025 that at least 100 itch.io accounts used between 2019 and 2024, only five have risen faster than &ldquo;Protocol&rdquo; since 2025. It&rsquo;s at 5 times its old rate, and the typical word didn&rsquo;t rise at all.</p>
+          <p class="note">Three of those five, &ldquo;Prop&rdquo;, &ldquo;Kit&rdquo; and &ldquo;Starter&rdquo;, mostly name asset packs. Allow for chance and Protocol still lands between 3rd and 12th. Counted on December 22, 2026. <a href="methodology.html#itch-words">How it was counted</a></p>
+        </div>
+        <details class="more">
+          <summary id="itch-title">The ten fastest-rising words on itch.io, per 10,000 accounts</summary>
+          <table class="table fads" aria-labelledby="itch-title">
+            <thead>
+              <tr><th scope="col">Word</th><th scope="col" class="num">2019&ndash;<br>2024</th><th scope="col" class="num">2025&ndash;<br>2026</th><th scope="col" class="num">Rise</th></tr>
+            </thead>
+            <tbody>
+{{risers}}            </tbody>
+          </table>
+        </details>
+      </div>
+
+      <div class="split">
+        <div class="split-text">
+          <h3>Maybe it&rsquo;s a fad</h3>
+          <p>In 2026 &ldquo;Protocol&rdquo; passed &ldquo;Backrooms&rdquo; and nearly matched &ldquo;Cozy&rdquo;. But those words tell you what you&rsquo;re buying. A game called &ldquo;Protocol&rdquo; could be anything.</p>
+        </div>
+        <details class="more">
+          <summary>Protocol against four fad words, by year</summary>
+          <table class="table fads">
+            <caption class="visually-hidden">New Steam games each year with a fad word in the title</caption>
+            <thead>{{fads.head}}</thead>
+            <tbody>
+  {{fads}}          </tbody>
+          </table>
+        </details>
+      </div>
+
+      <div class="split-text turn">
+        <h3>Maybe it&rsquo;s the AI games</h3>
+        <p>Leave out every game that declares AI, and the itch.io ones we checked still go from {{without.2024}} in 2024 to {{without.2026}} in 2026. So it isn&rsquo;t only them. That still leaves the ones that do declare it.</p>
+      </div>
+    </section>
+
+    <section class="section" id="ai" aria-labelledby="ai-heading">
+      <h2 id="ai-heading" tabindex="-1">So we read the labels</h2>
+      <p class="beat">{{ai.year.pct0}}% admit using AI. That&rsquo;s the floor.</p>
+      <div class="split">
+        <div class="split-text">
+          <p>We checked {{ai.year.all}} Protocol games on Steam from {{ai.year}}, and {{ai.year.yes}} of them declare AI. That&rsquo;s {{ai.times}} times the rate for Steam as a whole, a gap too large to be chance.</p>
+          <p class="note">All of Steam: {{ai.all.source}}. Even in {{ai.month}}, when Steam reached {{ai.month.pct}}%, it was still below Protocol&rsquo;s rate for the year. <a href="methodology.html#ai-benchmarks">How sure we are</a></p>
+        </div>
+        <div>
+          <h3 class="chart-title" id="steam-share-title">Games from {{ai.year}} that declare AI on Steam</h3>
           <table class="table bars" aria-labelledby="steam-share-title">
             <tbody>
-{{steam.bars}}            </tbody>
-          </table>
-          <p class="note">All of Steam: {{ai.all.source}}. Even in {{ai.month}}, when Steam reached {{ai.month.pct}}%, it was still below Protocol&rsquo;s rate for the year. <a href="methodology.html#ai-benchmarks">How sure we are</a></p>
-          <h3 class="chart-title" id="itch-share-title">Protocol games from {{ai.year}} on itch.io</h3>
-          <table class="table bars" aria-labelledby="itch-share-title">
-            <tbody>
-{{itch.bars}}            </tbody>
+{{steam.declared}}            </tbody>
           </table>
         </div>
       </div>
 
       <div class="split" id="ai-disclosure">
         <div class="split-text">
-          <h3>The flood discloses itself</h3>
+          <h3>It wasn&rsquo;t always like this</h3>
           <p>None of the {{steam.pre}} Steam games we checked from before 2023 declares AI, and none looked machine-made either. On itch.io, {{itch.pre.pct}}% from those years declare it. By {{ai.year}} it&rsquo;s more than half on Steam and almost half on itch.io.</p>
-          <p>The all-years totals hide that jump, because they mix in older, undated and unreleased games. They come to {{steam.pct}}% on Steam and {{itch.pct}}% on itch.io, or {{steam.eye.pct}}% and {{itch.low}}% to {{itch.high}}% with our estimate.</p>
-          <p class="note">Stores only started asking about AI in 2024, so older games may never have answered. The next chart doesn&rsquo;t use the labels at all, and it shows the same jump. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
+          <p class="note">Mix every year together and it&rsquo;s {{steam.pct}}% on Steam and {{itch.pct}}% on itch.io, which hides the jump. Stores only started asking about AI in 2024, so older games may never have answered. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
         </div>
         <div>
-          <h3 class="chart-title" id="ai-table-title">Games that disclose AI, by release year</h3>
+          <h4 class="chart-title" id="ai-table-title">Games that disclose AI, by release year</h4>
           <table class="table compact" aria-labelledby="ai-table-title">
             <thead><tr><th scope="col">Year</th><th scope="col" class="num">Steam</th><th scope="col" class="num">itch.io</th></tr></thead>
             <tbody>
@@ -123,8 +195,11 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
           </table>
         </div>
       </div>
+    </section>
 
-      <div class="split" id="copy">
+    <section class="section" id="copy" aria-labelledby="copy-heading">
+      <h2 id="copy-heading" tabindex="-1">Then we looked past the labels</h2>
+      <div class="split">
         <div class="split-text">
           <h3>The copy cliff</h3>
           <p>We ran the store descriptions through Mesmer, an AI-text detector that scores them from 0 (reads human) to 1 (reads machine). The typical score stays low through 2023, then Steam&rsquo;s jumps in 2024 and itch.io&rsquo;s a year later.</p>
@@ -132,7 +207,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
           <p class="note">Before 2025, Steam only has 7 to 14 games in each row. <a href="research.html#text">Every score by year</a></p>
         </div>
         <div>
-          <h3 class="chart-title" id="cliff-title">Median detector score by release year</h3>
+          <h4 class="chart-title" id="cliff-title">Median detector score by release year</h4>
           <div class="legend"><span class="key"><span class="swatch is-pen" aria-hidden="true"></span>Steam</span><span class="key"><span class="swatch" aria-hidden="true"></span>itch.io</span></div>
           <table class="table cliff" aria-labelledby="cliff-title">
             <thead><tr><th scope="col">Year</th><td></td><th scope="col" class="num">Steam</th><th scope="col" class="num">itch.io</th></tr></thead>
@@ -149,7 +224,7 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
           <p class="note">The detector read the store text and not the game, so this doesn&rsquo;t prove that any one label is false. <a href="research.html#covers">What the covers show</a></p>
         </div>
         <div>
-          <h3 class="chart-title" id="protest-years-title">Median text score on itch.io, by what the page says</h3>
+          <h4 class="chart-title" id="protest-years-title">Median text score on itch.io, by what the page says</h4>
           <table class="table compact" aria-labelledby="protest-years-title">
             <thead><tr><th scope="col">Year</th><th scope="col" class="num">Declares AI</th><th scope="col" class="num">&ldquo;No AI&rdquo;</th><th scope="col" class="num">Says nothing</th></tr></thead>
             <tbody>
@@ -157,96 +232,41 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
           </table>
         </div>
       </div>
-    </section>
 
-    <section class="section" id="word" aria-labelledby="control-heading">
-      <div class="split" id="controls">
+      <div class="split" id="by-eye">
         <div class="split-text">
-          <h2 id="control-heading">One word is outrunning fifteen like it</h2>
-          <p><strong>Is every serious word doing this?</strong> We tried fifteen more, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. From 2019 to {{race.split}} it was close: {{race.before}} Protocol games on Steam, and {{race.official.before}} for the fifteen combined. Since 2025 it&rsquo;s {{race.since}} against {{race.official.since}}.</p>
-          <p class="note">A few of the fifteen grew as fast, but from almost nothing. &ldquo;Directive&rdquo; went from {{directive.before}} games to {{directive.since}}. Counted on {{race.counted}} with Steam search, which hides delisted games, so these run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
+          <h3>Then a person looked</h3>
+          <p>On Steam, {{steam.year.silent}} of the {{ai.year}} games don&rsquo;t declare AI. One person looked at all of them, and {{steam.year.eye}} looked machine-made. That puts our estimate at {{steam.year.pct}}%.</p>
+          <p>On itch.io we checked {{itch.looked}} games by eye, picking the biggest conflicts and the most extreme scores. There were too many to check them all, so we used those results to estimate a range for games with similar scores. That puts {{ai.year}} at {{itch.year.low}}% to {{itch.year.high}}%. Adding RAIW, a third detector, gives the same range.</p>
+          <p class="note">For every year together it&rsquo;s {{steam.eye.pct}}% on Steam and {{itch.low}}% to {{itch.high}}% on itch.io. <a href="methodology.html#estimates">How the estimates were built</a></p>
         </div>
         <div>
-          <h3 class="chart-title" id="race-title">New Steam games with the word in the title</h3>
-          <div class="legend"><span class="key"><span class="ovals" aria-hidden="true"><i></i></span>Protocol</span><span class="key"><span class="ovals" aria-hidden="true"><i class="is-before"></i></span>Fifteen official words combined</span></div>
-          <table class="table race" aria-labelledby="race-title">
-            <thead>
-              <tr><th scope="col">Year</th><td></td><th scope="col" class="num">Protocol</th><th scope="col" class="num">Fifteen<br>words</th></tr>
-            </thead>
+          <h4 class="chart-title" id="steam-estimate-title">Protocol games from {{ai.year}} on Steam</h4>
+          <table class="table bars" aria-labelledby="steam-estimate-title">
             <tbody>
-{{race}}            </tbody>
+{{steam.estimate}}            </tbody>
+          </table>
+          <h4 class="chart-title" id="itch-share-title">Protocol games from {{ai.year}} on itch.io</h4>
+          <table class="table bars" aria-labelledby="itch-share-title">
+            <tbody>
+{{itch.bars}}            </tbody>
           </table>
         </div>
-      </div>
-
-      <div class="split">
-        <div class="split-text">
-          <h3>It&rsquo;s even keeping up with the fads</h3>
-          <p>In 2026 &ldquo;Protocol&rdquo; passed &ldquo;Backrooms&rdquo; and nearly matched &ldquo;Cozy&rdquo;. &ldquo;Idle&rdquo; and &ldquo;Survivors&rdquo; are still ahead, but those words tell you what you&rsquo;re buying. A game called &ldquo;Protocol&rdquo; could be anything.</p>
-        </div>
-        <details class="more">
-          <summary>Protocol against four fad words, by year</summary>
-          <table class="table fads">
-            <caption class="visually-hidden">New Steam games each year with a fad word in the title</caption>
-            <thead>{{fads.head}}</thead>
-            <tbody>
-  {{fads}}          </tbody>
-          </table>
-        </details>
-      </div>
-
-      <div class="split">
-        <div class="split-text">
-          <h3 id="itch-heading">It isn&rsquo;t just the words we picked</h3>
-          <p>So we counted every word. Of the 3,025 that at least 100 itch.io accounts used between 2019 and 2024, only five have risen faster than &ldquo;Protocol&rdquo; since 2025. It&rsquo;s at 5 times its old rate, and the typical word didn&rsquo;t rise at all.</p>
-          <p class="note">Three of those five, &ldquo;Prop&rdquo;, &ldquo;Kit&rdquo; and &ldquo;Starter&rdquo;, mostly name asset packs. Allow for chance and Protocol still lands between 3rd and 12th. Counted on December 22, 2026. <a href="methodology.html#itch-words">How it was counted</a></p>
-        </div>
-        <details class="more">
-          <summary id="itch-title">The ten fastest-rising words on itch.io, per 10,000 accounts</summary>
-          <table class="table fads" aria-labelledby="itch-title">
-            <thead>
-              <tr><th scope="col">Word</th><th scope="col" class="num">2019&ndash;<br>2024</th><th scope="col" class="num">2025&ndash;<br>2026</th><th scope="col" class="num">Rise</th></tr>
-            </thead>
-            <tbody>
-{{risers}}            </tbody>
-          </table>
-        </details>
-      </div>
-
-      <div class="split" id="patterns">
-        <div class="split-text">
-          <h3 id="partner-heading">Its favourite partners are {{partners.top}}</h3>
-          <p>There are about {{volume}} times as many titles since 2025, and these three grew even faster: {{partners.jumps}}.</p>
-          <p>{{partners.fresh}} have each turned up at least ten times since 2025, and never in a dated title before that.</p>
-          <p class="note">Undated and unreleased games aren&rsquo;t in this table, so searching a word can find a few more.</p>
-        </div>
-        <table class="table partners">
-          <caption class="visually-hidden">Words most often paired with Protocol in dated titles</caption>
-          <thead>
-            <tr><th scope="col">Word</th><td></td><th scope="col" class="num">Before<br>2025</th><th scope="col" class="num">2025&ndash;<br>{{census.year}}</th></tr>
-          </thead>
-          <tbody>
-{{partners}}          </tbody>
-        </table>
       </div>
     </section>
 
-    <section class="section" id="stores" aria-labelledby="stores-heading">
-      <div class="split">
-        <div class="split-text">
-          <h2 id="stores-heading">Most are on itch.io or Steam</h2>
-          <p>{{stores.toptwo}} of the {{total}} games are on one or both. A game sold in several stores counts once in the total and once for each store here.</p>
-          <p class="note">{{stats: platforms_note}}</p>
-        </div>
-        <table class="table bars" aria-labelledby="stores-heading">
-          <tbody>
-{{stores}}          </tbody>
-        </table>
+    <section class="section" id="why" aria-labelledby="why-heading">
+      <h2 id="why-heading" tabindex="-1">We can&rsquo;t tell you why</h2>
+      <div class="split-text intro">
+        <p>The numbers rule things out. It isn&rsquo;t itch.io getting bigger, it isn&rsquo;t every serious word, and it isn&rsquo;t only the games that declare AI. They can&rsquo;t say what made so many people reach for the same word, or how any one game was made.</p>
+        <p>But the first thing you read here was four things in a list, and nobody told you what they had in common.</p>
+        <p class="beat">You already had a theory.</p>
       </div>
     </section>
 
     <section class="section" id="explorer" aria-labelledby="explorer-heading">
-      <h2 id="explorer-heading" tabindex="-1">Search every title</h2>
+      <h2 id="explorer-heading" tabindex="-1">So don&rsquo;t take our word for it</h2>
+      <p class="intro">Here&rsquo;s every title. Look for your favourite word, or your own game.</p>
       <search>
         <form id="explorer-form" class="finder" action="#explorer" method="get" autocomplete="off">
           <div class="finder-fields">
@@ -288,24 +308,24 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
         </div>
       </div>
       <noscript><p class="note">Searching needs JavaScript. The full list is in <a href="census.csv">census.csv</a>.</p></noscript>
-    </section>
 
-    <section class="section" id="sweep" aria-labelledby="sweep-heading">
-      <div class="split">
+      <div class="split" id="stores">
         <div class="split-text">
-          <h2 id="sweep-heading">{{sweep.heading}}</h2>
+          <h3 id="stores-heading">Most are on itch.io or Steam</h3>
+          <p>{{stores.toptwo}} of the {{total}} games are on one or both. A game sold in several stores counts once in the total and once for each store here.</p>
+          <p class="note">{{stats: platforms_note}}</p>
         </div>
-        <div class="split-text">
-          <p>{{sweep.when}} The search runs every six hours. Anything it finds gets listed here, but it doesn&rsquo;t join the count until it&rsquo;s been checked.</p>
-          {{sweep.list}}
-        </div>
+        <table class="table bars" aria-labelledby="stores-heading">
+          <tbody>
+{{stores}}          </tbody>
+        </table>
       </div>
     </section>
 
     <section class="section" id="data" aria-labelledby="data-heading">
       <div class="split">
         <div class="split-text">
-          <h2 id="data-heading">Take the data and check it</h2>
+          <h2 id="data-heading">Take all of it</h2>
           <p>Please credit &ldquo;The Protocol Census&rdquo; and link to this page.</p>
           <p class="note">We only count base games, so DLC, demos, bundles, soundtracks and apps that aren&rsquo;t games are left out. <a href="methodology.html">Full methodology</a></p>
         </div>
@@ -331,6 +351,19 @@ description: Google&rsquo;s Mustache Protocol and the {{total}} video games with
             <li><strong>Source code and search history</strong><span class="note">Every six-hour search is a public commit</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker" aria-label="Source code and search history on GitHub">GitHub</a></span></li>
           </ul>
           </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sweep" aria-labelledby="sweep-heading">
+      <h2 id="sweep-heading">And it&rsquo;s still going</h2>
+      <div class="split">
+        <div class="split-text">
+          <h3>{{sweep.heading}}</h3>
+        </div>
+        <div class="split-text">
+          <p>{{sweep.when}} The search runs every six hours. Anything it finds gets listed here, but it doesn&rsquo;t join the count until it&rsquo;s been checked.</p>
+          {{sweep.list}}
         </div>
       </div>
     </section>

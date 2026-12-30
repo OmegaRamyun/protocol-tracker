@@ -720,6 +720,15 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
         Bar { label: "Protocol, disclosed", detail: "$y_yes of $y_all", value: y_share, text: "${pct1(y_yes, y_all)}%", tone: "is-pen" },
         Bar { label: "Protocol, $estimate", detail: "${sy.yes + sy.eye} of $y_all", value: (sy.yes + sy.eye).to_f64() * 100.0 / y_all.to_f64(), text: "${pct1(sy.yes + sy.eye, y_all)}%", tone: "is-form" },
     ].to_vec()))
+    // The same bars, split for the front page: what the labels say, then what the estimate adds
+    put(mut vars, "steam.declared", bars([
+        Bar { label: "All of Steam", detail: text_at(ytd, "period")?, value: f_at(ytd, "percent")?, text: "${fixed(f_at(ytd, "percent")?, 1)}%" },
+        Bar { label: "Protocol games", detail: "$y_yes of $y_all", value: y_share, text: "${pct1(y_yes, y_all)}%", tone: "is-pen" },
+    ].to_vec()))
+    put(mut vars, "steam.estimate", bars([
+        Bar { label: "Disclosed", detail: "$y_yes of $y_all", value: y_share, text: "${pct1(y_yes, y_all)}%", tone: "is-pen" },
+        Bar { label: estimate.clone(), detail: "${sy.yes + sy.eye} of $y_all", value: (sy.yes + sy.eye).to_f64() * 100.0 / y_all.to_f64(), text: "${pct1(sy.yes + sy.eye, y_all)}%", tone: "is-form" },
+    ].to_vec()))
     put(mut vars, "itch.bars", bars([
         Bar { label: "Disclosed", detail: "${iy.yes} of ${iy.all}", value: iy.yes.to_f64() * 100.0 / iy.all.to_f64(), text: "${pct1(iy.yes, iy.all)}%", tone: "is-pen" },
         Bar { label: estimate, detail: "${fixed(iy.low, 0)} to ${fixed(iy.high, 0)} of ${iy.all}", value: num(y_low).to_f64(), upto: num(y_high).to_f64(), text: "$y_low&ndash;$y_high%", tone: "is-form" },
