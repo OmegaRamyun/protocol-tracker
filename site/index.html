@@ -70,14 +70,12 @@ description: A count of {{total}} video games with Protocol in the title. See wh
         </div>
         <div>
           <h3 class="chart-title" id="ai-table-title">Games that disclose AI, by release year</h3>
-          <div class="table-scroll">
-            <table aria-labelledby="ai-table-title">
-              <thead><tr><th scope="col">Released</th><th scope="col" class="num" colspan="2">Steam</th><th scope="col" class="num" colspan="2">itch.io, pages with a cover</th></tr></thead>
-              <tbody>
-{{ai.byyear}}                </tbody>
-            </table>
-          </div>
-          <p class="note">Counting every itch.io page from {{ai.year}}, with a cover or not, it&rsquo;s {{itch.year.yes}} of {{itch.year.all}}, or {{itch.year.pct}}%.</p>
+          <table class="table compact" aria-labelledby="ai-table-title">
+            <thead><tr><th scope="col">Year</th><th scope="col" class="num">Steam</th><th scope="col" class="num">itch.io</th></tr></thead>
+            <tbody>
+{{ai.byyear}}            </tbody>
+          </table>
+          <p class="note">The itch.io column only covers pages with a cover image. Count every page from {{ai.year}} and it&rsquo;s {{itch.year.yes}} of {{itch.year.all}}, or {{itch.year.pct}}%.</p>
         </div>
       </div>
 

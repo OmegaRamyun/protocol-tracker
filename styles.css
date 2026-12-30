@@ -930,7 +930,7 @@
   .ovals-large + .table,
   .table + .chart-title,
   .files + .chart-title,
-  .legend-below + .chart-title {
+  .legend.legend-below + .chart-title {
     margin-block-start: 2rem;
   }
 

@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="1152">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=909c9bb3">
+<link rel="stylesheet" href="styles.css?v=609eb280">
 <link rel="stylesheet" href="versions.css?v=f6b3aec7">
 <script src="search.js?v=dbe5cae0" defer></script>
 </head>
@@ -133,20 +133,18 @@
         </div>
         <div>
           <h3 class="chart-title" id="ai-table-title">Games that disclose AI, by release year</h3>
-          <div class="table-scroll">
-            <table aria-labelledby="ai-table-title">
-              <thead><tr><th scope="col">Released</th><th scope="col" class="num" colspan="2">Steam</th><th scope="col" class="num" colspan="2">itch.io, pages with a cover</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">2021 and before</th><td class="num">0 of 14</td><td class="num">0%</td><td class="num">9 of 90</td><td class="num">10%</td></tr>
-                <tr><th scope="row">2022</th><td class="num">0 of 7</td><td class="num">0%</td><td class="num">2 of 31</td><td class="num">6%</td></tr>
-                <tr><th scope="row">2023</th><td class="num">0 of 8</td><td class="num">0%</td><td class="num">4 of 46</td><td class="num">9%</td></tr>
-                <tr><th scope="row">2024</th><td class="num">1 of 9</td><td class="num">11%</td><td class="num">8 of 85</td><td class="num">9%</td></tr>
-                <tr><th scope="row">2025</th><td class="num">15 of 44</td><td class="num">34%</td><td class="num">90 of 325</td><td class="num">28%</td></tr>
-                <tr><th scope="row">2026</th><td class="num">69 of 121</td><td class="num">57%</td><td class="num">361 of 741</td><td class="num">49%</td></tr>
-                </tbody>
-            </table>
-          </div>
-          <p class="note">Counting every itch.io page from 2026, with a cover or not, it&rsquo;s 421 of 858, or 49.1%.</p>
+          <table class="table compact" aria-labelledby="ai-table-title">
+            <thead><tr><th scope="col">Year</th><th scope="col" class="num">Steam</th><th scope="col" class="num">itch.io</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">To 2021</th><td class="num">0%<span class="detail">0 of 14</span></td><td class="num">10%<span class="detail">9 of 90</span></td></tr>
+              <tr><th scope="row">2022</th><td class="num">0%<span class="detail">0 of 7</span></td><td class="num">6%<span class="detail">2 of 31</span></td></tr>
+              <tr><th scope="row">2023</th><td class="num">0%<span class="detail">0 of 8</span></td><td class="num">9%<span class="detail">4 of 46</span></td></tr>
+              <tr><th scope="row">2024</th><td class="num">11%<span class="detail">1 of 9</span></td><td class="num">9%<span class="detail">8 of 85</span></td></tr>
+              <tr><th scope="row">2025</th><td class="num">34%<span class="detail">15 of 44</span></td><td class="num">28%<span class="detail">90 of 325</span></td></tr>
+              <tr><th scope="row">2026</th><td class="num">57%<span class="detail">69 of 121</span></td><td class="num">49%<span class="detail">361 of 741</span></td></tr>
+            </tbody>
+          </table>
+          <p class="note">The itch.io column only covers pages with a cover image. Count every page from 2026 and it&rsquo;s 421 of 858, or 49.1%.</p>
         </div>
       </div>
 

@@ -231,7 +231,8 @@ pub fn declared_rows(d: Data) -> str fails { Missing } {
     for y in COHORTS {
         let (sy, sa) = declared_by_year(d, "results7", y)?
         let (iy, ia) = declared_by_year(d, "results6", y)?
-        out.push("                <tr><th scope=\"row\">${cohort_label(y)}</th><td class=\"num\">$sy of $sa</td><td class=\"num\">${pct0(sy, sa)}%</td><td class=\"num\">$iy of $ia</td><td class=\"num\">${pct0(iy, ia)}%</td></tr>\n")
+        let label = if y == "<=2021" { "To 2021" } else { y }
+        out.push("              <tr><th scope=\"row\">$label</th><td class=\"num\">${pct0(sy, sa)}%<span class=\"detail\">$sy of $sa</span></td><td class=\"num\">${pct0(iy, ia)}%<span class=\"detail\">$iy of $ia</span></td></tr>\n")
     }
     move out
 }
