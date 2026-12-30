@@ -1,0 +1,100 @@
+{
+  "census": {
+    "total": 2193,
+    "v2_total": 2184,
+    "v1_total": 1076,
+    "itch_recount_found": 1118,
+    "date": "2026-12-29"
+  },
+  "disclosure": {
+    "steam": {
+      "disclosed": 151,
+      "total": 391,
+      "pct": 38.6,
+      "cohort_2026_pct": 57.0,
+      "cohort_2026": "69/121"
+    },
+    "itch": {
+      "disclosed": 559,
+      "total": 1543,
+      "pct": 36.2,
+      "cohort_2026_pct": 49.1,
+      "cohort_2026": "421/858"
+    }
+  },
+  "copy_cliff_median": {
+    "steam": {
+      "le2021": 0.121,
+      "2024": 0.976,
+      "2026": 0.999
+    },
+    "itch": {
+      "le2021": 0.022,
+      "2024": 0.133,
+      "2025": 0.942,
+      "2026": 0.999
+    }
+  },
+  "protest_itch_copy_median": {
+    "disclosed": 0.999,
+    "no_ai_declared": 0.865,
+    "silent": 0.144,
+    "auc_disclosed_vs_rest": 0.736
+  },
+  "covers_itch": {
+    "raiw_auc": 0.678,
+    "mesmer_image_auc": 0.65,
+    "raiw_detected_pct": {
+      "disclosed": 18.4,
+      "no_ai": 8.3,
+      "silent": 8.6
+    }
+  },
+  "covers_steam": {
+    "mesmer_image": {
+      "disclosed_median": 0.3317,
+      "silent_median": 0.0242,
+      "auc": 0.7157,
+      "silent_ge_0.5_pct": 16.25
+    },
+    "raiw": {
+      "disclosed_median": 0.0613,
+      "silent_median": 0.0306,
+      "detected": {
+        "disclosed": "8/151",
+        "silent": "4/240"
+      },
+      "auc": 0.654
+    }
+  },
+  "manual_judging": {
+    "itch_borderline": {
+      "n": 280,
+      "machine": 169,
+      "unsure": 105,
+      "human": 6
+    },
+    "steam_silent_all": {
+      "n": 240,
+      "machine": 51,
+      "unsure": 189,
+      "human": 0,
+      "pre2023_machine_calls": 0
+    }
+  },
+  "estimate_band": {
+    "itch_machine_involved_pct": [
+      55,
+      65
+    ],
+    "steam_disclosed_floor_pct": 38.6,
+    "steam_floor_plus_judged_machine_pct": 51.7
+  },
+  "caveats": [
+    "Scores are evidence, not verdicts",
+    "Mesmer image ~38% artwork FPR",
+    "Store assets editable post-release",
+    "Denominators differ per lane",
+    "itch pre-2023 machine calls stand; Steam pre-2023 controls protected, 0 machine calls"
+  ]
+}

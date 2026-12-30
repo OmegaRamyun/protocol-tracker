@@ -1,0 +1,56 @@
+{
+  "itch_queue_rows": 280,
+  "by_category": {
+    "disclosed_reads_human_text": {
+      "n": 34,
+      "verdicts": {
+        "machine": 34
+      }
+    },
+    "noai_all_high": {
+      "n": 34,
+      "verdicts": {
+        "machine": 32,
+        "unsure": 1,
+        "human": 1
+      }
+    },
+    "noai_text_high_img_low": {
+      "n": 99,
+      "verdicts": {
+        "unsure": 69,
+        "machine": 26,
+        "human": 4
+      }
+    },
+    "noai_text_low_img_high": {
+      "n": 4,
+      "verdicts": {
+        "unsure": 1,
+        "machine": 3
+      }
+    },
+    "silent_flagged_high": {
+      "n": 109,
+      "verdicts": {
+        "machine": 74,
+        "unsure": 34,
+        "human": 1
+      }
+    }
+  },
+  "verdicts": {
+    "machine": 169,
+    "unsure": 105,
+    "human": 6
+  },
+  "steam_silent": {
+    "n": 240,
+    "machine": 51,
+    "unsure": 189,
+    "human": 0,
+    "pre2023_machine_calls": 0,
+    "band_low_pct": 51.7,
+    "disclosed_floor_pct": 38.6
+  }
+}

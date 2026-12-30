@@ -1,0 +1,559 @@
+{
+  "results5": {
+    "auc_disclosed_vs_noai": 0.7125,
+    "auc_disclosed_vs_rest": 0.7363,
+    "by_cohort": {
+      "2022": {
+        "mean": 0.3313,
+        "median": 0.1667,
+        "n": 26
+      },
+      "2023": {
+        "mean": 0.3839,
+        "median": 0.0989,
+        "n": 41
+      },
+      "2024": {
+        "mean": 0.3755,
+        "median": 0.1331,
+        "n": 73
+      },
+      "2025": {
+        "mean": 0.5967,
+        "median": 0.9422,
+        "n": 269
+      },
+      "2026": {
+        "mean": 0.797,
+        "median": 0.9988,
+        "n": 668
+      },
+      "<=2021": {
+        "mean": 0.2441,
+        "median": 0.0215,
+        "n": 79
+      },
+      "unknown": {
+        "mean": 0.5763,
+        "median": 0.8785,
+        "n": 32
+      }
+    },
+    "by_cohort_state": {
+      "2022/disclosed": {
+        "mean": 0.9999,
+        "median": 0.9999,
+        "n": 3
+      },
+      "2022/no-ai-declared": {
+        "mean": 0.6491,
+        "median": 0.9268,
+        "n": 5
+      },
+      "2022/not-disclosed": {
+        "mean": 0.1315,
+        "median": 0.0467,
+        "n": 18
+      },
+      "2023/disclosed": {
+        "mean": 0.997,
+        "median": 0.9988,
+        "n": 4
+      },
+      "2023/no-ai-declared": {
+        "mean": 0.8233,
+        "median": 0.9907,
+        "n": 3
+      },
+      "2023/not-disclosed": {
+        "mean": 0.273,
+        "median": 0.0431,
+        "n": 34
+      },
+      "2024/disclosed": {
+        "mean": 0.9548,
+        "median": 0.9932,
+        "n": 5
+      },
+      "2024/no-ai-declared": {
+        "mean": 0.2915,
+        "median": 0.044,
+        "n": 18
+      },
+      "2024/not-disclosed": {
+        "mean": 0.3478,
+        "median": 0.0708,
+        "n": 50
+      },
+      "2025/disclosed": {
+        "mean": 0.8118,
+        "median": 0.9969,
+        "n": 82
+      },
+      "2025/no-ai-declared": {
+        "mean": 0.4559,
+        "median": 0.2733,
+        "n": 148
+      },
+      "2025/not-disclosed": {
+        "mean": 0.6786,
+        "median": 0.9963,
+        "n": 39
+      },
+      "2026/disclosed": {
+        "mean": 0.9168,
+        "median": 0.9992,
+        "n": 342
+      },
+      "2026/no-ai-declared": {
+        "mean": 0.6508,
+        "median": 0.9872,
+        "n": 243
+      },
+      "2026/not-disclosed": {
+        "mean": 0.7315,
+        "median": 0.9972,
+        "n": 83
+      },
+      "<=2021/disclosed": {
+        "mean": 0.9055,
+        "median": 0.9993,
+        "n": 9
+      },
+      "<=2021/no-ai-declared": {
+        "mean": 0.3964,
+        "median": 0.0499,
+        "n": 13
+      },
+      "<=2021/not-disclosed": {
+        "mean": 0.105,
+        "median": 0.0138,
+        "n": 57
+      },
+      "unknown/disclosed": {
+        "mean": 0.6999,
+        "median": 0.9979,
+        "n": 7
+      },
+      "unknown/no-ai-declared": {
+        "mean": 0.6656,
+        "median": 0.9936,
+        "n": 16
+      },
+      "unknown/not-disclosed": {
+        "mean": 0.3213,
+        "median": 0.0852,
+        "n": 9
+      }
+    },
+    "by_state": {
+      "disclosed": {
+        "mean": 0.8958,
+        "median": 0.9992,
+        "n": 452
+      },
+      "no-ai-declared": {
+        "mean": 0.5659,
+        "median": 0.8646,
+        "n": 446
+      },
+      "not-disclosed": {
+        "mean": 0.4314,
+        "median": 0.1443,
+        "n": 290
+      }
+    },
+    "controls": {
+      "control:ai": {
+        "mean": 0.9991,
+        "median": 0.9991,
+        "n": 2
+      },
+      "control:human": {
+        "mean": 0.2411,
+        "median": 0.0409,
+        "n": 15
+      }
+    }
+  },
+  "results6": {
+    "auc_disclosed_vs_noai": 0.65,
+    "auc_disclosed_vs_rest": 0.6523,
+    "by_cohort": {
+      "2022": {
+        "frac_ge_0.5": 0.2903,
+        "mean": 0.3142,
+        "median": 0.052,
+        "n": 31
+      },
+      "2023": {
+        "frac_ge_0.5": 0.1522,
+        "mean": 0.1697,
+        "median": 0.0259,
+        "n": 46
+      },
+      "2024": {
+        "frac_ge_0.5": 0.1882,
+        "mean": 0.2213,
+        "median": 0.0521,
+        "n": 85
+      },
+      "2025": {
+        "frac_ge_0.5": 0.2769,
+        "mean": 0.3136,
+        "median": 0.065,
+        "n": 325
+      },
+      "2026": {
+        "frac_ge_0.5": 0.3887,
+        "mean": 0.4095,
+        "median": 0.1132,
+        "n": 741
+      },
+      "<=2021": {
+        "frac_ge_0.5": 0.1,
+        "mean": 0.1292,
+        "median": 0.0146,
+        "n": 90
+      },
+      "unknown": {
+        "frac_ge_0.5": 0.3056,
+        "mean": 0.3276,
+        "median": 0.0537,
+        "n": 36
+      }
+    },
+    "by_cohort_state": {
+      "2022/disclosed": {
+        "frac_ge_0.5": 1.0,
+        "mean": 0.9924,
+        "median": 0.9924,
+        "n": 2
+      },
+      "2022/no-ai-declared": {
+        "frac_ge_0.5": 0.5,
+        "mean": 0.5189,
+        "median": 0.5394,
+        "n": 8
+      },
+      "2022/not-disclosed": {
+        "frac_ge_0.5": 0.1429,
+        "mean": 0.1716,
+        "median": 0.0381,
+        "n": 21
+      },
+      "2023/disclosed": {
+        "frac_ge_0.5": 0.5,
+        "mean": 0.5026,
+        "median": 0.5048,
+        "n": 4
+      },
+      "2023/no-ai-declared": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0487,
+        "median": 0.052,
+        "n": 3
+      },
+      "2023/not-disclosed": {
+        "frac_ge_0.5": 0.1282,
+        "mean": 0.1449,
+        "median": 0.0235,
+        "n": 39
+      },
+      "2024/disclosed": {
+        "frac_ge_0.5": 0.5,
+        "mean": 0.5244,
+        "median": 0.5176,
+        "n": 8
+      },
+      "2024/no-ai-declared": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0693,
+        "median": 0.0229,
+        "n": 18
+      },
+      "2024/not-disclosed": {
+        "frac_ge_0.5": 0.2034,
+        "mean": 0.2266,
+        "median": 0.065,
+        "n": 59
+      },
+      "2025/disclosed": {
+        "frac_ge_0.5": 0.5222,
+        "mean": 0.533,
+        "median": 0.7424,
+        "n": 90
+      },
+      "2025/no-ai-declared": {
+        "frac_ge_0.5": 0.16,
+        "mean": 0.197,
+        "median": 0.0327,
+        "n": 175
+      },
+      "2025/not-disclosed": {
+        "frac_ge_0.5": 0.25,
+        "mean": 0.3246,
+        "median": 0.0786,
+        "n": 60
+      },
+      "2026/disclosed": {
+        "frac_ge_0.5": 0.5152,
+        "mean": 0.5275,
+        "median": 0.6776,
+        "n": 361
+      },
+      "2026/no-ai-declared": {
+        "frac_ge_0.5": 0.2519,
+        "mean": 0.2854,
+        "median": 0.0584,
+        "n": 266
+      },
+      "2026/not-disclosed": {
+        "frac_ge_0.5": 0.307,
+        "mean": 0.3253,
+        "median": 0.0676,
+        "n": 114
+      },
+      "<=2021/disclosed": {
+        "frac_ge_0.5": 0.2222,
+        "mean": 0.2627,
+        "median": 0.0135,
+        "n": 9
+      },
+      "<=2021/no-ai-declared": {
+        "frac_ge_0.5": 0.125,
+        "mean": 0.1487,
+        "median": 0.0146,
+        "n": 16
+      },
+      "<=2021/not-disclosed": {
+        "frac_ge_0.5": 0.0769,
+        "mean": 0.1059,
+        "median": 0.0159,
+        "n": 65
+      },
+      "unknown/disclosed": {
+        "frac_ge_0.5": 0.625,
+        "mean": 0.6924,
+        "median": 0.998,
+        "n": 8
+      },
+      "unknown/no-ai-declared": {
+        "frac_ge_0.5": 0.2778,
+        "mean": 0.2632,
+        "median": 0.0398,
+        "n": 18
+      },
+      "unknown/not-disclosed": {
+        "frac_ge_0.5": 0.1,
+        "mean": 0.1517,
+        "median": 0.0156,
+        "n": 10
+      }
+    },
+    "by_state": {
+      "disclosed": {
+        "frac_ge_0.5": 0.5145,
+        "mean": 0.528,
+        "median": 0.6807,
+        "n": 482
+      },
+      "no-ai-declared": {
+        "frac_ge_0.5": 0.2103,
+        "mean": 0.2441,
+        "median": 0.0454,
+        "n": 504
+      },
+      "not-disclosed": {
+        "frac_ge_0.5": 0.2065,
+        "mean": 0.238,
+        "median": 0.0433,
+        "n": 368
+      }
+    },
+    "caveat": "~38% artwork FPR; comparative splits only, not verdicts",
+    "retrieved_at": {
+      "user_local": "2026-12-29T13:40:23.710-06:00",
+      "user_timezone": "America/Regina",
+      "utc": "2026-12-29T19:40:23.710Z"
+    }
+  },
+  "results7": {
+    "auc_disclosed_vs_noai_unused": null,
+    "auc_disclosed_vs_rest": 0.7157,
+    "by_cohort": {
+      "2022": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0171,
+        "median": 0.0063,
+        "n": 7
+      },
+      "2023": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0075,
+        "median": 0.0074,
+        "n": 8
+      },
+      "2024": {
+        "frac_ge_0.5": 0.1111,
+        "mean": 0.1197,
+        "median": 0.0259,
+        "n": 9
+      },
+      "2025": {
+        "frac_ge_0.5": 0.2727,
+        "mean": 0.3187,
+        "median": 0.0581,
+        "n": 44
+      },
+      "2026": {
+        "frac_ge_0.5": 0.3306,
+        "mean": 0.3548,
+        "median": 0.0787,
+        "n": 121
+      },
+      "2027": {
+        "frac_ge_0.5": 0.2857,
+        "mean": 0.306,
+        "median": 0.1619,
+        "n": 49
+      },
+      "2028": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0034,
+        "median": 0.0034,
+        "n": 1
+      },
+      "2033": {
+        "frac_ge_0.5": 1.0,
+        "mean": 0.9882,
+        "median": 0.9882,
+        "n": 1
+      },
+      "<=2021": {
+        "frac_ge_0.5": 0.0714,
+        "mean": 0.0708,
+        "median": 0.0054,
+        "n": 14
+      },
+      "unknown": {
+        "frac_ge_0.5": 0.2774,
+        "mean": 0.302,
+        "median": 0.0747,
+        "n": 137
+      }
+    },
+    "by_cohort_state": {
+      "2022/not-disclosed": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0171,
+        "median": 0.0063,
+        "n": 7
+      },
+      "2023/not-disclosed": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0075,
+        "median": 0.0074,
+        "n": 8
+      },
+      "2024/disclosed": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "n": 1
+      },
+      "2024/not-disclosed": {
+        "frac_ge_0.5": 0.125,
+        "mean": 0.1347,
+        "median": 0.0277,
+        "n": 8
+      },
+      "2025/disclosed": {
+        "frac_ge_0.5": 0.4,
+        "mean": 0.4693,
+        "median": 0.3749,
+        "n": 15
+      },
+      "2025/not-disclosed": {
+        "frac_ge_0.5": 0.2069,
+        "mean": 0.2407,
+        "median": 0.0317,
+        "n": 29
+      },
+      "2026/disclosed": {
+        "frac_ge_0.5": 0.4348,
+        "mean": 0.4572,
+        "median": 0.2502,
+        "n": 69
+      },
+      "2026/not-disclosed": {
+        "frac_ge_0.5": 0.1923,
+        "mean": 0.2189,
+        "median": 0.0262,
+        "n": 52
+      },
+      "2027/disclosed": {
+        "frac_ge_0.5": 0.5455,
+        "mean": 0.5459,
+        "median": 0.671,
+        "n": 22
+      },
+      "2027/not-disclosed": {
+        "frac_ge_0.5": 0.0741,
+        "mean": 0.1105,
+        "median": 0.0262,
+        "n": 27
+      },
+      "2028/disclosed": {
+        "frac_ge_0.5": 0.0,
+        "mean": 0.0034,
+        "median": 0.0034,
+        "n": 1
+      },
+      "2033/disclosed": {
+        "frac_ge_0.5": 1.0,
+        "mean": 0.9882,
+        "median": 0.9882,
+        "n": 1
+      },
+      "<=2021/not-disclosed": {
+        "frac_ge_0.5": 0.0714,
+        "mean": 0.0708,
+        "median": 0.0054,
+        "n": 14
+      },
+      "unknown/disclosed": {
+        "frac_ge_0.5": 0.4524,
+        "mean": 0.4865,
+        "median": 0.4229,
+        "n": 42
+      },
+      "unknown/not-disclosed": {
+        "frac_ge_0.5": 0.2,
+        "mean": 0.2205,
+        "median": 0.027,
+        "n": 95
+      }
+    },
+    "by_state": {
+      "disclosed": {
+        "frac_ge_0.5": 0.4503,
+        "mean": 0.477,
+        "median": 0.3317,
+        "n": 151
+      },
+      "not-disclosed": {
+        "frac_ge_0.5": 0.1625,
+        "mean": 0.1856,
+        "median": 0.0242,
+        "n": 240
+      }
+    },
+    "caveat": "~38% artwork FPR; comparative splits only, not verdicts",
+    "retrieved_at": {
+      "user_local": "2026-12-29T17:59:03.130-06:00",
+      "user_timezone": "America/Regina",
+      "utc": "2026-12-29T23:59:03.130Z"
+    }
+  }
+}
