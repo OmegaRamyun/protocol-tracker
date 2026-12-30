@@ -1,13 +1,14 @@
 title: The Protocol Census: {{total}} Games Named &ldquo;Protocol&rdquo;
-description: A count of {{total}} video games with Protocol in the title. See when they came out, how many declare AI, how many more look machine-made, and search every one.
+description: Google&rsquo;s Mustache Protocol and the {{total}} video games with Protocol in the title. See when they came out, how many declare AI, how many more look machine-made, and search every one.
 ---
     <section class="hero" aria-labelledby="main-heading">
       <div class="hero-grid">
         <div class="hero-copy">
-          <h1 id="main-heading" tabindex="-1">{{total}} games <br>named &ldquo;Protocol&rdquo;</h1>
-          <p class="lede">{{surge}} of the {{dated}} with a known release year came out in {{surge.or}}. That&rsquo;s {{surge.share}}%. On Steam, {{ai.year.pct}}% of the {{ai.year}} ones declare AI, against {{ai.all}}% of all new games there.</p>
+          <h1 id="main-heading" tabindex="-1"><cite>{{stats: mustache_protocol > title}}</cite> <br>and the {{total}} games <br>named &ldquo;Protocol&rdquo;</h1>
+          <p class="lede" id="mustache">On {{stats: mustache_protocol > live_date | date}}, Google released a game made with {{stats: mustache_protocol > star}} for {{stats: mustache_protocol > cause}}, built with AI tools. Four days later, our first count found {{stats: baseline > count | int}} games already using the word.</p>
+          <p class="lede">Now it&rsquo;s {{total}}, and {{surge.share}}% of the ones with a release year came out in {{surge.or}}. On Steam, {{ai.year.pct}}% of the {{ai.year}} ones declare AI, against {{ai.all}}% of all new games there.</p>
           <p class="actions">
-            <a class="button button-filled" href="#growth">See the flood</a>
+            <a class="button button-filled" href="how-we-counted.html">Read the write-up</a>
             <a href="#explorer">Search all {{total}} titles</a>
           </p>
         </div>
@@ -128,18 +129,6 @@ description: A count of {{total}} video games with Protocol in the title. See wh
             <tbody>
 {{protest.years}}            </tbody>
           </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="mustache" id="mustache" aria-labelledby="mustache-heading">
-      <div class="split">
-        <svg class="mustache-mark" viewBox="0 0 170 42" aria-hidden="true"><path d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="currentColor"/></svg>
-        <div class="split-text">
-          <h2 id="mustache-heading">It started with a mustache</h2>
-          <p>On {{stats: mustache_protocol > live_date | date}}, Google released a game straight into the middle of all this: <cite>{{stats: mustache_protocol > title}}</cite>, made with {{stats: mustache_protocol > star}} for {{stats: mustache_protocol > cause}}. Google built it with {{stats: mustache_protocol > built_with}}. Until November 30, every play gave Movember ${{stats: mustache_protocol > donation_per_play_usd}}, up to ${{stats: mustache_protocol > donation_cap_usd | int}}.</p>
-          <p>Four days later, the first count found {{stats: baseline > count | int}} games already using the word. The public record doesn&rsquo;t say who picked the name. It could have been Cavill, Google&rsquo;s team or an AI tool.</p>
-          <p><a href="{{root}}writeup.html">Read the full write-up</a></p>
         </div>
       </div>
     </section>
@@ -332,7 +321,7 @@ description: A count of {{total}} video games with Protocol in the title. See wh
             <li><strong>Game by game</strong><span class="note">What each detector scored {{rows.all}} games, and one person&rsquo;s estimates by eye, with titles and links. A score or an estimate doesn&rsquo;t show how a game was made, and both can be wrong</span><span class="get"><a href="{{root}}docs/per-game-rows.csv" aria-label="Scores and estimates game by game, CSV">CSV</a><a href="{{root}}docs/per-game-rows.json" aria-label="Scores and estimates game by game, JSON">JSON</a></span></li>
           </ul>
           <details class="more">
-            <summary>The census files</summary>
+            <summary>The census files and summary image</summary>
           <ul class="files" role="list">
             <li><strong>Every title</strong><span class="note">Title, year, stores, the date it was first counted and how it was checked</span><span class="get"><a href="census.csv" aria-label="Every title, CSV">CSV</a><a href="census.json" aria-label="Every title, JSON">JSON</a></span></li>
             <li><strong>Partner words</strong><span class="note">Words paired with &ldquo;Protocol&rdquo;, before 2025 and since</span><span class="get"><a href="partner-words.csv" aria-label="Partner words, CSV">CSV</a></span></li>
@@ -340,14 +329,8 @@ description: A count of {{total}} video games with Protocol in the title. See wh
             <li><strong>itch.io words</strong><span class="note">The chosen words, and all 3,025 common ones ranked by how fast each rose</span><span class="get"><a href="{{root}}itch-words.csv" aria-label="Chosen itch.io words, CSV">Chosen</a><a href="{{root}}itch-all-words.csv" aria-label="Every common itch.io word, CSV">All</a></span></li>
             <li><strong>Every page in the recount</strong><span class="note">1,946 itch.io pages, and why each one was or wasn&rsquo;t counted</span><span class="get"><a href="{{root}}itch-recount.csv" aria-label="Every page in the recount, CSV">CSV</a></span></li>
             <li><strong>Other figures</strong><span class="note">Dates, outside benchmarks and the <cite>Mustache Protocol</cite> facts</span><span class="get"><a href="stats.json" aria-label="Other figures, JSON">JSON</a></span></li>
+            <li><strong>Summary image</strong><span class="note">2048 &times; 1152, free to republish with credit</span><span class="get"><a href="infographic.jpg" aria-label="Summary image, JPG">JPG</a></span></li>
             <li><strong>Source code and search history</strong><span class="note">Every six-hour search is a public commit</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker" aria-label="Source code and search history on GitHub">GitHub</a></span></li>
-          </ul>
-          </details>
-          <details class="more">
-            <summary>Images, free to republish with credit</summary>
-          <ul class="files" role="list">
-            <li><strong>Summary image</strong><span class="note">2048 &times; 1152</span><span class="get"><a href="infographic.jpg" aria-label="Summary image, JPG">JPG</a></span></li>
-            <li><strong>Four posters</strong><span class="note">1152 &times; 2048: the count, the floor, the copy cliff, and the lady</span><span class="get"><a href="{{root}}images/census-v3-post-1.jpg" aria-label="Poster 1, the count">1</a><a href="{{root}}images/census-v3-post-2.jpg" aria-label="Poster 2, disclosed is the floor">2</a><a href="{{root}}images/census-v3-post-3.jpg" aria-label="Poster 3, the copy cliff">3</a><a href="{{root}}images/census-v3-post-4.jpg" aria-label="Poster 4, the lady doth Protocol too much">4</a></span></li>
           </ul>
           </details>
         </div>

@@ -9,7 +9,6 @@ The files behind version 3. The site shows them on its [research page](https://o
 - `raiw-summary.md` — RAIW cover pass summary.
 - `disclosure-readme.md` — disclosure tooling readme.
 - `copypasta-and-prompts.md` — 1/4 posts + infographic prompts.
-- Posters: `../images/census-v3-post-1..4.jpg` (downloads on the front page).
 - `per-game-rows.csv` / `per-game-rows.json` — 1,934 games (itch.io 1,543 + Steam 391) with title, link, year, what the page declares, what each detector scored, and one person's estimate by eye for 280 itch.io and 239 Steam games. **A detector score or an estimate by eye doesn't show how a game was made, and both can be wrong.** Detector columns are named for their detector; `estimate_by_eye` is the person's. Blank = not scored or not looked at, never zero. Mesmer text scores are itch.io only (n=1,188). Steam: 50 look machine-made, 189 unsure, 0 look human-made, and one game was not given an estimate. The JSON explains every column.
 
 Not included (internal/large): raw covers, cover filenames, crawl corpora and descriptions, Steam's game-by-game text scores.

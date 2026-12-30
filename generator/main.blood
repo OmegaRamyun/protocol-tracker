@@ -79,7 +79,7 @@ pub fn pages_from(d: Data, root: str, archive: str) -> Vec<Built> needs { std.sy
     let out = Vec.new<Built>()
     let shell = std.sys.Fs.read_text("$root/site/shell.html")?
     let to = if archive.is_empty() { "" } else { "$archive/" }
-    for file in ["index.html", "methodology.html", "research.html", "writeup.html"] {
+    for file in ["index.html", "methodology.html", "research.html", "how-we-counted.html", "writeup.html"] {
         if file == "writeup.html" && !archive.is_empty() { continue }
         let page = read_page(file, std.sys.Fs.read_text("$root/site/$file")?)?
         out.push(Built { file: "$to$file", text: frame(page, shell, vars, d, archive)? })

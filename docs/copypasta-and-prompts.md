@@ -7,7 +7,7 @@
 **3/4 — THE COPY CLIFF** — medians ≤2021 0.02, 2024 0.13, 2025 0.94, 2026 0.999; estimates by eye 169 look machine-made, 105 unsure, 6 look human-made.
 **4/4 — THE LADY DOTH PROTOCOL TOO MUCH** — copy medians disclosed 0.999, no-AI 0.865, silent 0.144. By year (disclosed/no-AI/silent): 2024 0.993/0.044/0.071, 2025 0.997/0.273/0.996, 2026 0.999/0.987/0.997. Covers no-AI≈silent.
 
-Full long-form post text was delivered in chat 2026-12-29; headline posters in ../images/census-v3-post-1..4.jpg.
+Full long-form post text was delivered in chat 2026-12-29.
 
 ## Infographic prompts (stats pinned, pink/black)
 1. 2,193 PROTOCOLS — cover wall to horizon, V1 1,076 → V2 2,184 → V3 2,193, recount +1,113 itch.io, +5 Steam.

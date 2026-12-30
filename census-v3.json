@@ -298,25 +298,6 @@
     "Protest effect plausibly selection; not evidence any individual declaration is false."
   ],
   "assets": {
-    "posters": [
-      "images/census-v3-post-1.jpg",
-      "images/census-v3-post-2.jpg",
-      "images/census-v3-post-3.jpg",
-      "images/census-v3-post-4.jpg"
-    ],
-    "poster_subjects": [
-      "The count",
-      "The Mesmer + hand judgement estimate",
-      "The copy cliff + judging",
-      "The lady doth Protocol too much"
-    ],
-    "poster_presentation": "download links at the bottom of the front page, not inline",
-    "poster_sizes_kb": [
-      834,
-      384,
-      315,
-      524
-    ],
     "headline_icons": "small inline SVG per section headline (moustache mark for protest section)"
   },
   "sources": [
