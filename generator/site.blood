@@ -554,9 +554,9 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "itch.looked", "$looked")
     put(mut vars, "floor.bars", bars([
         Bar { label: "Steam, declared", detail: "$s_yes of $s_all", value: s_yes.to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes, s_all)}%", tone: "is-pen" },
-        Bar { label: "Steam, declared or looks machine-made", detail: "${s_yes + s_eye} of $s_known", value: (s_yes + s_eye).to_f64() * 100.0 / s_known.to_f64(), text: "${pct1(s_yes + s_eye, s_known)}%", tone: "is-form" },
+        Bar { label: "Steam, declared or looks it", detail: "${s_yes + s_eye} of $s_known", value: (s_yes + s_eye).to_f64() * 100.0 / s_known.to_f64(), text: "${pct1(s_yes + s_eye, s_known)}%", tone: "is-form" },
         Bar { label: "itch.io, declared", detail: "$i_yes of ${thousands(i_all)}", value: i_yes.to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes, i_all)}%", tone: "is-pen" },
-        Bar { label: "itch.io, declared or looks machine-made", detail: "${i_yes + i_eye} of ${thousands(i_all)}, with only $looked of the rest looked at", value: (i_yes + i_eye).to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes + i_eye, i_all)}%", tone: "is-form" },
+        Bar { label: "itch.io, declared or looks it", detail: "${i_yes + i_eye} of ${thousands(i_all)}, with only $looked of the rest looked at", value: (i_yes + i_eye).to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes + i_eye, i_all)}%", tone: "is-form" },
         Bar { label: "itch.io, our estimate", detail: "Judged by eye, not measured", value: low.to_f64(), upto: high.to_f64(), text: "$low&ndash;$high%", tone: "is-form" },
     ].to_vec()))
 
