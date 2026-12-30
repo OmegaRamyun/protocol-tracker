@@ -4,11 +4,12 @@ namespace census_gen
 
 const MUSTACHE: str = "<svg viewBox=\"0 0 170 42\" aria-hidden=\"true\"><path d=\"M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z\" fill=\"currentColor\"/></svg>"
 
+// A run of n ovals in one colour: one element with one letter per game. See .ovals in styles.css.
 pub fn marks(n: u64, kind: str) -> str {
-    let out = ""
-    for _i in 0..n {
-        out.push(if kind.is_empty() { "<i></i>" } else { "<i class=\"$kind\"></i>" })
-    }
+    if n == 0 { return "" }
+    let out = if kind.is_empty() { "<b>" } else { "<b class=\"$kind\">" }
+    for _i in 0..n { out.push("o") }
+    out.push("</b>")
     move out
 }
 
@@ -25,13 +26,17 @@ pub fn year_stacks(c: Census, surge: u64) -> str {
             else if y >= surge { " is-recent" } else { "" }
         let inner = ""
         let n: u64 = 0
+        let run: u64 = 0
         for g in c.games {
             if g.group != key { continue }
             if g.name == "mustache protocol" {
-                inner.push("<i class=\"is-pinned\" style=\"--k:${n % 9}\"><span class=\"pin\">$MUSTACHE<strong>Mustache Protocol</strong>November 11, 2026</span></i>")
-            } else { inner.push("<i></i>") }
+                inner.push(marks(run, ""))
+                run = 0
+                inner.push("<b class=\"is-pinned\" style=\"--k:${n % 9}\">o<span class=\"pin\">$MUSTACHE<strong>Mustache Protocol</strong>November 11, 2026</span></b>")
+            } else { run += 1 }
             n += 1
         }
+        inner.push(marks(run, ""))
         let name = if n > 0 { "<a class=\"yr\" href=\"?year=$key#explorer\" data-year=\"$key\">$label</a>" }
             else { "<span class=\"yr\">$label</span>" }
         let empty = if y > c.year { " is-empty" } else { "" }

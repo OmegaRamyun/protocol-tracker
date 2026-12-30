@@ -83,7 +83,7 @@ BLOOD_CPU=generic blood build --release -o census-gen
 3. In `site/versions.json`, add version 4 at the top of the list and set `current` to `v4`. Remove the `v3.html` line from `forwards`, or point it at `v3/`.
 4. Change the data and the text in `site/`. The front page becomes version 4, and every page's dropdown picks it up.
 
-Archived pages never change again, apart from their dropdown.
+Archived pages never change again, apart from their dropdown. (Version 2 had one repair: its ovals are now drawn in groups, because thousands of separate ones froze phones.)
 
 When the calendar reaches 2027, games announced for 2027 count as released once the census date does too. `words_year` and `ai_year` in `stats.json` keep the 2026 comparisons on 2026 until there's new data for them.
 
