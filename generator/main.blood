@@ -122,7 +122,7 @@ pub fn build(root: str, archive: str) -> Vec<Built> needs { std.sys.Fs } fails {
 pub fn research_notes(text: str) -> str {
     let cut = text.find("\n## ") ?? 0
     md.to_html(text[cut..text.len()].clone())
-        .replace("<h2>", "<h4>").replace("</h2>", "</h4>")
+        .replace("<h2", "<h4").replace("</h2>", "</h4>")
         .replace("<table>", "<div class=\"table-scroll\"><table>").replace("</table>", "</table></div>")
 }
 
