@@ -18,7 +18,8 @@ Scores are evidence, never verdicts. No per-game authorship claims.*
   2025 (no-AI 0.273, silent 0.996) and 2026 (0.987, 0.997) silent games score higher.
 - **Estimates by eye:** adding the games that look machine-made to one person gives
   **51.5%** on Steam (201/390; one game was not given an estimate) and **45.0%** on itch (694/1,543, most never looked at).
-  The itch band of **55–65%** is judged by eye. It is not measured.
+  The Mesmer + hand judgement estimate for all of itch is **51–62%** (791 to 951 of 1,543):
+  each group of similar Mesmer scores takes the by-eye share of the games looked at in it.
 
 ## Methods
 

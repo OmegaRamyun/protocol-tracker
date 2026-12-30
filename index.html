@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="1152">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=74f1fcdb">
+<link rel="stylesheet" href="styles.css?v=909c9bb3">
 <link rel="stylesheet" href="versions.css?v=f6b3aec7">
 <script src="search.js?v=dbe5cae0" defer></script>
 </head>
@@ -45,7 +45,7 @@
       <div class="hero-grid">
         <div class="hero-copy">
           <h1 id="main-heading" tabindex="-1">2,193 games <br>named &ldquo;Protocol&rdquo;</h1>
-          <p class="lede">Counted on December 28, 2026. Of the 1,944 with a known release year, 1,604 came out in 2025 or 2026. 710 of the 1,934 store pages we read declare AI, and that&rsquo;s only the ones that say so.</p>
+          <p class="lede">We counted these on December 28, 2026. 1,604 of the 1,944 with a known release year came out in 2025 or 2026, and 710 of the 1,934 store pages we read declare AI. That only covers the ones that say so.</p>
           <p class="actions">
             <a class="button button-filled" href="#ai">See what version 3 found</a>
             <a href="#explorer">Search all 2,193 titles</a>
@@ -85,8 +85,8 @@
       </div>
 
       <div class="count-notes note">
-        <p>The first count, on November 15, 2026, found 990. Most of the games added since were already online then. <a href="#growth">How the count grew</a></p>
-        <p>2,193 is a floor, not a total. About one in ten itch.io games doesn&rsquo;t have the word in its address, and those are hard to find. <a href="methodology.html#limits">Known limits</a></p>
+        <p>Our first count, on November 15, 2026, found 990. Most of the games we&rsquo;ve added since were already online back then. <a href="#growth">How the count grew</a></p>
+        <p>The real total is probably higher than 2,193, because about one in ten itch.io games doesn&rsquo;t have the word in its address and those are hard to find. <a href="methodology.html#limits">Known limits</a></p>
       </div>
     </section>
 
@@ -94,9 +94,9 @@
       <div class="split">
         <div class="split-text">
           <h2 id="ai-heading" tabindex="-1">Disclosed is the floor</h2>
-          <p>We read 391 Protocol games on Steam, and 151 declare AI. Then a person looked at 239 of the 240 that don&rsquo;t, and thought 50 more looked machine-made.</p>
-          <p>On itch.io, 559 of 1,543 pages declare it. Adding the 135 others that looked machine-made to a person brings it to 45.0%. Most were never looked at, so we put the real share at 55% to 65%. That range is judged by eye, not measured.</p>
-          <p class="aside">A detector score or an estimate by eye is evidence, not a verdict. Neither one shows how a game was made.</p>
+          <p>We read the store pages of 391 Protocol games on Steam, and 151 declare AI. One person then went through 239 of the 240 that don&rsquo;t and thought another 50 looked machine-made.</p>
+          <p>On itch.io, 559 of 1,543 pages declare it. Nobody has looked at most of the others, so we estimated them from the games with similar Mesmer scores that somebody did look at. That comes out at 51% to 62%.</p>
+          <p class="aside">A detector score is evidence and so is an estimate by eye, but neither one shows how a game was made.</p>
           <p class="note"><a href="methodology.html#estimates">How the estimates were built</a></p>
         </div>
         <div>
@@ -107,14 +107,18 @@
             <span class="key"><span class="ovals" aria-hidden="true"><i class="is-form"></i></span>50 don&rsquo;t, but look machine-made</span>
             <span class="key"><span class="ovals is-empty" aria-hidden="true"><i></i></span>189 don&rsquo;t, and we couldn&rsquo;t tell</span>
           </div>
-          <h3 class="chart-title" id="floor-title">Share of games with AI</h3>
-          <table class="table bars" aria-labelledby="floor-title">
+          <h3 class="chart-title" id="steam-share-title">AI on Steam</h3>
+          <table class="table bars" aria-labelledby="steam-share-title">
             <tbody>
-              <tr><th scope="row">Steam, declared<span class="detail">151 of 391</span></th><td><span class="bar is-pen" style="--v:38.6189;--max:100.0000"></span></td><td class="num">38.6%</td></tr>
-              <tr><th scope="row">Steam, declared or looks it<span class="detail">201 of 390</span></th><td><span class="bar is-form" style="--v:51.5385;--max:100.0000"></span></td><td class="num">51.5%</td></tr>
-              <tr><th scope="row">itch.io, declared<span class="detail">559 of 1,543</span></th><td><span class="bar is-pen" style="--v:36.2281;--max:100.0000"></span></td><td class="num">36.2%</td></tr>
-              <tr><th scope="row">itch.io, declared or looks it<span class="detail">694 of 1,543, with only 246 of the rest looked at</span></th><td><span class="bar is-form" style="--v:44.9773;--max:100.0000"></span></td><td class="num">45.0%</td></tr>
-              <tr><th scope="row">itch.io, our estimate<span class="detail">Judged by eye, not measured</span></th><td><span class="bar is-form is-range" style="--v:55.0000;--max:100.0000;--to:65.000"></span></td><td class="num">55&ndash;65%</td></tr>
+              <tr><th scope="row">Disclosed<span class="detail">151 of 391</span></th><td><span class="bar is-pen" style="--v:38.6189;--max:100.0000"></span></td><td class="num">38.6%</td></tr>
+              <tr><th scope="row">Mesmer + Hand Judgement Estimate<span class="detail">201 of 390</span></th><td><span class="bar is-form" style="--v:51.5385;--max:100.0000"></span></td><td class="num">51.5%</td></tr>
+            </tbody>
+          </table>
+          <h3 class="chart-title" id="itch-share-title">AI on itch.io</h3>
+          <table class="table bars" aria-labelledby="itch-share-title">
+            <tbody>
+              <tr><th scope="row">Disclosed<span class="detail">559 of 1,543</span></th><td><span class="bar is-pen" style="--v:36.2281;--max:100.0000"></span></td><td class="num">36.2%</td></tr>
+              <tr><th scope="row">Mesmer + Hand Judgement Estimate<span class="detail">791 to 951 of 1,543</span></th><td><span class="bar is-form is-range" style="--v:51.0000;--max:100.0000;--to:62.000"></span></td><td class="num">51&ndash;62%</td></tr>
             </tbody>
           </table>
         </div>
@@ -123,26 +127,16 @@
       <div class="split" id="ai-disclosure">
         <div class="split-text">
           <h3>57.0% of 2026 Steam Protocol games disclose AI</h3>
-          <p>Steam asks developers to declare AI-made content that players will see or hear. 69 of the 121 Protocol games dated 2026 there do.</p>
-          <p>That is well above the 40.1% rate for all of Steam from January to early November 2026. But it is not clearly ahead of October 2026 alone, when the rate reached 49.9%. With only 121 games, a gap that small could be chance.</p>
-          <p class="note">Developers report this themselves, and a missing notice proves nothing. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
+          <p>Steam asks developers to declare AI-made content that players will see or hear, and 69 of the 121 Protocol games dated 2026 there do.</p>
+          <p>That&rsquo;s well above the 40.1% rate for all of Steam from January to early November 2026 (<a href="https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/">u/ploz count, via Dexerto</a>), and the 30.8% from January to July 2026 (<a href="https://fragwyz.substack.com/p/three-years-of-ai-on-steam">Haro census</a>). It isn&rsquo;t clearly ahead of October 2026 alone, though, when the rate reached 49.9%. With only 121 games, a gap that small could be chance.</p>
+          <p class="note">Developers report this themselves, so a page without a notice proves nothing. <a href="methodology.html#ai-disclosure">How the audit worked</a></p>
         </div>
         <div>
-          <h3 class="chart-title" id="ai-table-title">Share of games that disclose AI</h3>
-          <table class="table bars" aria-labelledby="ai-table-title">
-            <tbody>
-              <tr><th scope="row">Protocol games on Steam, 2026<span class="detail">69 of 121</span></th><td><span class="bar is-pen" style="--v:57.0248;--max:100.0000"></span></td><td class="num">57.0%</td></tr>
-              <tr><th scope="row">All Steam games, October 2026<span class="detail"><a href="https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/">u/ploz count, via Dexerto</a></span></th><td><span class="bar" style="--v:49.9000;--max:100.0000"></span></td><td class="num">49.9%</td></tr>
-              <tr><th scope="row">All Steam games, January to early November 2026<span class="detail"><a href="https://www.dexerto.com/gaming/almost-half-of-all-new-steam-games-use-ai-now-3423933/">u/ploz count, via Dexerto</a></span></th><td><span class="bar" style="--v:40.1000;--max:100.0000"></span></td><td class="num">40.1%</td></tr>
-              <tr><th scope="row">All Steam games, January to July 2026<span class="detail"><a href="https://fragwyz.substack.com/p/three-years-of-ai-on-steam">Haro census</a></span></th><td><span class="bar" style="--v:30.8000;--max:100.0000"></span></td><td class="num">30.8%</td></tr>
-            </tbody>
-          </table>
-          <details class="more">
-            <summary>Protocol games by release year</summary>
-            <div class="table-scroll">
-              <table>
-                <thead><tr><th scope="col">Released</th><th scope="col" class="num" colspan="2">Steam</th><th scope="col" class="num" colspan="2">itch.io, pages with a cover</th></tr></thead>
-                <tbody>
+          <h3 class="chart-title" id="ai-table-title">Games that disclose AI, by release year</h3>
+          <div class="table-scroll">
+            <table aria-labelledby="ai-table-title">
+              <thead><tr><th scope="col">Released</th><th scope="col" class="num" colspan="2">Steam</th><th scope="col" class="num" colspan="2">itch.io, pages with a cover</th></tr></thead>
+              <tbody>
                 <tr><th scope="row">2021 and before</th><td class="num">0 of 14</td><td class="num">0%</td><td class="num">9 of 90</td><td class="num">10%</td></tr>
                 <tr><th scope="row">2022</th><td class="num">0 of 7</td><td class="num">0%</td><td class="num">2 of 31</td><td class="num">6%</td></tr>
                 <tr><th scope="row">2023</th><td class="num">0 of 8</td><td class="num">0%</td><td class="num">4 of 46</td><td class="num">9%</td></tr>
@@ -150,18 +144,17 @@
                 <tr><th scope="row">2025</th><td class="num">15 of 44</td><td class="num">34%</td><td class="num">90 of 325</td><td class="num">28%</td></tr>
                 <tr><th scope="row">2026</th><td class="num">69 of 121</td><td class="num">57%</td><td class="num">361 of 741</td><td class="num">49%</td></tr>
                 </tbody>
-              </table>
-            </div>
-            <p class="note">Counting every itch.io page from 2026, with a cover or not, it&rsquo;s 421 of 858, or 49.1%.</p>
-          </details>
+            </table>
+          </div>
+          <p class="note">Counting every itch.io page from 2026, with a cover or not, it&rsquo;s 421 of 858, or 49.1%.</p>
         </div>
       </div>
 
       <div class="split" id="copy">
         <div class="split-text">
           <h3>The copy cliff</h3>
-          <p>We ran the store descriptions through an AI-text detector, which scores them from 0 (reads human) to 1 (reads machine). Until 2023, the typical score is low. Steam jumps in 2024 and itch.io in 2025.</p>
-          <p class="note">The early Steam years are only 7 to 14 games each. <a href="research.html#text">Every score by year</a></p>
+          <p>We ran the store descriptions through an AI-text detector that scores them from 0 (reads human) to 1 (reads machine). The typical score stays low through 2023, then Steam&rsquo;s jumps in 2024 and itch.io&rsquo;s does the same a year later.</p>
+          <p class="note">Steam&rsquo;s early years only have 7 to 14 games each. <a href="research.html#text">Every score by year</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="cliff-title">Median detector score by release year</h3>
@@ -183,8 +176,8 @@
       <div class="split" id="protest">
         <div class="split-text">
           <h3>The lady doth Protocol too much</h3>
-          <p>On itch.io, a developer can also declare &ldquo;No AI&rdquo;. Those descriptions score 0.865, not far from the games that admit it. Games that say nothing score 0.144.</p>
-          <p>Age explains a lot of that. Of the 290 silent games, 159 are from before 2025. Among newer games, the silent ones score higher than the ones that say &ldquo;No AI&rdquo;.</p>
+          <p>Developers on itch.io can also declare &ldquo;No AI&rdquo;. The descriptions on those pages score 0.865, which isn&rsquo;t far off the games that admit it, while the games that say nothing score 0.144.</p>
+          <p>A lot of that is down to age, since 159 of the 290 silent games are from before 2025. Look only at newer games and the silent ones score higher than the ones that say &ldquo;No AI&rdquo;.</p>
           <p class="note">None of this shows that any one &ldquo;No AI&rdquo; label is false.</p>
         </div>
         <div>
@@ -211,8 +204,8 @@
       <div class="split" id="covers">
         <div class="split-text">
           <h3>Covers match the label better</h3>
-          <p>An image detector flags about half the covers of itch.io games that declare AI. For the rest, it flags about one in five, whether they say &ldquo;No AI&rdquo; or nothing.</p>
-          <p class="note">This detector is known to flag about 38% of human paintings, so only the gap between groups means anything. A second, stricter one found the same pattern. <a href="research.html#covers">Both detectors, by year</a></p>
+          <p>An image detector flags about half the covers of itch.io games that declare AI. It flags about one in five of the others, whether the page says &ldquo;No AI&rdquo; or nothing at all.</p>
+          <p class="note">This detector is known to flag about 38% of human paintings too, so the only thing worth reading here is the gap between groups. We ran a second, stricter one and it found the same pattern. <a href="research.html#covers">Both detectors, by year</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="covers-title">Covers the detector scored 0.5 or more</h3>
@@ -231,8 +224,8 @@
       <div class="split" id="judged">
         <div class="split-text">
           <h3>519 games estimated by eye</h3>
-          <p>One person looked at 280 itch.io games where the detectors disagreed or gave extreme scores, and at 239 of the 240 Steam games that don&rsquo;t declare AI. These are that person&rsquo;s estimates, not findings about any game. No Steam game from before 2023 looked machine-made to them.</p>
-          <p class="note">The itch.io games were picked because they were hard to call, so their shares don&rsquo;t apply to itch.io as a whole. <a href="methodology.html#judging">How the estimates were made</a></p>
+          <p>One person looked at 280 itch.io games where the detectors disagreed or gave extreme scores, and at 239 of the 240 Steam games that don&rsquo;t declare AI. This is what that person thought, and it doesn&rsquo;t prove anything about a particular game. None of the Steam games from before 2023 looked machine-made to them.</p>
+          <p class="note">We picked the itch.io games because they were hard to call, so you can&rsquo;t apply their shares to itch.io as a whole. <a href="methodology.html#judging">How the estimates were made</a></p>
         </div>
         <div>
           <div class="legend">
@@ -269,7 +262,7 @@
         <div class="split-text">
           <h2 id="mustache-heading">It started with a mustache</h2>
           <p>On November 11, 2026, Google released <cite>Mustache Protocol</cite>, a browser game made with Henry Cavill for Movember. Google built it with Antigravity and other AI tools on a Googlebook. Until November 30, every play gave Movember $11, up to $500,000.</p>
-          <p>Four days later, the first count found 990 games already using the word. The public record doesn&rsquo;t say who picked the name: Cavill, Google&rsquo;s team or an AI tool.</p>
+          <p>Four days later, the first count found 990 games already using the word. The public record doesn&rsquo;t say who picked the name. It could have been Cavill, Google&rsquo;s team or an AI tool.</p>
           <p><a href="writeup.html">Read the full write-up</a></p>
         </div>
       </div>
@@ -280,7 +273,7 @@
         <div class="split-text">
           <h2 id="control-heading">One word is outrunning fifteen like it</h2>
           <p>From 2019 to 2024, Steam released 30 &ldquo;Protocol&rdquo; games and 33 with any of fifteen other official words, such as &ldquo;Directive&rdquo;, &ldquo;Mandate&rdquo; and &ldquo;Contract&rdquo;. Since 2025 it has released 150 and 75.</p>
-          <p class="note">&ldquo;Directive&rdquo; grew too, with 4 games before 2025 and 16 since. Counted once, on December 21, 2026. Steam search hides delisted games, so these run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
+          <p class="note">&ldquo;Directive&rdquo; grew too, with 4 games before 2025 and 16 since. We counted these once, on December 21, 2026, and Steam search hides delisted games, so they run a little below the census. <a href="methodology.html#control-words">How the words were chosen</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="race-title">New Steam games with the word in the title</h3>
@@ -306,7 +299,7 @@
       <div class="split">
         <div class="split-text">
           <h3>It&rsquo;s even keeping up with the fads</h3>
-          <p>In 2026 &ldquo;Protocol&rdquo; passed &ldquo;Backrooms&rdquo; and nearly matched &ldquo;Cozy&rdquo;. &ldquo;Idle&rdquo; and &ldquo;Survivors&rdquo; are still ahead. But those words tell you what you&rsquo;re buying. &ldquo;Protocol&rdquo; could be anything.</p>
+          <p>In 2026 &ldquo;Protocol&rdquo; passed &ldquo;Backrooms&rdquo; and nearly matched &ldquo;Cozy&rdquo;, though &ldquo;Idle&rdquo; and &ldquo;Survivors&rdquo; are still ahead. At least those words tell you what you&rsquo;re buying. A game called &ldquo;Protocol&rdquo; could be anything.</p>
         </div>
         <table class="table fads">
           <caption class="visually-hidden">New Steam games each year with a fad word in the title</caption>
@@ -324,8 +317,8 @@
       <div class="split">
         <div class="split-text">
           <h3 id="itch-heading">It isn&rsquo;t just the words we picked</h3>
-          <p>So we counted every word. Between 2019 and 2024, 3,025 words were each used by at least 100 itch.io accounts. Since 2025, &ldquo;Protocol&rdquo; has risen sixth fastest of them all, to 5 times its old rate. The typical word didn&rsquo;t rise at all.</p>
-          <p class="note">Counted once, on December 22, 2026. &ldquo;Prop&rdquo;, &ldquo;Kit&rdquo; and &ldquo;Starter&rdquo; mostly name asset packs. With this many words, Protocol&rsquo;s place could be anywhere from 3rd to 12th by chance. <a href="methodology.html#itch-words">How it was counted</a></p>
+          <p>So we counted every word. At least 100 itch.io accounts used each of 3,025 words between 2019 and 2024, and only five of those have risen faster than &ldquo;Protocol&rdquo; since 2025. It&rsquo;s now at 5 times its old rate, while the typical word didn&rsquo;t rise at all.</p>
+          <p class="note">We counted these once, on December 22, 2026. &ldquo;Prop&rdquo;, &ldquo;Kit&rdquo; and &ldquo;Starter&rdquo; mostly name asset packs. With this many words, Protocol&rsquo;s place could be anywhere from 3rd to 12th by chance. <a href="methodology.html#itch-words">How it was counted</a></p>
         </div>
         <div>
           <h3 class="chart-title" id="itch-title">The ten fastest-rising words on itch.io, per 10,000 accounts</h3>
@@ -352,8 +345,8 @@
       <div class="split" id="patterns">
         <div class="split-text">
           <h3 id="partner-heading">Its favourite partners are Zero, Escape and Echo</h3>
-          <p>Last, Survivor, Shift, Core, Dead, Loop, Glitch and Night have each turned up at least ten times since 2025, and never in a dated title before.</p>
-          <p class="note">Part of that is because there are more titles. The years 2025&ndash;2026 have about five times as many dated titles (1,604) as every year before (340).</p>
+          <p>Last, Survivor, Shift, Core, Dead, Loop, Glitch and Night have each turned up at least ten times since 2025, and none of them was in a dated title before that.</p>
+          <p class="note">Part of that is because there are more titles. The years 2025&ndash;2026 have 1,604 dated ones, about five times as many as every year before them put together (340).</p>
         </div>
         <table class="table partners">
           <caption class="visually-hidden">Words most often paired with Protocol in dated titles</caption>
@@ -400,7 +393,7 @@
       <div class="split" id="favourites">
         <div class="split-text">
           <h3>A few we&rsquo;re glad we didn&rsquo;t miss</h3>
-          <p>All real, all on itch.io, all in the census.</p>
+          <p>These are all real games you can find on itch.io, and yes, they&rsquo;re in the census.</p>
         </div>
         <ul class="namesakes is-small" role="list">
           <li><strong><a href="https://violetpines.itch.io/block-pooper-7-the-poop-protocol">Block Pooper 7: The Poop Protocol</a></strong><span>2018</span></li>
@@ -419,9 +412,9 @@
       <div class="split">
         <div class="split-text">
           <h2 id="growth-heading">From a naming joke to a flood</h2>
-          <p>The first counts relied on store search, and itch.io&rsquo;s stops at 54 results. For version 2 we went through its full list of 2.55 million pages, which doubled the count by adding 1,113 on itch.io and 5 on Steam. Version 3 adds nine more.</p>
-          <p>The surge was still there after that check, but it&rsquo;s slowing. Dated games grew 3.6 times from 2024 to 2025, then 2.6 times from 2025 to 2026.</p>
-          <p>Games that declare AI don&rsquo;t explain all of it. Without them, itch.io still goes from 77 games in 2024 to 235 in 2025 and 380 in 2026.</p>
+          <p>We started out with store search, but itch.io&rsquo;s stops at 54 results. For version 2 we went through its full list of 2.55 million pages instead, and that doubled the count by adding 1,113 on itch.io and 5 on Steam. Version 3 adds nine more.</p>
+          <p>The surge was still there after all that, but it&rsquo;s slowing down. Dated games grew 3.6 times from 2024 to 2025, then 2.6 times from 2025 to 2026.</p>
+          <p>Games that declare AI don&rsquo;t explain all of it. Take them out and itch.io still goes from 77 games in 2024 to 235 in 2025 and 380 in 2026.</p>
           <p class="note">That last count covers itch.io pages with a cover image. <a href="v2/recount.html">What the recount found, in version 2</a></p>
         </div>
         <div>
@@ -449,7 +442,7 @@
               <tr><th scope="row">2026</th><td><span class="bar is-pen" style="--v:15.5479;--max:15.5479"></span></td><td class="num">15.5</td></tr>
             </tbody>
           </table>
-          <p class="note">Counted once, on December 21, 2026. It includes pages that aren&rsquo;t games.</p>
+          <p class="note">We counted this once, on December 21, 2026, and it includes pages that aren&rsquo;t games.</p>
         </div>
       </div>
     </section>
@@ -552,7 +545,7 @@
           <h2 id="sweep-heading">One possible new game since the December 28 count</h2>
         </div>
         <div class="split-text">
-          <p>Steam, itch.io and the App Store were last searched on December 29, 2026 at 8:12 p.m. UTC. The search runs every six hours. Anything it finds is listed here and joins the count only after it has been checked.</p>
+          <p>Steam, itch.io and the App Store were last searched on December 29, 2026 at 8:12 p.m. UTC. The search runs every six hours. Anything it finds gets listed here, but it doesn&rsquo;t join the count until it&rsquo;s been checked.</p>
           <ul class="sightings" role="list">
             <li><a href="https://eudgenebrenev.itch.io/protocols-for-exploring-the-unknown">A Protocol for the Unknown — Free PDF &amp; EPUB in 6 Languages</a><span>itch.io, first seen December 28, 2026</span></li>
           </ul>
@@ -565,7 +558,7 @@
         <div class="split-text">
           <h2 id="data-heading">Take the data and check it</h2>
           <p>Please credit &ldquo;The Protocol Census&rdquo; and link to this page.</p>
-          <p class="note">The census counts base games. It leaves out DLC, demos, bundles, soundtracks and apps that aren&rsquo;t games. <a href="methodology.html">Full methodology</a></p>
+          <p class="note">We only count base games, so DLC, demos, bundles, soundtracks and apps that aren&rsquo;t games are left out. <a href="methodology.html">Full methodology</a></p>
         </div>
         <div>
           <h3 class="chart-title">The AI research</h3>

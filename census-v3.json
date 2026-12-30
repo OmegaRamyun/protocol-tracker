@@ -4,14 +4,14 @@
   "date": "2026-12-29",
   "title": "Census Protocol 3: Disclosed Is the Floor",
   "canonical_url": "https://omegaramyun.github.io/protocol-tracker/v3.html",
-  "summary": "2,193 games with Protocol in the title. V1 1,076; V2 2,184 after a recount added 1,118 (1,113 on itch.io, 5 on Steam); V3 adds disclosure floors, detector scores, estimates by eye, and an estimate band judged by eye.",
+  "summary": "2,193 games with Protocol in the title. V1 1,076; V2 2,184 after a recount added 1,118 (1,113 on itch.io, 5 on Steam); V3 adds disclosure floors, detector scores, estimates by eye, and a Mesmer + hand judgement estimate.",
   "headline": {
     "census_total": 2193,
     "steam_disclosed_pct": 38.6,
     "itch_disclosed_pct": 36.2,
     "itch_estimated_machine_involved_pct": [
-      55,
-      65
+      51,
+      62
     ],
     "steam_disclosed_or_looks_machine_made_pct": 51.5
   },
@@ -103,10 +103,10 @@
       }
     },
     "estimate_band": {
-      "itch_basis": "judged by eye",
+      "itch_basis": "Mesmer scores and hand judgement, worked out from docs/per-game-rows.csv",
       "itch_machine_involved_pct": [
-        55,
-        65
+        51,
+        62
       ],
       "steam_disclosed_floor_pct": 38.6,
       "steam_disclosed_or_looks_machine_made_pct": 51.5
@@ -272,7 +272,7 @@
       "mesmer_image": "mesmertech/mesmer-ai-image-detector CC-BY-NC-SA GPU; itch 1354/1354, Steam 391/391; ~38% artwork FPR, comparative splits only"
     },
     "judging_protocol": "One person's estimate from cover+scores+link: looks machine-made / unsure / looks human-made. itch 280 borderline calibration sample (34 all-high,99 text-high/img-low,4 text-low/img-high,109 silent flagged,34 disclosed-reads-human), rates not extrapolated. Steam silent population 240, 239 estimated. Steam pre-2023 machine calls 0 (control); itch pre-2023 9 stand (covers replaceable).",
-    "estimate_band_construction": "Steam arithmetic: (151 disclosed+50 that look machine-made by eye)/390=51.5%, leaving out one game that was not given an estimate, unsure counted not-machine. itch 55-65% is judged by eye, not measured: disclosed 36.2% plus flagged silent/no-AI at judging-confirmed rates; range because sample borderline-selected.",
+    "estimate_band_construction": "Steam arithmetic: (151 disclosed+50 that look machine-made by eye)/390=51.5%, leaving out one game that was not given an estimate, unsure counted not-machine. itch 51-62%: the 559 that disclose, plus the other 984 grouped by declaration and by whether the Mesmer text and cover scores are 0.5 or more, below it or missing; each group's share that looks machine-made by eye is applied to the games in it nobody looked at, and a group nobody looked at adds nothing. 791/1,543=51% counting unsure as not machine-made, 951/1,543=62% counting unsure as machine-made. Looked-at games were not a random sample.",
     "reproducibility": "census.csv/json plus per-lane result files and judging queues retained; open instruments named; store pages editable so replication decays."
   },
   "caveats": [
@@ -295,14 +295,14 @@
     ],
     "poster_subjects": [
       "The count",
-      "The estimate band, judged by eye",
+      "The Mesmer + hand judgement estimate",
       "The copy cliff + judging",
       "The lady doth Protocol too much"
     ],
     "poster_presentation": "download links at the bottom of the front page, not inline",
     "poster_sizes_kb": [
       834,
-      389,
+      385,
       315,
       524
     ],
