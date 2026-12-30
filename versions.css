@@ -104,13 +104,10 @@
   inset-inline: 0 auto;
 }
 
+/* On a phone it takes its own line, so the menu always opens from the left edge. */
 @media (max-width: 640px) {
   .masthead > .versions {
-    margin-inline-end: 0;
-  }
-
-  .masthead > .versions ul {
-    inset-inline: auto 0;
+    flex: 0 0 100%;
   }
 }
 
