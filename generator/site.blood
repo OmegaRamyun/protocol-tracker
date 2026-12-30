@@ -226,13 +226,34 @@ pub fn declared_by_year(d: Data, set: str, year: str) -> (u64, u64) fails { Miss
     (yes, all)
 }
 
+pub struct StoreYears { all: u64, yes: u64, eye: u64 }
+
+// One store's rows for a span of release years: how many there are, declare AI, or don't and look machine-made to a person.
+pub fn store_years(t: Table, name: str, from: u64, to: u64) -> StoreYears fails { Missing } {
+    let store = t.column("store")?
+    let says = t.column("page_says")?
+    let eye = t.column("estimate_by_eye")?
+    let year = t.column("year")?
+    let out = StoreYears { all: 0, yes: 0, eye: 0 }
+    for r in t.rows {
+        let y = num(r[year])
+        if r[store] != name || y < from || y > to { continue }
+        out.all += 1
+        if r[says] == "declares AI" { out.yes += 1 } else if r[eye] == "looks machine-made" { out.eye += 1 }
+    }
+    move out
+}
+
 pub fn declared_rows(d: Data) -> str fails { Missing } {
     let out = ""
     for y in COHORTS {
-        let (sy, sa) = declared_by_year(d, "results7", y)?
-        let (iy, ia) = declared_by_year(d, "results6", y)?
-        let label = if y == "<=2021" { "To 2021" } else { y }
-        out.push("              <tr><th scope=\"row\">$label</th><td class=\"num\">${pct0(sy, sa)}%<span class=\"detail\">$sy of $sa</span></td><td class=\"num\">${pct0(iy, ia)}%<span class=\"detail\">$iy of $ia</span></td></tr>\n")
+        let old = y == "<=2021"
+        let from = if old { 1 } else { num(y) }
+        let to = if old { 2021 } else { num(y) }
+        let s = store_years(d.rows, "Steam", from, to)?
+        let i = store_years(d.rows, "itch.io", from, to)?
+        let label = if old { "To 2021" } else { y }
+        out.push("              <tr><th scope=\"row\">$label</th><td class=\"num\">${pct0(s.yes, s.all)}%<span class=\"detail\">${s.yes} of ${s.all}</span></td><td class=\"num\">${pct0(i.yes, i.all)}%<span class=\"detail\">${i.yes} of ${i.all}</span></td></tr>\n")
     }
     move out
 }
@@ -284,19 +305,23 @@ pub fn judged_rows(d: Data) -> str fails { Missing } {
     move out
 }
 
-pub struct RowsCheck { all: u64, yes: u64, looked: u64, eye: u64, low: f64, high: f64 }
+pub struct RowsCheck { all: u64, yes: u64, looked: u64, eye: u64, low: f64, high: f64, year: YearCheck }
+
+// The same sums for the games of one release year.
+pub struct YearCheck { all: u64, yes: u64, low: f64, high: f64 }
 
 // What the itch.io rows give if the games nobody looked at are like the ones somebody did.
 // Games are grouped by what the page says and by whether the text and cover score 0.5 or more.
 // Each group's share of "looks machine-made" is applied to the rest of that group; a group nobody looked at adds nothing.
 // low counts "unsure" as not machine-made, high counts it as machine-made.
-pub fn rows_check(t: Table) -> RowsCheck fails { Missing } {
+pub fn rows_check(t: Table, one_year: str) -> RowsCheck fails { Missing } {
     let store = t.column("store")?
     let says = t.column("page_says")?
     let text = t.column("mesmer_text_score")?
     let cover = t.column("mesmer_cover_score")?
     let eye = t.column("estimate_by_eye")?
-    let out = RowsCheck { all: 0, yes: 0, looked: 0, eye: 0, low: 0.0, high: 0.0 }
+    let year = t.column("year")?
+    let out = RowsCheck { all: 0, yes: 0, looked: 0, eye: 0, low: 0.0, high: 0.0, year: YearCheck { all: 0, yes: 0, low: 0.0, high: 0.0 } }
     let rest = [0u64; 18]
     let looked = [0u64; 18]
     let machine = [0u64; 18]
@@ -320,6 +345,18 @@ pub fn rows_check(t: Table) -> RowsCheck fails { Missing } {
         let each = rest[g].to_f64() / looked[g].to_f64()
         out.low += machine[g].to_f64() * each
         out.high += (machine[g] + unsure[g]).to_f64() * each
+    }
+    for r in t.rows {
+        if r[store] != "itch.io" || r[year] != one_year { continue }
+        out.year.all += 1
+        if r[says] == "declares AI" { out.year.yes += 1; out.year.low += 1.0; out.year.high += 1.0; continue }
+        if r[eye] == "looks machine-made" { out.year.low += 1.0; out.year.high += 1.0; continue }
+        if r[eye] == "unsure" { out.year.high += 1.0; continue }
+        if !r[eye].is_empty() { continue }
+        let g = (if r[says] == "declares No AI" { 0 } else { 9 }) + band(r[text]) * 3 + band(r[cover])
+        if looked[g] == 0 { continue }
+        out.year.low += machine[g].to_f64() / looked[g].to_f64()
+        out.year.high += (machine[g] + unsure[g]).to_f64() / looked[g].to_f64()
     }
     move out
 }
@@ -431,7 +468,7 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "census.year", "${c.year}")
     put(mut vars, "dated", thousands(recent + before))
     put(mut vars, "surge", thousands(recent))
-    put(mut vars, "surge.share", pct0(recent, recent + before))
+    put(mut vars, "surge.share", pct1(recent, recent + before))
     // Two years read as "2025 or 2026"; from 2027 on it becomes "2025 or later".
     let two = c.year == surge + 1
     put(mut vars, "surge.or", if two { "$surge or ${c.year}" } else { "$surge or later" })
@@ -454,6 +491,17 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "added", thousands(c.added_since(last)))
     put(mut vars, "added.word", number_word(c.added_since(last)))
     put(mut vars, "added.version", "${n_at(d.versions, "versions > 1 > number")?}")
+    // The flood: the eleven years from 2010 against the latest full year of the AI audit.
+    let peak = n_at(d.stats, "ai_year")?
+    let peak_n = c.dated(peak, peak)
+    let days = if c.year == peak { day_of_year(c.date) } else { 365 }
+    put(mut vars, "flood.old", thousands(c.dated(2010, 2020)))
+    put(mut vars, "flood.now", thousands(peak_n))
+    put(mut vars, "flood.pace", number_word((peak_n + days / 2) / days))
+    let earlier = c.dated(0, peak - 1)
+    put(mut vars, "flood.more", if peak_n > earlier { "That&rsquo;s more than every earlier year put together (${thousands(earlier)})." } else { "Every earlier year put together had ${thousands(earlier)}." })
+    put(mut vars, "rate.before", fixed(f_at(d.stats, "itch_page_rate > per_10000 > 2024")?, 1))
+    put(mut vars, "rate.now", fixed(f_at(d.stats, "itch_page_rate > per_10000 > 2026")?, 1))
     put(mut vars, "history", growth_rows(d)?)
     put(mut vars, "rates", rate_bars(d)?)
 
@@ -537,7 +585,8 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "itch.high", "$high")
     put(mut vars, "steam.ovals", "${marks(s_yes, "")}${marks(s_eye, "is-form")}${marks(s_unsure + s_human, "is-empty")}")
     let looked = n_at(d.judge, "itch_queue_rows")? - own
-    let check = rows_check(d.rows)?
+    let ai_year = n_at(d.stats, "ai_year")?
+    let check = rows_check(d.rows, "$ai_year")?
     if check.all != i_all || check.yes != i_yes || check.looked != looked || check.eye != i_eye {
         fail Missing { what: "match between docs/per-game-rows.csv and the published itch.io totals" }
     }
@@ -549,18 +598,7 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     put(mut vars, "itch.rest", thousands(i_all - i_yes))
     put(mut vars, "rows.all", thousands(d.rows.rows.len()))
     put(mut vars, "itch.looked", "$looked")
-    let estimate = "Mesmer + Hand Judgement Estimate"
-    put(mut vars, "steam.bars", bars([
-        Bar { label: "Disclosed", detail: "$s_yes of $s_all", value: s_yes.to_f64() * 100.0 / s_all.to_f64(), text: "${pct1(s_yes, s_all)}%", tone: "is-pen" },
-        Bar { label: estimate.clone(), detail: "${s_yes + s_eye} of $s_known", value: (s_yes + s_eye).to_f64() * 100.0 / s_known.to_f64(), text: "${pct1(s_yes + s_eye, s_known)}%", tone: "is-form" },
-    ].to_vec()))
-    put(mut vars, "itch.bars", bars([
-        Bar { label: "Disclosed", detail: "$i_yes of ${thousands(i_all)}", value: i_yes.to_f64() * 100.0 / i_all.to_f64(), text: "${pct1(i_yes, i_all)}%", tone: "is-pen" },
-        Bar { label: estimate, detail: "${fixed(check.low, 0)} to ${fixed(check.high, 0)} of ${thousands(i_all)}", value: low.to_f64(), upto: high.to_f64(), text: "$low&ndash;$high%", tone: "is-form" },
-    ].to_vec()))
-
     // The latest year the AI audit covers, against all of Steam
-    let ai_year = n_at(d.stats, "ai_year")?
     put(mut vars, "ai.year", "$ai_year")
     let (y_yes, y_all) = declared_by_year(d, "results7", "$ai_year")?
     let y_pct = pct1(y_yes, y_all)
@@ -594,10 +632,50 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     let y_share = y_yes.to_f64() * 100.0 / y_all.to_f64()
     put(mut vars, "ai.times.low", fixed(y_share / f_at(ytd, "percent")?, 2))
     put(mut vars, "ai.times.high", fixed(y_share / f_at(d.stats, "ai_benchmarks > 2 > percent")?, 2))
+    put(mut vars, "ai.times", fixed(y_share / f_at(ytd, "percent")?, 1))
+    put(mut vars, "ai.all", fixed(f_at(ytd, "percent")?, 1))
+    put(mut vars, "ai.all.when", text_at(ytd, "period")?)
+    put(mut vars, "ai.all.source", source_link(ytd)?)
+    put(mut vars, "ai.month", text_at(month, "period")?)
+    put(mut vars, "ai.month.pct", fixed(f_at(month, "percent")?, 1))
+    let sy = store_years(d.rows, "Steam", ai_year, ai_year)?
+    let iy = check.year
+    if sy.yes != y_yes || sy.all != y_all || "${iy.yes}/${iy.all}" != i26 {
+        fail Missing { what: "match between docs/per-game-rows.csv and the published $ai_year totals" }
+    }
+    let y_low = fixed(iy.low * 100.0 / iy.all.to_f64(), 0)
+    let y_high = fixed(iy.high * 100.0 / iy.all.to_f64(), 0)
+    let said = "statistics > estimate_band > latest_year"
+    if pct1(sy.yes + sy.eye, sy.all) != fixed(f_at(d.v3, "$said > steam_pct")?, 1) || y_low != "${n_at(d.v3, "$said > itch_pct > 0")?}" || y_high != "${n_at(d.v3, "$said > itch_pct > 1")?}" {
+        fail Missing { what: "match between the $ai_year estimates and docs/per-game-rows.csv" }
+    }
+    put(mut vars, "steam.year.silent", "${sy.all - sy.yes}")
+    put(mut vars, "steam.year.eye", "${sy.eye}")
+    put(mut vars, "steam.year.total", "${sy.yes + sy.eye}")
+    put(mut vars, "steam.year.pct", pct1(sy.yes + sy.eye, sy.all))
+    put(mut vars, "itch.year.low", y_low.clone())
+    put(mut vars, "itch.year.high", y_high.clone())
+    put(mut vars, "itch.year.low.n", fixed(iy.low, 0))
+    put(mut vars, "itch.year.high.n", fixed(iy.high, 0))
+    let pre = store_years(d.rows, "Steam", 1, 2022)?
+    put(mut vars, "steam.pre", "${pre.all}")
+    let pre_itch = store_years(d.rows, "itch.io", 1, 2022)?
+    put(mut vars, "itch.pre.pct", pct1(pre_itch.yes, pre_itch.all))
+    if pre.yes + pre.eye > 0 { fail Missing { what: "clean record for Steam games from before 2023, which the front page claims" } }
+    let estimate = "Mesmer + Hand Judgement Estimate"
+    put(mut vars, "steam.bars", bars([
+        Bar { label: "All of Steam, disclosed", detail: text_at(ytd, "period")?, value: f_at(ytd, "percent")?, text: "${fixed(f_at(ytd, "percent")?, 1)}%" },
+        Bar { label: "Protocol, disclosed", detail: "$y_yes of $y_all", value: y_share, text: "${pct1(y_yes, y_all)}%", tone: "is-pen" },
+        Bar { label: "Protocol, $estimate", detail: "${sy.yes + sy.eye} of $y_all", value: (sy.yes + sy.eye).to_f64() * 100.0 / y_all.to_f64(), text: "${pct1(sy.yes + sy.eye, y_all)}%", tone: "is-form" },
+    ].to_vec()))
+    put(mut vars, "itch.bars", bars([
+        Bar { label: "Disclosed", detail: "${iy.yes} of ${iy.all}", value: iy.yes.to_f64() * 100.0 / iy.all.to_f64(), text: "${pct1(iy.yes, iy.all)}%", tone: "is-pen" },
+        Bar { label: estimate, detail: "${fixed(iy.low, 0)} to ${fixed(iy.high, 0)} of ${iy.all}", value: num(y_low).to_f64(), upto: num(y_high).to_f64(), text: "$y_low&ndash;$y_high%", tone: "is-form" },
+    ].to_vec()))
     put(mut vars, "ai.byyear", declared_rows(d)?)
-    for y in ["2024", "2025", "2026"] {
-        let (yes, all) = declared_by_year(d, "results6", y)?
-        put(mut vars, "without.$y", "${all - yes}")
+    for y in 2024..=2026u64 {
+        let n = store_years(d.rows, "itch.io", y, y)?
+        put(mut vars, "without.$y", "${n.all - n.yes}")
     }
 
     // Detectors and judging
@@ -608,6 +686,12 @@ pub fn figures(d: Data) -> Map<str, str> fails { Missing } {
     protest.push(score_bar(d, "Says nothing", "silent", "")?)
     put(mut vars, "protest.bars", bars(protest))
     put(mut vars, "protest.years", protest_rows(d)?)
+    for y in ["2024", "2026"] {
+        for state in ["disclosed", "no-ai-declared"] {
+            put(mut vars, "protest.$y.$state", fixed(f_at(d.det, "results5 > by_cohort_state > $y/$state > median")?, 3))
+        }
+    }
+    put(mut vars, "protest.2024.n", "${n_at(d.det, "results5 > by_cohort_state > 2024/no-ai-declared > n")?}")
     let old: u64 = 0
     for y in ["<=2021", "2022", "2023", "2024"] { old += n_at(d.det, "results5 > by_cohort_state > $y/not-disclosed > n")? }
     put(mut vars, "protest.old", "$old")

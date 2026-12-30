@@ -109,7 +109,18 @@
         62
       ],
       "steam_disclosed_floor_pct": 38.6,
-      "steam_disclosed_or_looks_machine_made_pct": 51.5
+      "steam_disclosed_or_looks_machine_made_pct": 51.5,
+      "latest_year": {
+        "year": 2026,
+        "steam_disclosed_pct": 57.0,
+        "steam_pct": 72.7,
+        "itch_disclosed_pct": 49.1,
+        "itch_pct": [
+          64,
+          74
+        ],
+        "all_of_steam_disclosed_pct": 40.1
+      }
     },
     "caveats": [
       "Scores and estimates by eye are evidence, not verdicts",
@@ -272,7 +283,7 @@
       "mesmer_image": "mesmertech/mesmer-ai-image-detector CC-BY-NC-SA GPU; itch 1354/1354, Steam 391/391; ~38% artwork FPR, comparative splits only"
     },
     "judging_protocol": "One person's estimate from cover+scores+link: looks machine-made / unsure / looks human-made. itch 280 borderline calibration sample (34 all-high,99 text-high/img-low,4 text-low/img-high,109 silent flagged,34 disclosed-reads-human), rates not extrapolated. Steam silent population 240, 239 estimated. Steam pre-2023 machine calls 0 (control); itch pre-2023 9 stand (covers replaceable).",
-    "estimate_band_construction": "Steam arithmetic: (151 disclosed+50 that look machine-made by eye)/390=51.5%, leaving out one game that was not given an estimate, unsure counted not-machine. itch 51-62%: the 559 that disclose, plus the other 984 grouped by declaration and by whether the Mesmer text and cover scores are 0.5 or more, below it or missing; each group's share that looks machine-made by eye is applied to the games in it nobody looked at, and a group nobody looked at adds nothing. 791/1,543=51% counting unsure as not machine-made, 951/1,543=62% counting unsure as machine-made. Looked-at games were not a random sample.",
+    "estimate_band_construction": "Steam arithmetic: (151 disclosed+50 that look machine-made by eye)/390=51.5%, leaving out one game that was not given an estimate, unsure counted not-machine. itch 51-62%: the 559 that disclose, plus the other 984 grouped by declaration and by whether the Mesmer text and cover scores are 0.5 or more, below it or missing; each group's share that looks machine-made by eye is applied to the games in it nobody looked at, and a group nobody looked at adds nothing. 791/1,543=51% counting unsure as not machine-made, 951/1,543=62% counting unsure as machine-made. Looked-at games were not a random sample. The 2026 figures use the same groups and count only games from 2026: Steam (69+19)/121=72.7%, itch 548 to 634 of 858=64-74%.",
     "reproducibility": "census.csv/json plus per-lane result files and judging queues retained; open instruments named; store pages editable so replication decays."
   },
   "caveats": [
@@ -302,7 +313,7 @@
     "poster_presentation": "download links at the bottom of the front page, not inline",
     "poster_sizes_kb": [
       834,
-      385,
+      384,
       315,
       524
     ],

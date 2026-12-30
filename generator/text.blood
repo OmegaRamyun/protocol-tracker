@@ -96,6 +96,17 @@ pub fn month_day(iso: str) -> str {
     "${month_name(num(iso[5..7]))} ${num(iso[8..10])}"
 }
 
+// "2026-12-28" -> 362
+pub fn day_of_year(iso: str) -> u64 {
+    if iso.len() < 10 { return 365 }
+    let year = num(iso[0..4])
+    let month = num(iso[5..7])
+    let days = [0u64, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334]
+    let leap = year % 4 == 0 && (year % 100 != 0 || year % 400 == 0)
+    if month < 1 || month > 12 { return 365 }
+    days[month - 1] + num(iso[8..10]) + (if leap && month > 2 { 1 } else { 0 })
+}
+
 // "2026-12-28" -> "December 28, 2026"
 pub fn long_date(iso: str) -> str {
     if iso.len() < 10 { return iso.clone() }
