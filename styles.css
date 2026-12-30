@@ -55,7 +55,7 @@
     box-sizing: border-box;
   }
 
-  body, h1, h2, h3, p, ul, ol, figure, blockquote, dl, dd, fieldset {
+  body, h1, h2, h3, h4, p, ul, ol, figure, blockquote, dl, dd, fieldset {
     margin: 0;
   }
 
@@ -120,7 +120,7 @@
     overflow-wrap: break-word;
   }
 
-  h1, h2, h3 {
+  h1, h2, h3, h4 {
     font-family: var(--wide);
     text-wrap: balance;
   }
@@ -504,6 +504,43 @@
   .namer-answer {
     min-block-size: 1.55em;
     margin-block-start: 0.5rem;
+  }
+
+  /* The line each chapter turns on */
+  .beat {
+    margin-block-start: 0.75rem;
+    color: var(--pen);
+    font-family: var(--wide);
+    font-size: clamp(1.5rem, 1.05rem + 2.1vw, 2.75rem);
+    font-stretch: 120%;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  .intro {
+    max-inline-size: 58ch;
+    margin-block-start: 1rem;
+    font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  }
+
+  .turn {
+    margin-block-start: clamp(2.75rem, 5vw, 4rem);
+  }
+
+  .section > h2 + .split,
+  .section > .beat + .split {
+    margin-block-start: 1.75rem;
+  }
+
+  .namesakes + .more {
+    margin-block-start: 1.75rem;
+    max-inline-size: 45rem;
+  }
+
+  #stores {
+    margin-block-start: clamp(2.75rem, 5vw, 4rem);
   }
 
   .parting {
