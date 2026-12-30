@@ -16,7 +16,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
           {{text.year}}
           <p>Medians for each year and declaration together. Older silent games pull the overall &ldquo;nothing declared&rdquo; score down.</p>
           {{text.cross}}
-          <p>Given one game that declares AI and one that doesn&rsquo;t, the score puts them in the right order {{v3: itch_copy_by_declaration > auc_disclosed_vs_rest | pct}} of the time. Against &ldquo;No AI&rdquo; games alone it&rsquo;s {{v3: itch_copy_by_declaration > auc_disclosed_vs_no_ai | pct}}. A coin toss would get 50%.</p>
+          <p>Given one game that declares AI and one that doesn&rsquo;t, the score puts them in the right order {{v3: itch_copy_by_declaration > auc_disclosed_vs_rest | pct}} of the time. Against &ldquo;No AI&rdquo; games alone it&rsquo;s {{v3: itch_copy_by_declaration > auc_disclosed_vs_no_ai | pct}}. Guessing would get 50%.</p>
         </div>
       </div>
     </section>
@@ -61,7 +61,7 @@ description: Every result behind version 3 of the Protocol Census: text and cove
           {{steam.year}}
           <p>Medians for each year and declaration together:</p>
           {{steam.cross}}
-          <p>It orders a pair correctly {{v3: statistics > covers_steam > mesmer_image > auc | pct}} of the time. The second detector, RAIW, manages {{v3: statistics > covers_steam > raiw > auc | pct}}. It flagged {{v3: statistics > covers_steam > raiw > detected > disclosed}} of the images that declare AI and {{v3: statistics > covers_steam > raiw > detected > silent}} of the rest.</p>
+          <p>It orders a pair correctly {{v3: statistics > covers_steam > mesmer_image > auc | pct}} of the time. The second detector, RAIW, gets {{v3: statistics > covers_steam > raiw > auc | pct}}. It flagged {{v3: statistics > covers_steam > raiw > detected > disclosed}} of the images that declare AI and {{v3: statistics > covers_steam > raiw > detected > silent}} of the rest.</p>
         </div>
       </div>
     </section>

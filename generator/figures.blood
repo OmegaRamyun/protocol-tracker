@@ -238,7 +238,7 @@ pub fn risers(t: Table, n: u64) -> str fails { Missing } {
     for i in 0..std.num.min(n, t.rows.len()) {
         let r = t.rows[i]
         let lead = if r[word] == "protocol" { " class=\"is-lead\"" } else { "" }
-        out.push("              <tr$lead><th scope=\"row\">${title_case(r[word])}</th><td class=\"num\">${fixed(std.num.parse_f64(r[was]) ?? 0.0, 1)}</td><td class=\"num\">${fixed(std.num.parse_f64(r[now]) ?? 0.0, 0)}</td><td class=\"num\">${fixed(std.num.parse_f64(r[times]) ?? 0.0, 1)}&times;</td></tr>\n")
+        out.push("              <tr$lead><th scope=\"row\">${title_case(r[word])}</th><td class=\"num\">${fixed(std.num.parse_f64(r[was]) ?? 0.0, 1)}</td><td class=\"num\">${fixed(std.num.parse_f64(r[now]) ?? 0.0, 1)}</td><td class=\"num\">${fixed(std.num.parse_f64(r[times]) ?? 0.0, 1)}&times;</td></tr>\n")
     }
     move out
 }

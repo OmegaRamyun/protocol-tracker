@@ -229,7 +229,7 @@ pub fn cliff_rows(d: Data) -> str fails { Missing } {
         let s = f_at(d.v3, "cohort_cliff_median_p_flag > steam > $key > median")?
         let i = f_at(d.v3, "cohort_cliff_median_p_flag > itch > $key > median")?
         let label = if y == "<=2021" { "To 2021" } else { y }
-        out.push("              <tr><th scope=\"row\">$label</th><td>${bar_mark(s, 1.0, 0.0, "is-pen")}${bar_mark(i, 1.0, 0.0, "")}</td><td class=\"num\">${fixed(s, 2)}</td><td class=\"num\">${fixed(i, 2)}</td></tr>\n")
+        out.push("              <tr><th scope=\"row\">$label</th><td>${bar_mark(s, 1.0, 0.0, "is-pen")}${bar_mark(i, 1.0, 0.0, "")}</td><td class=\"num\">${fixed(s, 3)}</td><td class=\"num\">${fixed(i, 3)}</td></tr>\n")
     }
     move out
 }
@@ -241,7 +241,7 @@ pub fn protest_rows(d: Data) -> str fails { Missing } {
         out.push("              <tr><th scope=\"row\">$y</th>")
         for state in ["disclosed", "no-ai-declared", "not-disclosed"] {
             let v = at(d.det, "results5 > by_cohort_state > $y/$state")?
-            out.push("<td class=\"num\">${fixed(f_at(v, "median")?, 2)}<span class=\"detail\">${n_at(v, "n")?} games</span></td>")
+            out.push("<td class=\"num\">${fixed(f_at(v, "median")?, 3)}<span class=\"detail\">${n_at(v, "n")?} games</span></td>")
         }
         out.push("</tr>\n")
     }

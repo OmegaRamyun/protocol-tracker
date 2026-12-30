@@ -83,12 +83,12 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
             <dt>Text: Mesmer 9B</dt>
             <dd>It read the first 1,023 tokens of every English description of 50 words or more: 1,188 on itch.io and 391 on Steam. The score adds up its odds for &ldquo;AI&rdquo; and &ldquo;AI, then edited&rdquo;. On known samples its median was 0.041 for 15 written by people and 0.999 for 2 written by AI.</dd>
             <dt>Covers: Mesmer image</dt>
-            <dd>It scored all 1,354 itch.io covers and all 391 Steam ones. It is documented to flag about 38% of human paintings, and covers are paintings of a sort, so only the gaps between groups are reported.</dd>
+            <dd>It scored all 1,354 itch.io covers and all 391 Steam ones. It is documented to flag about 38% of human paintings, and many covers look like paintings, so only the gaps between groups are reported.</dd>
             <dt>Covers: RAIW</dt>
             <dd>A stricter detector that says nothing about most artwork. It could use 1,266 of the 1,354 itch.io covers; the other 88 were too small and have no score. Steam&rsquo;s images had to be enlarged to twice their size for it.</dd>
           </dl>
           <p>Games from before AI tools are the check on all three. For 2021 and earlier, the typical description scored 0.022 on itch.io and 0.121 on Steam, the typical cover scored 0.015, and RAIW flagged 5.6%.</p>
-          <p>There are limits. Descriptions and covers can be changed after release, so a game&rsquo;s year may not be the year of its text or art. Text detectors are known to misread people who write English as a second language. And AI text can be reworded to slip past them, so a low score doesn&rsquo;t prove a person wrote it.</p>
+          <p>There are limits. Descriptions and covers can be changed after release, so a game&rsquo;s year may not be the year of its text or art. Text detectors are known to misread people who write English as a second language. And AI text can be reworded to avoid them, so a low score doesn&rsquo;t prove a person wrote it.</p>
           <p>The <a href="research.html">research tables</a> have every score by year and by what the page declares.</p>
         </div>
       </div>
@@ -110,7 +110,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
       <div class="split">
         <h2 id="estimates-h">How the estimates were built</h2>
         <div class="answer">
-          <p>Steam is plain arithmetic: {{steam.yes}} games that declare AI plus {{steam.eye}} judged machine-made is {{steam.eye.total}} of {{steam.all}}, or {{steam.eye.pct}}%. The {{judge: steam_silent > unsure}} unsure ones count as not machine-made.</p>
+          <p>The Steam figure is a sum. The {{steam.yes}} games that declare AI and the {{steam.eye}} judged machine-made make {{steam.eye.total}} of {{steam.all}}, or {{steam.eye.pct}}%. The {{judge: steam_silent > unsure}} unsure ones count as not machine-made.</p>
           <p>The same sum for itch.io gives {{itch.yes}} plus {{itch.eye}}, or {{itch.eye.total}} of {{itch.all}} ({{itch.eye.pct}}%). It runs low, because only {{itch.looked}} of the games that don&rsquo;t declare AI were looked at.</p>
           <p>The {{itch.low}}% to {{itch.high}}% figure for itch.io is a judgement, not a measurement. It starts from the games that declare AI and adds the ones with machine-looking text or covers, at about the rates the judging confirmed: 32 of 34 where every detector agreed, and 74 of 109 for flagged games that say nothing. It&rsquo;s a range because the judged games weren&rsquo;t a random sample.</p>
         </div>
@@ -142,7 +142,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
           <ul>
             <li>Steam: every page was read again. Most of these games turned out to be listed as &ldquo;Coming soon&rdquo; or &ldquo;To be announced,&rdquo; so they are counted as not out yet.</li>
             <li>Google Play: 18 years come from the release date on the app&rsquo;s own page. The year for <cite>Core Protocol:Tetri-Defense</cite> comes from IndieTower, an app tracker. <cite>Conflict Protocol TCG</cite> is still in open testing, so it is counted as not out yet.</li>
-            <li>itch.io: 113 years were worked out from the site&rsquo;s own list of pages, which runs in the order the pages were made. Christmas games pile up in it once a year, which shows where each New Year falls. On games whose year was already known, this gave 168 answers and 166 were right. Both misses were pages made in late 2025 for games released in 2026. These years are marked in the <a href="census.csv">census file</a>.</li>
+            <li>itch.io: 113 years were worked out from the site&rsquo;s own list of pages, which runs in the order the pages were made. Christmas games cluster in it once a year, which shows where each New Year falls. On games whose year was already known, this gave 168 answers and 166 were right. Both misses were pages made in late 2025 for games released in 2026. These years are marked in the <a href="census.csv">census file</a>.</li>
           </ul>
           <p>The recount added 9 more games with no year. Most of the {{unknown}} without one are itch.io games whose title matches several pages, or none, or whose page was made too close to New Year to call.</p>
         </div>
@@ -187,7 +187,7 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
             </tbody>
           </table>
           <p>The share since 2025 is higher for Protocol than for either group, by more than chance would explain (Fisher&rsquo;s exact test, p &lt; 0.001 for both). It is no higher than for &ldquo;Directive&rdquo; alone, which has far fewer games. The <a href="{{root}}similar-words.csv">full table</a> has every word by year.</p>
-          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly: it shows 108 Protocol games for 2026, against 124 in version 2 of the census.</p>
+          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly. It shows 108 Protocol games for 2026, against 124 in version 2 of the census.</p>
         </div>
       </div>
     </section>
@@ -195,11 +195,11 @@ description: How the {{total}}-game Protocol Census was built, how AI disclosure
       <div class="split">
         <h2 id="itch-words-h">How words on itch.io were counted</h2>
         <div class="answer">
-          <p>itch.io publishes a list of its pages for search engines. On December 21, 2026 it held 2.55 million, in the order they were made. The list has no dates, but Christmas pages pile up in it once a year, which shows where each New Year falls.</p>
+          <p>itch.io publishes a list of its pages for search engines. On December 21, 2026 it held 2.55 million, in the order they were made. The list has no dates, but Christmas pages cluster in it once a year, which shows where each New Year falls.</p>
           <p>For each word, this counts the accounts that used it in a page address, then divides by all accounts that made a page in the same period. Counting accounts instead of pages stops one busy publisher from swaying the result. The periods are 2019 to 2024 (508,095 accounts) and 2025 to 2026 (526,151).</p>
           <p>The first version, on December 21, covered only the words chosen for the Steam count. The 95% intervals for the rise are 4.4 to 5.7 times for Protocol, 4.1 to 5.2 for Signal and 5.0 to 6.2 for Cozy, so the order of the three could be chance.</p>
-          <p>The second, on December 22, covers every word that at least 100 accounts used in the first period: 3,025 of them. A word is three or more letters from A to Z between hyphens, with a plural &ldquo;s&rdquo; folded in. Those rules were set before the results were seen. Protocol came 6th with a rise of 5.0 times, and the median word came in at 0.87. Redrawing every count at random 4,000 times put Protocol between 3rd and 12th in 95% of them.</p>
-          <p>The result doesn&rsquo;t hang on those rules. Protocol is 10th of 5,071 words if 50 accounts are enough, 4th of 1,724 if it takes 200, and 12th of 3,025 if pages are counted instead of accounts. It is less striking within the surge: from 2025 to 2026 alone, it ranks 650th.</p>
+          <p>The second, on December 22, covers every word that at least 100 accounts used in the first period: 3,025 of them. A word is three or more letters from A to Z between hyphens, with a plural &ldquo;s&rdquo; folded in. Those rules were set before the results were seen. Protocol came 6th with a rise of 5.0 times, and the median word was at 0.87 times. Redrawing every count at random 4,000 times put Protocol between 3rd and 12th in 95% of them.</p>
+          <p>The result doesn&rsquo;t depend on those rules. Protocol is 10th of 5,071 words if 50 accounts are enough, 4th of 1,724 if it takes 200, and 12th of 3,025 if pages are counted instead of accounts. It is less striking within the surge: from 2025 to 2026 alone, it ranks 650th.</p>
           <p>The list leaves out deleted and hidden pages. It includes asset packs, tools and other things that aren&rsquo;t games, so it can&rsquo;t be compared with the census count. The tables are <a href="{{root}}itch-words.csv">itch-words.csv</a> and <a href="{{root}}itch-all-words.csv">itch-all-words.csv</a>.</p>
         </div>
       </div>
