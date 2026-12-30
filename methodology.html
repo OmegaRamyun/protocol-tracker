@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="1152">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=b28c44fc">
+<link rel="stylesheet" href="styles.css?v=494e51f2">
 <link rel="stylesheet" href="versions.css?v=f6b3aec7">
 </head>
 <body>
@@ -27,7 +27,7 @@
 <div class="page">
   <header class="masthead">
     <a class="brand" href="index.html"><svg viewBox="0 0 64 44" width="35" height="24" aria-hidden="true"><ellipse cx="32" cy="22" rx="32" ry="22" fill="#1f37d0"/><path transform="translate(7.5 14.4) scale(.288)" d="M85 18 C78 8 62 2 44 5 C26 8 10 18 4 34 C18 30 34 31 50 37 C66 43 79 40 85 32 C91 40 104 43 120 37 C136 31 152 30 166 34 C160 18 144 8 126 5 C108 2 92 8 85 18 Z" fill="#fff"/></svg>The Protocol Census</a>
-    <details class="versions"><summary>Version 3</summary><ul><li><a href="index.html" aria-current="true"><strong>Version 3: Disclosed is the floor</strong><span>Current, 2,193 games, December 29, 2026</span></a></li><li><a href="v2/index.html"><strong>Version 2: The recount</strong><span>Archived, 2,184 games, December 22, 2026</span></a></li><li><a href="v1/index.html"><strong>Version 1: The first count</strong><span>Archived, 1,076 games, December 15, 2026</span></a></li></ul></details><script>addEventListener('click',e=>{for(const d of document.querySelectorAll('.versions[open]'))if(!d.contains(e.target))d.open=false});addEventListener('keydown',e=>{if(e.key==='Escape')for(const d of document.querySelectorAll('.versions[open]')){d.open=false;d.firstChild.focus()}})</script>
+    <details class="versions"><summary>Version 3</summary><ul><li><a href="index.html" aria-current="true"><strong>Version 3: Disclosed is the floor</strong><span>Current, 2,193 games, December 28, 2026</span></a></li><li><a href="v2/index.html"><strong>Version 2: The recount</strong><span>Archived, 2,184 games, December 22, 2026</span></a></li><li><a href="v1/index.html"><strong>Version 1: The first count</strong><span>Archived, 1,076 games, December 15, 2026</span></a></li></ul></details><script>addEventListener('click',e=>{for(const d of document.querySelectorAll('.versions[open]'))if(!d.contains(e.target))d.open=false});addEventListener('keydown',e=>{if(e.key==='Escape')for(const d of document.querySelectorAll('.versions[open]')){d.open=false;d.firstChild.focus()}})</script>
     <nav class="primary-nav" aria-label="Primary">
       <ul>
         <li><a href="index.html#ai">AI</a></li>
@@ -42,7 +42,7 @@
   <main id="main">
     <header class="doc-head">
       <h1 id="main-heading" tabindex="-1">Methodology</h1>
-      <p class="lede">This is how we built the 2,193-game census, in enough detail for you to check it. It covers version 3, from December 29, 2026.</p>
+      <p class="lede">This is how we built the 2,193-game census, in enough detail for you to check it. It covers version 3, counted on December 28, 2026.</p>
       <p>Every file is <a href="index.html#data">free to download</a>. The <a href="research.html">research tables</a> hold every detector score by group.</p>
     </header>
 
@@ -177,7 +177,7 @@
           </ul>
           <p>A page counts if itch.io files it as a game and the title has the word. That includes titles that run it together with another, like <cite>EchoProtocol</cite>.</p>
           <p>349 pages shared a title or a maker with a game already counted, and were compared by title, spelling, date, maker and description. 81 of them share a title with counted games whose maker was never recorded, so they can&rsquo;t be told apart. For each of those titles, only the difference between the number of pages and the number of games already counted was added, 42 in all. Eight more pages could go either way and were left out.</p>
-          <p>A game sold in several stores gets the earliest year. Years for pages without a date come from their place in the list, which agreed with the page&rsquo;s own date on all 160 pages that show one.</p>
+          <p>A game sold in several stores gets the earliest year. Years for pages without a date come from their place in the list, which agreed with the page&rsquo;s own date on all 160 of these pages that show one. We also tested it on games we already had, <a href="#years">described below</a>.</p>
           <p>We tested the sorting twice. Of 100 random games whose pages had been read, 99 held up and one was a demo, which was removed along with another found by checking the rest. On 40 pages with known answers (20 games and 20 other things), web search found 35 and was right about 34. The one it got wrong is a page filed under physical games that reads like a video game.</p>
           <p><a href="itch-recount.csv">itch-recount.csv</a> lists all 1,946 pages with the outcome and the reason.</p>
         </div>
@@ -236,7 +236,7 @@
             </tbody>
           </table>
           <p>The share since 2025 is higher for Protocol than for either group, by more than chance would explain (Fisher&rsquo;s exact test, p &lt; 0.001 for both). It is no higher than for &ldquo;Directive&rdquo; alone, which has far fewer games. The <a href="similar-words.csv">full table</a> has every word by year.</p>
-          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly. It shows 108 Protocol games for 2026, against 124 in version 2 of the census.</p>
+          <p>Steam search leaves out delisted and region-locked games, and games not yet released are not counted by year. So it won&rsquo;t match the census exactly. It shows 108 Protocol games for 2026, against 124 in the census.</p>
         </div>
       </div>
     </section>
@@ -244,7 +244,7 @@
       <div class="split">
         <h2 id="itch-words-h">How words on itch.io were counted</h2>
         <div class="answer">
-          <p>itch.io publishes a list of its pages for search engines. On December 21, 2026 it held 2.55 million, in the order they were made. The list has no dates, but Christmas pages cluster in it once a year, which shows where each New Year falls.</p>
+          <p>This uses the same page list as the recount, and finds each New Year in it <a href="#years">the same way</a>.</p>
           <p>For each word, this counts the accounts that used it in a page address, then divides by all accounts that made a page in the same period. Counting accounts instead of pages stops one busy publisher from swaying the result. The periods are 2019 to 2024 (508,095 accounts) and 2025 to 2026 (526,151).</p>
           <p>The first version, on December 21, covered only the words chosen for the Steam count. The 95% intervals for the rise are 4.4 to 5.7 times for Protocol, 4.1 to 5.2 for Signal and 5.0 to 6.2 for Cozy, so the order of the three could be chance.</p>
           <p>The second, on December 22, covers every word that at least 100 accounts used in the first period: 3,025 of them. A word is three or more letters from A to Z between hyphens, with a plural &ldquo;s&rdquo; folded in. Those rules were set before the results were seen. Protocol came 6th with a rise of 5.0 times, and the median word was at 0.87 times. Redrawing every count at random 4,000 times put Protocol between 3rd and 12th in 95% of them.</p>
