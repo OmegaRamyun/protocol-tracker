@@ -1,0 +1,16 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Tap check</title><style>body{margin:0;font:14px monospace}iframe{border:0;height:700px;display:block}</style><pre id="o"></pre><script>
+const o=document.getElementById('o'),wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function go(src,w){const f=document.createElement('iframe');f.style.width=w+'px';f.src=src;document.body.append(f);await new Promise(r=>f.onload=r);await wait(900);
+const d=f.contentDocument,W=f.contentWindow,t=await (await fetch(src.replace('index.html','titles.json'))).json(),by=new Map(t.groups);let ok=0,bad=[];
+for(const [year,rows] of by){const li=d.querySelector(`[data-year="${year}"]`)?.closest('.year');if(!li)continue;const ov=li.querySelector('.ovals');const s=W.getComputedStyle(ov),px=parseFloat(s.letterSpacing),py=parseFloat(s.lineHeight);
+for(const k of [0,rows.length>>1,rows.length-1]){
+ // where the browser really put letter k
+ let n=k,node=null;for(const b of ov.children){const x=b.firstChild;if(n<x.length){node=x;break}n-=x.length}
+ const r=d.createRange();r.setStart(node,n);r.setEnd(node,n+1);const q=r.getBoundingClientRect();
+ ov.dispatchEvent(new W.PointerEvent('pointermove',{bubbles:true,clientX:q.left+px/2,clientY:q.top+q.height/2}));await wait(15);
+ const got=d.querySelector('.tip strong')?.textContent,sp=d.querySelector('.spot').getBoundingClientRect();
+ const near=Math.abs(sp.left-q.left)<1&&Math.abs(sp.top+py/2-(q.top+q.height/2))<1.5;
+ if(got===rows[k][0]&&near)ok++;else bad.push([year,k,got,rows[k][0],near])}}
+o.textContent+=`${src} ${w}: ${ok} right, ${bad.length} wrong ${JSON.stringify(bad.slice(0,4))}\n`}
+(async()=>{for(const s of ['index.html','v2/index.html'])for(const w of [390,900,1240])await go(s,w);o.textContent+='DONE'})()
+</script>
