@@ -934,6 +934,10 @@
     margin-block-start: 2rem;
   }
 
+  .table + .note {
+    margin-block-start: 0.75rem;
+  }
+
   .legend + .chart-title,
   .legend + .table {
     margin-block-start: 1rem;
