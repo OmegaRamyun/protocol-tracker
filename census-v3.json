@@ -1,0 +1,317 @@
+{
+  "schema": "protocol-census-v3",
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "title": "Census Protocol 3: Disclosed Is the Floor",
+  "canonical_url": "https://omegaramyun.github.io/protocol-tracker/v3.html",
+  "summary": "2,193 games with Protocol in the title. V1 1,076; V2 2,184 after itch recount found 1,118 missed; V3 adds disclosure floors, detector evidence, manual judging, and estimate bands.",
+  "headline": {
+    "census_total": 2193,
+    "steam_disclosed_pct": 38.6,
+    "itch_disclosed_pct": 36.2,
+    "itch_estimated_machine_involved_pct": [
+      55,
+      65
+    ],
+    "steam_floor_plus_judged_machine_pct": 51.7
+  },
+  "statistics": {
+    "census": {
+      "total": 2193,
+      "v2_total": 2184,
+      "v1_total": 1076,
+      "itch_recount_found": 1118,
+      "date": "2026-12-29"
+    },
+    "disclosure": {
+      "steam": {
+        "disclosed": 151,
+        "total": 391,
+        "pct": 38.6,
+        "cohort_2026_pct": 57.0,
+        "cohort_2026": "69/121"
+      },
+      "itch": {
+        "disclosed": 559,
+        "total": 1543,
+        "pct": 36.2,
+        "cohort_2026_pct": 49.1,
+        "cohort_2026": "421/858"
+      }
+    },
+    "copy_cliff_median": {
+      "steam": {
+        "le2021": 0.121,
+        "2024": 0.976,
+        "2026": 0.999
+      },
+      "itch": {
+        "le2021": 0.022,
+        "2024": 0.133,
+        "2025": 0.942,
+        "2026": 0.999
+      }
+    },
+    "protest_itch_copy_median": {
+      "disclosed": 0.999,
+      "no_ai_declared": 0.865,
+      "silent": 0.144,
+      "auc_disclosed_vs_rest": 0.736
+    },
+    "covers_itch": {
+      "raiw_auc": 0.678,
+      "mesmer_image_auc": 0.65,
+      "raiw_detected_pct": {
+        "disclosed": 18.4,
+        "no_ai": 8.3,
+        "silent": 8.6
+      }
+    },
+    "covers_steam": {
+      "mesmer_image": {
+        "disclosed_median": 0.3317,
+        "silent_median": 0.0242,
+        "auc": 0.7157,
+        "silent_ge_0.5_pct": 16.25
+      },
+      "raiw": {
+        "disclosed_median": 0.0613,
+        "silent_median": 0.0306,
+        "detected": {
+          "disclosed": "8/151",
+          "silent": "4/240"
+        },
+        "auc": 0.654
+      }
+    },
+    "manual_judging": {
+      "itch_borderline": {
+        "n": 280,
+        "machine": 169,
+        "unsure": 105,
+        "human": 6
+      },
+      "steam_silent_all": {
+        "n": 240,
+        "machine": 51,
+        "unsure": 189,
+        "human": 0,
+        "pre2023_machine_calls": 0
+      }
+    },
+    "estimate_band": {
+      "itch_machine_involved_pct": [
+        55,
+        65
+      ],
+      "steam_disclosed_floor_pct": 38.6,
+      "steam_floor_plus_judged_machine_pct": 51.7
+    },
+    "caveats": [
+      "Scores are evidence, not verdicts",
+      "Mesmer image ~38% artwork FPR",
+      "Store assets editable post-release",
+      "Denominators differ per lane",
+      "itch pre-2023 machine calls stand; Steam pre-2023 controls protected, 0 machine calls"
+    ]
+  },
+  "cohort_cliff_median_p_flag": {
+    "steam": {
+      "le2021": {
+        "median": 0.121,
+        "n": 14
+      },
+      "2022": {
+        "median": 0.05,
+        "n": 7
+      },
+      "2023": {
+        "median": 0.072,
+        "n": 8
+      },
+      "2024": {
+        "median": 0.976,
+        "n": 9
+      },
+      "2025": {
+        "median": 0.9995,
+        "n": 44
+      },
+      "2026": {
+        "median": 0.9993,
+        "n": 121
+      },
+      "unknown_year_n": 137,
+      "dated_2027_plus_n": 51
+    },
+    "itch": {
+      "le2021": {
+        "median": 0.022,
+        "n": 79
+      },
+      "2022": {
+        "median": 0.167,
+        "n": 26
+      },
+      "2023": {
+        "median": 0.099,
+        "n": 41
+      },
+      "2024": {
+        "median": 0.133,
+        "n": 73
+      },
+      "2025": {
+        "median": 0.942,
+        "n": 269
+      },
+      "2026": {
+        "median": 0.999,
+        "n": 668
+      }
+    }
+  },
+  "itch_copy_by_declaration": {
+    "n": 1188,
+    "disclosed": {
+      "n": 452,
+      "median": 0.999,
+      "mean": 0.896
+    },
+    "no_ai_declared": {
+      "n": 446,
+      "median": 0.865,
+      "mean": 0.566
+    },
+    "silent": {
+      "n": 290,
+      "median": 0.144,
+      "mean": 0.431
+    },
+    "auc_disclosed_vs_rest": 0.736,
+    "auc_disclosed_vs_no_ai": 0.713
+  },
+  "steam_copy": {
+    "disclosed_median": 0.9992,
+    "not_disclosed_median": 0.9966,
+    "auc": 0.616,
+    "note": "Saturated; copy does not separate on Steam from 2024 on."
+  },
+  "itch_covers_by_declaration": {
+    "disclosed": {
+      "raiw_median": 0.04,
+      "raiw_detected_pct": 18.4,
+      "raiw_n": 468,
+      "mesmer_median": 0.681,
+      "mesmer_ge_0.5_pct": 51.5,
+      "mesmer_n": 482
+    },
+    "no_ai_declared": {
+      "raiw_median": 0.015,
+      "raiw_detected_pct": 8.3,
+      "raiw_n": 471,
+      "mesmer_median": 0.045,
+      "mesmer_ge_0.5_pct": 21.0,
+      "mesmer_n": 504
+    },
+    "silent": {
+      "raiw_median": 0.016,
+      "raiw_detected_pct": 8.6,
+      "raiw_n": 327,
+      "mesmer_median": 0.043,
+      "mesmer_ge_0.5_pct": 20.7,
+      "mesmer_n": 368
+    },
+    "auc_disclosed_vs_no_ai": {
+      "raiw": 0.678,
+      "mesmer_image": 0.65
+    },
+    "raiw_provider_calls": {
+      "classified": 102,
+      "usable": 1266,
+      "openai_pct": 56.9,
+      "google_pct": 25.5
+    }
+  },
+  "manual_judging_detail": {
+    "itch_borderline_categories": {
+      "noai_text_high_img_low": 99,
+      "noai_text_low_img_high": 4,
+      "silent_flagged_high": 109,
+      "disclosed_reads_human_text": 34,
+      "noai_all_high": 34
+    },
+    "itch_outcomes": {
+      "noai_all_high_machine": "32/34",
+      "silent_flagged_machine": "74/109",
+      "disclosed_reads_human_machine": "34/34"
+    },
+    "steam_silent_all": {
+      "n": 240,
+      "machine": 51,
+      "unsure": 189,
+      "human": 0,
+      "pre2023_machine_calls": 0
+    }
+  },
+  "methods": {
+    "census": "Title sweep Steam/itch/app stores; duplicate titles by different authors distinct; denominators resolved-and-checked URLs.",
+    "disclosure": "Declared fields only: Steam structured AI disclosure, itch metadata field. States disclosed/no-ai-declared (itch only)/silent. Unknown 0 both stores.",
+    "text_detection": "Mesmer 9B mesmertech/mesmer-ai-detector-9b, p_flag=p_ai+p_ai_edited, descriptions >=50 words (itch n=1188, Steam n=391), first 1023 tokens, English only.",
+    "cover_detection": "RAIW wiltodelta/raiw-source-classify local CPU ONNX (itch 1266 usable of 1354, 88 below size gate; Steam 391) and Mesmer image mesmertech/mesmer-ai-image-detector (itch 1354/1354, Steam 391/391).",
+    "controls": "Pre-AI cohorts negative control: Steam copy le2021 0.121, itch copy le2021 0.022, RAIW le2021 detected 5.6%, Mesmer image le2021 median 0.015. Mesmer text bundles human median 0.041, AI median 0.999.",
+    "timeline": "2026-12-28 Steam disclosure+copy, itch crawl stopped at 429; 2026-12-29 itch crawl completed 1543/1543 in stages between rate-limit stops (stop-and-wait, no evasion), itch scoring, Steam covers 391/391 via appdetails ~37/min, judging.",
+    "instruments": {
+      "text": "mesmertech/mesmer-ai-detector-9b GPU, p_flag=p_ai+p_ai_edited, >=50 words, first 1023 tokens, English only",
+      "raiw": "wiltodelta/raiw-source-classify 0.13.2 Apache-2.0 local CPU ONNX weights v12; itch 1266/1354 usable, 88 below 256px gate unscored; Steam capsules 2x Lanczos upscaled (caveat)",
+      "mesmer_image": "mesmertech/mesmer-ai-image-detector CC-BY-NC-SA GPU; itch 1354/1354, Steam 391/391; ~38% artwork FPR, comparative splits only"
+    },
+    "judging_protocol": "One human judge, cover+scores+link, machine/unsure/human. itch 280 borderline calibration sample (34 all-high,99 text-high/img-low,4 text-low/img-high,109 silent flagged,34 disclosed-reads-human), rates not extrapolated. Steam full silent population 240. Steam pre-2023 machine calls 0 (control); itch pre-2023 9 stand (covers replaceable).",
+    "estimate_band_construction": "Steam arithmetic: (151 disclosed+51 judged machine)/391=51.7%, unsure counted not-machine. itch judgement range 55-65%: disclosed 36.2% plus flagged silent/no-AI at judging-confirmed rates; range because sample borderline-selected.",
+    "reproducibility": "census.csv/json plus per-lane result files and judging queues retained; open instruments named; store pages editable so replication decays."
+  },
+  "caveats": [
+    "Scores are evidence, not verdicts",
+    "Mesmer image ~38% artwork FPR",
+    "Store assets editable post-release",
+    "Denominators differ per lane",
+    "itch pre-2023 machine calls stand; Steam pre-2023 controls protected, 0 machine calls",
+    "Short/non-English copy excluded; ESL false positives known.",
+    "Humanizers beat open detectors; no flag is not proof of human origin.",
+    "~200 Game Jolt/App Store/Google Play/GOG/eShop rows excluded from disclosure rates (no verified field).",
+    "Protest effect plausibly selection; not evidence any individual declaration is false."
+  ],
+  "assets": {
+    "posters": [
+      "images/census-v3-post-1.jpg",
+      "images/census-v3-post-2.jpg",
+      "images/census-v3-post-3.jpg",
+      "images/census-v3-post-4.jpg"
+    ],
+    "poster_subjects": [
+      "The count",
+      "The estimate band",
+      "The copy cliff + judging",
+      "The lady doth Protocol too much"
+    ],
+    "poster_presentation": "download links at bottom of v3.html, not inline",
+    "poster_sizes_kb": [
+      611,
+      273,
+      226,
+      358
+    ],
+    "headline_icons": "small inline SVG per section headline (moustache mark for protest section)"
+  },
+  "sources": [
+    "census-v3.md",
+    "census-v3-stats.json",
+    "tracker census data",
+    "Steam/itch disclosure result files",
+    "Mesmer text results (itch results5, Steam detector run)",
+    "Mesmer image results (itch results6, Steam results7)",
+    "RAIW result files and summaries",
+    "Manual judging queues (itch 280 borderline, Steam 240 silent)"
+  ],
+  "redesign_notes": "All numbers on v3.html come from this file. Keep evidence-not-verdicts caveat with any detector figure. Pink/black poster palette; site form aesthetic is rose ink on white with blue pen."
+}

@@ -1,0 +1,152 @@
+/*
+  The version dropdown and the strip across archived pages. Every version of the
+  site loads this one file, so it brings its own colours and sizes.
+*/
+
+.versions {
+  position: relative;
+  font: 400 1rem/1.4 "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+.versions summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-block-size: 2.25rem;
+  padding: 0.25rem 0.95rem;
+  border: 1.5px solid #1f37d0;
+  border-radius: 999px;
+  background: #fff;
+  color: #1f37d0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+}
+
+.versions summary::-webkit-details-marker {
+  display: none;
+}
+
+.versions summary::after {
+  content: "";
+  inline-size: 0.45rem;
+  block-size: 0.45rem;
+  margin-block-start: -0.2rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.versions summary:hover {
+  background: #fdf0f2;
+}
+
+.versions summary:focus-visible,
+.versions a:focus-visible {
+  outline: 3px solid #1f37d0;
+  outline-offset: 2px;
+}
+
+.versions ul {
+  position: absolute;
+  z-index: 20;
+  inset-block-start: calc(100% + 0.4rem);
+  inset-inline-end: 0;
+  inline-size: min(21rem, calc(100vw - 2rem));
+  margin: 0;
+  padding: 0;
+  border: 1.5px solid #15152a;
+  background: #fff;
+  list-style: none;
+}
+
+.versions li {
+  margin: 0;
+}
+
+.versions li + li {
+  border-block-start: 1px solid #f1cbd3;
+}
+
+.versions a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: #15152a;
+  text-decoration: none;
+}
+
+.versions a:hover {
+  background: #fdf0f2;
+}
+
+.versions a[aria-current] {
+  box-shadow: inset 5px 0 #1f37d0;
+}
+
+.versions strong {
+  display: block;
+  font-weight: 600;
+}
+
+.versions a span {
+  color: #4b4a60;
+  font-size: 0.9375rem;
+}
+
+/* In the current version's masthead, the dropdown sits beside the name. */
+.masthead > .versions {
+  margin-inline-end: auto;
+}
+
+.masthead > .versions ul {
+  inset-inline: 0 auto;
+}
+
+@media (max-width: 640px) {
+  .masthead > .versions {
+    margin-inline-end: 0;
+  }
+
+  .masthead > .versions ul {
+    inset-inline: auto 0;
+  }
+}
+
+.archive-strip {
+  background: #15152a;
+  color: #fff;
+  font: 400 1rem/1.45 "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+.archive-strip > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1.5rem;
+  max-inline-size: 77.5rem;
+  margin-inline: auto;
+  padding: 0.7rem clamp(1rem, 4vw, 2.5rem);
+}
+
+.archive-strip p {
+  margin: 0;
+}
+
+.archive-strip p a {
+  color: #fff;
+  text-underline-offset: 0.2em;
+}
+
+.archive-strip a:focus-visible,
+.archive-strip summary:focus-visible {
+  outline-color: #fff;
+}
+
+@media (max-width: 640px) {
+  .archive-strip .versions ul {
+    inset-inline: 0 auto;
+  }
+}
