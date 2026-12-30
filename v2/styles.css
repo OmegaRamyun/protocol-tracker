@@ -729,8 +729,8 @@
       display: block;
       position: absolute;
       scale: 1 -1;
-      inset-block-start: -0.35rem;
-      inset-inline-end: calc(100% + var(--k, 0) * var(--px) + 2.1rem);
+      inset-block-start: calc(2px - 0.35rem);
+      inset-inline-end: calc(100% + var(--k, 0) * var(--px) + 2.1rem - 1px);
     }
 
     .pin::after {
