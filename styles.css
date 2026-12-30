@@ -414,7 +414,7 @@
   }
 
   .hero h1 {
-    font-size: min(9.4cqi, 4rem);
+    font-size: min(8.3cqi, 4rem);
   }
 
   .lede {
@@ -634,13 +634,17 @@
       pointer-events: none;
     }
 
+    .hero .lede {
+      max-inline-size: 54ch;
+    }
+
     .hero-copy > * {
       inline-size: fit-content;
       pointer-events: auto;
     }
 
     .hero h1 {
-      font-size: min(6.35cqi, 5rem);
+      font-size: min(5.2cqi, 4.125rem);
     }
 
     .year:last-child .yr {
@@ -1486,6 +1490,10 @@
     scroll-margin-block-start: 1.5rem;
   }
 
+  .article-body > h2:first-child {
+    margin-block-start: 0;
+  }
+
   .article-body > h2 + * {
     margin-block-start: 1rem;
   }
@@ -1623,7 +1631,11 @@
     font-weight: 500;
   }
 
-  .article-body > ul {
+  .article-body > :is(ul, ol) {
+    padding-inline-start: 1.4rem;
+  }
+
+  .article-body > #sources + ul {
     padding-inline-start: 0;
     list-style: none;
     font-family: var(--sans);
