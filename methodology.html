@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="1152">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=494e51f2">
+<link rel="stylesheet" href="styles.css?v=f18d2706">
 <link rel="stylesheet" href="versions.css?v=f6b3aec7">
 </head>
 <body>
@@ -119,7 +119,7 @@
           <p>Three detectors scored the store descriptions and covers. We use the scores to compare groups and years, and never to judge one game.</p>
           <dl class="findings">
             <dt>Text: Mesmer 9B</dt>
-            <dd>It read the first 1,023 tokens of every English description of 50 words or more: 1,188 on itch.io and 391 on Steam. The score adds up its odds for &ldquo;AI&rdquo; and &ldquo;AI, then edited&rdquo;. On known samples its median was 0.041 for 15 written by people and 0.999 for 2 written by AI.</dd>
+            <dd>It read the first 1,023 tokens of every English description of 50 words or more: 1,188 on itch.io and 391 on Steam. The score adds up its odds for &ldquo;AI-written&rdquo; and &ldquo;AI-edited&rdquo; (human writing reworded or polished by AI). On known samples its median was 0.041 for 15 written by people and 0.999 for 2 written by AI.</dd>
             <dt>Covers: Mesmer image</dt>
             <dd>It scored all 1,354 itch.io covers and all 391 Steam ones. It is documented to flag about 38% of human paintings, and many covers look like paintings, so only the gaps between groups are reported.</dd>
             <dt>Covers: RAIW</dt>
@@ -151,7 +151,7 @@
         <div class="answer">
           <p>Both stores have a &ldquo;Mesmer + Hand Judgement Estimate&rdquo;, but we got there differently for each one. The steps below are for every year together.</p>
           <p>On Steam we could simply count. One person looked at every game but one that doesn&rsquo;t declare AI, with the detector scores beside it. The 151 games that declare AI and the 50 that look machine-made add up to 201 of 390, or 51.5%. The 189 unsure ones count as not machine-made.</p>
-          <p>On itch.io only 246 of the 984 games that don&rsquo;t declare AI were looked at, so we estimated the rest from those. You can redo it from the <a href="docs/per-game-rows.csv">game by game file</a>:</p>
+          <p>On itch.io 984 games don&rsquo;t declare AI, too many to check one by one. We checked 246 by eye, picking the biggest conflicts and the most extreme scores, and used the results to estimate a range for games with similar scores. You can redo it from the <a href="docs/per-game-rows.csv">game by game file</a>:</p>
           <ol>
             <li>Take the 1,543 itch.io rows. The 559 that declare AI all count.</li>
             <li>Sort the others into groups by three things: whether the page says &ldquo;No AI&rdquo; or nothing, whether its Mesmer text score is 0.5 or more, below 0.5 or missing, and the same for its Mesmer cover score.</li>
@@ -256,6 +256,16 @@
         </div>
       </div>
     </section>
+    <section class="method" id="tells" aria-labelledby="tells-h">
+      <div class="split">
+        <h2 id="tells-h">The words on the front page</h2>
+        <div class="answer">
+          <p>&ldquo;Delve&rdquo;, &ldquo;tapestry&rdquo; and the em dash are running jokes about AI writing, with some truth in them. <a href="https://www.pewresearch.org/data-labs/2026/08/20/how-much-of-the-internet-is-written-with-ai/">Pew Research Center</a> compared web pages from January 2023 and January 2026. Words that AI models like, &ldquo;delve&rdquo; among them, more than doubled, and em dashes about doubled.</p>
+          <p>That&rsquo;s a pattern across a lot of pages. No single word shows how a page was written, and &ldquo;Protocol&rdquo; doesn&rsquo;t show how a game was made.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="method" id="disclosure" aria-labelledby="disclosure-h">
       <div class="split">
         <h2 id="disclosure-h">Author&rsquo;s disclosure</h2>
