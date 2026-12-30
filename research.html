@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Research Tables: The Protocol Census</title>
-<meta name="description" content="Every result behind version 3 of the Protocol Census: text and cover detector scores by year and by what each page declares, and 520 games judged by eye.">
+<meta name="description" content="Every result behind version 3 of the Protocol Census: text and cover detector scores by year and by what each page declares, and 520 games estimated by eye.">
 <link rel="canonical" href="https://omegaramyun.github.io/protocol-tracker/research.html">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Protocol Census">
 <meta property="og:title" content="Research Tables: The Protocol Census">
-<meta property="og:description" content="Every result behind version 3 of the Protocol Census: text and cover detector scores by year and by what each page declares, and 520 games judged by eye.">
+<meta property="og:description" content="Every result behind version 3 of the Protocol Census: text and cover detector scores by year and by what each page declares, and 520 games estimated by eye.">
 <meta property="og:url" content="https://omegaramyun.github.io/protocol-tracker/research.html">
 <meta property="og:image" content="https://omegaramyun.github.io/protocol-tracker/infographic.jpg?v=2026-12-28">
 <meta property="og:image:width" content="2048">
@@ -43,7 +43,7 @@
     <header class="doc-head">
       <h1 id="main-heading" tabindex="-1">Research tables</h1>
       <p class="lede">Every result behind version 3, by release year and by what each store page declares.</p>
-      <p>Scores run from 0 (reads human) to 1 (reads machine). They are evidence, not verdicts, and nothing here is about any single game. <a href="methodology.html#detectors">How the detectors were used</a></p>
+      <p>Scores run from 0 (reads human) to 1 (reads machine). They are what a detector returned, not proof of how a game was made. <a href="methodology.html#detectors">How the detectors were used</a></p>
     </header>
 
     <section class="method" id="text" aria-labelledby="text-h">
@@ -413,12 +413,12 @@
     </section>
     <section class="method" id="judged" aria-labelledby="judged-h">
       <div class="split">
-        <h2 id="judged-h">Judged by eye</h2>
+        <h2 id="judged-h">Estimated by eye</h2>
         <div class="answer">
-          <p>The 280 itch.io games, by why they were picked. <a href="methodology.html#judging">How the judging worked</a></p>
+          <p>The 280 itch.io games, by why they were picked. <a href="methodology.html#judging">How the estimates were made</a></p>
           <div class="table-scroll">
             <table>
-              <thead><tr><th scope="col">The page</th><th scope="col" class="num">Games</th><th scope="col" class="num">Machine</th><th scope="col" class="num">Unsure</th><th scope="col" class="num">Human</th></tr></thead>
+              <thead><tr><th scope="col">The page</th><th scope="col" class="num">Games</th><th scope="col" class="num">Looks machine</th><th scope="col" class="num">Unsure</th><th scope="col" class="num">Looks human</th></tr></thead>
               <tbody>
                 <tr><th scope="row">Says &ldquo;No AI&rdquo;, every detector says machine</th><td class="num">34</td><td class="num">32</td><td class="num">1</td><td class="num">1</td></tr>
                 <tr><th scope="row">Says &ldquo;No AI&rdquo;, only the text looks machine-made</th><td class="num">99</td><td class="num">26</td><td class="num">69</td><td class="num">4</td></tr>
@@ -428,7 +428,8 @@
               </tbody>
             </table>
           </div>
-          <p>On Steam, all 240 games that don&rsquo;t declare AI: 51 machine, 189 unsure and 0 human.</p>
+          <p>On Steam, all 240 games that don&rsquo;t declare AI: 51 look machine-made, 189 are unsure and none look human-made.</p>
+          <p>With the games that declare AI, that makes 51.7% on Steam and 45.0% on itch.io, where most games were never looked at. The 55% to 65% for itch.io is <a href="methodology.html#estimates">judged by eye</a>, not measured.</p>
         </div>
       </div>
     </section>
@@ -439,7 +440,8 @@
           <ul class="files" role="list">
             <li><strong>Version 3 results</strong><span class="note">All the figures and methods in one file</span><span class="get"><a href="census-v3.json" aria-label="Version 3 results, JSON">JSON</a></span></li>
             <li><strong>Detector scores</strong><span class="note">The text and cover tables on this page</span><span class="get"><a href="docs/detector-aggregates.json" aria-label="Detector scores, JSON">JSON</a></span></li>
-            <li><strong>Judging totals</strong><span class="note">By reason and verdict</span><span class="get"><a href="docs/judging-summary.json" aria-label="Judging totals, JSON">JSON</a></span></li>
+            <li><strong>Estimates by eye</strong><span class="note">Totals, by why each game was picked</span><span class="get"><a href="docs/judging-summary.json" aria-label="Estimates by eye, JSON">JSON</a></span></li>
+            <li><strong>Game by game</strong><span class="note">What each detector scored 1,934 games, and one person&rsquo;s estimates by eye, with titles and links. A score or an estimate doesn&rsquo;t show how a game was made, and both can be wrong</span><span class="get"><a href="docs/per-game-rows.csv" aria-label="Scores and estimates game by game, CSV">CSV</a><a href="docs/per-game-rows.json" aria-label="Scores and estimates game by game, JSON">JSON</a></span></li>
             <li><strong>Research report</strong><span class="note">The working write-up of version 3</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker/blob/main/docs/census-v3.md" aria-label="Research report on GitHub">GitHub</a></span></li>
             <li><strong>Second cover detector</strong><span class="note">Notes from the RAIW run</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker/blob/main/docs/raiw-summary.md" aria-label="Notes on the second cover detector, on GitHub">GitHub</a></span></li>
             <li><strong>Disclosure checker</strong><span class="note">How the program reads a store page</span><span class="get"><a href="https://github.com/OmegaRamyun/protocol-tracker/blob/main/docs/disclosure-readme.md" aria-label="Notes on the disclosure checker, on GitHub">GitHub</a></span></li>

@@ -22,7 +22,8 @@ Google's *Mustache Protocol*, made with Henry Cavill for Movember, is the most v
 | :--- | :--- |
 | `census.csv` / `census.json` | Every title with its year, platforms and the date it was first counted. `status` marks games that aren't out yet, and `year_from` marks years worked out from the order of itch.io's page list. `checked` marks games confirmed by web search instead of by opening the page |
 | `census-v3.json` | The version 3 figures: AI declarations on Steam and itch.io, store page copy, covers and favourites |
-| `docs/` | The research behind version 3. [`docs/README.md`](docs/README.md) says what each file is |
+| `docs/per-game-rows.csv` / `.json` | What each detector scored 1,934 games, and one person's estimate by eye for 519 of them. The two are kept in separate columns. Neither shows how a game was made, and both can be wrong |
+| `docs/` | The rest of the research behind version 3. [`docs/README.md`](docs/README.md) says what each file is |
 | `partner-words.csv` | Words paired with "Protocol" in census titles, before 2025 and since. Written by the build |
 | `similar-words.csv` | Steam games by release year for Protocol and 33 other title words, counted December 21, 2026 |
 | `itch-words.csv` | itch.io pages and accounts using the same words in a page address, counted December 21, 2026 |
@@ -44,6 +45,8 @@ Every number is worked out before the page is published. A small program written
 That takes well under a second and prints the pages it changed. If the text asks for a figure the data doesn't have, the build stops and names it instead of printing a blank.
 
 **The rebuild is automatic.** `.github/workflows/site.yml` runs the same command whenever data, wording or styles change on `main`, including after each sweep, and commits the new pages.
+
+**A sweep can't change the census.** `data.json` feeds only the section on possible new games. Before each rebuild, `./generator/census-gen --check sweeps` builds the site with five bad sweeps (a store that refused, an old count, an empty result, no store at all, a wrong sighting) and stops if anything outside that section would change.
 
 ### Which file to change
 

@@ -3,7 +3,9 @@
     "total": 2193,
     "v2_total": 2184,
     "v1_total": 1076,
-    "itch_recount_found": 1118,
+    "added_in_v2_recount": 1118,
+    "added_in_v2_recount_itch": 1113,
+    "added_in_v2_recount_steam": 5,
     "date": "2026-12-29"
   },
   "disclosure": {
@@ -70,31 +72,32 @@
   "manual_judging": {
     "itch_borderline": {
       "n": 280,
-      "machine": 169,
+      "looks_machine_made": 169,
       "unsure": 105,
-      "human": 6
+      "looks_human_made": 6
     },
     "steam_silent_all": {
       "n": 240,
-      "machine": 51,
+      "looks_machine_made": 51,
       "unsure": 189,
-      "human": 0,
-      "pre2023_machine_calls": 0
+      "looks_human_made": 0,
+      "pre2023_looks_machine_made": 0
     }
   },
   "estimate_band": {
+    "itch_basis": "judged by eye",
     "itch_machine_involved_pct": [
       55,
       65
     ],
     "steam_disclosed_floor_pct": 38.6,
-    "steam_floor_plus_judged_machine_pct": 51.7
+    "steam_disclosed_or_looks_machine_made_pct": 51.7
   },
   "caveats": [
-    "Scores are evidence, not verdicts",
+    "Scores and estimates by eye are evidence, not verdicts",
     "Mesmer image ~38% artwork FPR",
     "Store assets editable post-release",
     "Denominators differ per lane",
-    "itch pre-2023 machine calls stand; Steam pre-2023 controls protected, 0 machine calls"
+    "Nine itch.io games from before 2023 were estimated by eye to look machine-made; no Steam game from before 2023 was"
   ]
 }
